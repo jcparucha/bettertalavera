@@ -1,15 +1,16 @@
 import { NuqsAdapter } from 'nuqs/adapters/react';
 import { HelmetProvider } from 'react-helmet-async';
-import Navbar from './components/layout/Navbar';
+import { Route, BrowserRouter as Router, Routes } from 'react-router';
 import Footer from './components/layout/Footer';
-import Home from './pages/Home';
+import Navbar from './components/layout/Navbar';
 import ScrollToTop from './components/ui/ScrollToTop';
-import Services from './pages/Services';
+import { isMeilisearchEnabled } from './lib/meilisearch';
 import Document from './pages/Document';
 import Government from './pages/Government';
+import Home from './pages/Home';
 import Search from './pages/Search';
-import { isMeilisearchEnabled } from './lib/meilisearch';
-import { BrowserRouter as Router, Routes, Route } from 'react-router';
+import Services from './pages/Services';
+import Statistics from './pages/Statistics';
 
 function App() {
   return (
@@ -33,6 +34,7 @@ function App() {
                 path="/government/:category/:documentSlug"
                 element={<Document categoryType="government" />}
               />
+              <Route path="/statistics" element={<Statistics />} />
               {isMeilisearchEnabled && (
                 <Route path="/search" element={<Search />} />
               )}

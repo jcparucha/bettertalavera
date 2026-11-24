@@ -1,6 +1,8 @@
 import { useTranslation as useI18nTranslation } from 'react-i18next';
 
-export const useTranslation = (ns?: 'common' | 'history') => {
+type NameSpace = 'common' | 'history' | 'statistics';
+
+export const useTranslation = (ns?: NameSpace) => {
   const { t, i18n } = useI18nTranslation(ns);
 
   return {

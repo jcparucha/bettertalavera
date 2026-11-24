@@ -1,12 +1,22 @@
 import BasicStatistics from '../components/sections/BasicStatistics';
 import Hero from '../components/sections/Hero';
 import SEO from '../components/SEO';
+import ComptitiveSection from '../components/statistics/CompetitiveSection';
+import FinanceSection from '../components/statistics/FinanceSection';
+import PopulationSection from '../components/statistics/PopulationSection';
+import { SectionHeader } from '../components/statistics/SectionHeader';
+import { StatisticsSection } from '../components/statistics/statistics';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
-import { Heading } from '../components/ui/Heading';
 import Section from '../components/ui/Section';
-import { Text } from '../components/ui/Text';
+import { useTranslation } from '../hooks/useTranslation';
 
 export default function Statistics() {
+  const { t } = useTranslation('statistics');
+
+  const overview = t('overview', {
+    returnObjects: true,
+  }) as StatisticsSection;
+
   return (
     <>
       <SEO
@@ -28,16 +38,18 @@ export default function Statistics() {
         </Section>
 
         <Hero>
-          <Heading level={1}>Municipal Statistics</Heading>
-          <Text>Data and statistics about Talavera, Nueva Ecija</Text>
+          <SectionHeader data={overview} />
         </Hero>
 
         <Section>
           <BasicStatistics />
-
-          <h1>UNDER CONSTRUTION</h1>
-          <p>Data should be here</p>
         </Section>
+
+        <PopulationSection />
+
+        <FinanceSection />
+
+        <ComptitiveSection />
       </>
     </>
   );

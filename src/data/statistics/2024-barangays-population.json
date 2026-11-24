@@ -1,0 +1,381 @@
+{
+  "municipality": "Talavera",
+  "as_of": "2025-07-31",
+  "total_barangays": 53,
+  "population_census_year": 2024,
+  "population_source": "POPCEN",
+  "total_population": 137444,
+  "barangays": [
+    {
+      "barangay": "Andal Alino",
+      "ten_digit_code": "0304930001",
+      "correspondence_code": "034930001",
+      "urban_rural": "Rural",
+      "population_2024": 2139
+    },
+    {
+      "barangay": "Bagong Sikat",
+      "ten_digit_code": "0304930002",
+      "correspondence_code": "034930002",
+      "urban_rural": "Rural",
+      "population_2024": 2206
+    },
+    {
+      "barangay": "Bagong Silang",
+      "ten_digit_code": "0304930003",
+      "correspondence_code": "034930003",
+      "urban_rural": "Urban",
+      "population_2024": 1720
+    },
+    {
+      "barangay": "Bakal I",
+      "ten_digit_code": "0304930004",
+      "correspondence_code": "034930004",
+      "urban_rural": "Rural",
+      "population_2024": 3835
+    },
+    {
+      "barangay": "Bakal II",
+      "ten_digit_code": "0304930005",
+      "correspondence_code": "034930005",
+      "urban_rural": "Urban",
+      "population_2024": 3370
+    },
+    {
+      "barangay": "Bakal III",
+      "ten_digit_code": "0304930006",
+      "correspondence_code": "034930006",
+      "urban_rural": "Urban",
+      "population_2024": 6863
+    },
+    {
+      "barangay": "Baluga",
+      "ten_digit_code": "0304930008",
+      "correspondence_code": "034930008",
+      "urban_rural": "Rural",
+      "population_2024": 2756
+    },
+    {
+      "barangay": "Bantug",
+      "ten_digit_code": "0304930009",
+      "correspondence_code": "034930009",
+      "urban_rural": "Rural",
+      "population_2024": 4963
+    },
+    {
+      "barangay": "Bantug Hacienda",
+      "ten_digit_code": "0304930010",
+      "correspondence_code": "034930010",
+      "urban_rural": "Rural",
+      "population_2024": 1680
+    },
+    {
+      "barangay": "Bantug Hamog",
+      "ten_digit_code": "0304930011",
+      "correspondence_code": "034930011",
+      "urban_rural": "Rural",
+      "population_2024": 2056
+    },
+    {
+      "barangay": "Bugtong na Buli",
+      "ten_digit_code": "0304930012",
+      "correspondence_code": "034930012",
+      "urban_rural": "Rural",
+      "population_2024": 1240
+    },
+    {
+      "barangay": "Bulac",
+      "ten_digit_code": "0304930013",
+      "correspondence_code": "034930013",
+      "urban_rural": "Rural",
+      "population_2024": 1941
+    },
+    {
+      "barangay": "Burnay",
+      "ten_digit_code": "0304930014",
+      "correspondence_code": "034930014",
+      "urban_rural": "Rural",
+      "population_2024": 2706
+    },
+    {
+      "barangay": "Calipahan",
+      "ten_digit_code": "0304930015",
+      "correspondence_code": "034930015",
+      "urban_rural": "Urban",
+      "population_2024": 5520
+    },
+    {
+      "barangay": "Campos",
+      "ten_digit_code": "0304930016",
+      "correspondence_code": "034930016",
+      "urban_rural": "Rural",
+      "population_2024": 2095
+    },
+    {
+      "barangay": "Casulucan Este",
+      "ten_digit_code": "0304930018",
+      "correspondence_code": "034930018",
+      "urban_rural": "Rural",
+      "population_2024": 863
+    },
+    {
+      "barangay": "Collado",
+      "ten_digit_code": "0304930019",
+      "correspondence_code": "034930019",
+      "urban_rural": "Rural",
+      "population_2024": 2005
+    },
+    {
+      "barangay": "Dimasalang Norte",
+      "ten_digit_code": "0304930020",
+      "correspondence_code": "034930020",
+      "urban_rural": "Rural",
+      "population_2024": 1659
+    },
+    {
+      "barangay": "Dimasalang Sur",
+      "ten_digit_code": "0304930021",
+      "correspondence_code": "034930021",
+      "urban_rural": "Rural",
+      "population_2024": 1731
+    },
+    {
+      "barangay": "Dinarayat",
+      "ten_digit_code": "0304930022",
+      "correspondence_code": "034930022",
+      "urban_rural": "Rural",
+      "population_2024": 1330
+    },
+    {
+      "barangay": "Esguerra District",
+      "ten_digit_code": "0304930024",
+      "correspondence_code": "034930024",
+      "urban_rural": "Rural",
+      "population_2024": 3437
+    },
+    {
+      "barangay": "Gulod",
+      "ten_digit_code": "0304930025",
+      "correspondence_code": "034930025",
+      "urban_rural": "Rural",
+      "population_2024": 1592
+    },
+    {
+      "barangay": "Homestead I",
+      "ten_digit_code": "0304930026",
+      "correspondence_code": "034930026",
+      "urban_rural": "Rural",
+      "population_2024": 2049
+    },
+    {
+      "barangay": "Homestead II",
+      "ten_digit_code": "0304930027",
+      "correspondence_code": "034930027",
+      "urban_rural": "Rural",
+      "population_2024": 2114
+    },
+    {
+      "barangay": "Cabubulaonan",
+      "ten_digit_code": "0304930028",
+      "correspondence_code": "034930028",
+      "urban_rural": "Rural",
+      "population_2024": 896
+    },
+    {
+      "barangay": "Caaniplahan",
+      "ten_digit_code": "0304930029",
+      "correspondence_code": "034930029",
+      "urban_rural": "Rural",
+      "population_2024": 1676
+    },
+    {
+      "barangay": "Caputican",
+      "ten_digit_code": "0304930030",
+      "correspondence_code": "034930030",
+      "urban_rural": "Rural",
+      "population_2024": 2158
+    },
+    {
+      "barangay": "Kinalanguyan",
+      "ten_digit_code": "0304930031",
+      "correspondence_code": "034930031",
+      "urban_rural": "Rural",
+      "population_2024": 1427
+    },
+    {
+      "barangay": "La Torre",
+      "ten_digit_code": "0304930032",
+      "correspondence_code": "034930032",
+      "urban_rural": "Urban",
+      "population_2024": 4820
+    },
+    {
+      "barangay": "Lomboy",
+      "ten_digit_code": "0304930033",
+      "correspondence_code": "034930033",
+      "urban_rural": "Rural",
+      "population_2024": 2613
+    },
+    {
+      "barangay": "Mabuhay",
+      "ten_digit_code": "0304930034",
+      "correspondence_code": "034930034",
+      "urban_rural": "Rural",
+      "population_2024": 1118
+    },
+    {
+      "barangay": "Maestrang Kikay",
+      "ten_digit_code": "0304930035",
+      "correspondence_code": "034930035",
+      "urban_rural": "Urban",
+      "population_2024": 3997
+    },
+    {
+      "barangay": "Mamandil",
+      "ten_digit_code": "0304930036",
+      "correspondence_code": "034930036",
+      "urban_rural": "Rural",
+      "population_2024": 1363
+    },
+    {
+      "barangay": "Marcos District",
+      "ten_digit_code": "0304930037",
+      "correspondence_code": "034930037",
+      "urban_rural": "Urban",
+      "population_2024": 1174
+    },
+    {
+      "barangay": "Purok Matias",
+      "ten_digit_code": "0304930038",
+      "correspondence_code": "034930038",
+      "urban_rural": "Urban",
+      "population_2024": 1534
+    },
+    {
+      "barangay": "Matingkis",
+      "ten_digit_code": "0304930039",
+      "correspondence_code": "034930039",
+      "urban_rural": "Rural",
+      "population_2024": 1449
+    },
+    {
+      "barangay": "Minabuyoc",
+      "ten_digit_code": "0304930041",
+      "correspondence_code": "034930041",
+      "urban_rural": "Rural",
+      "population_2024": 2172
+    },
+    {
+      "barangay": "Pag-asa",
+      "ten_digit_code": "0304930042",
+      "correspondence_code": "034930042",
+      "urban_rural": "Rural",
+      "population_2024": 4904
+    },
+    {
+      "barangay": "Paludpod",
+      "ten_digit_code": "0304930043",
+      "correspondence_code": "034930043",
+      "urban_rural": "Rural",
+      "population_2024": 1042
+    },
+    {
+      "barangay": "Pantoc Bulac",
+      "ten_digit_code": "0304930044",
+      "correspondence_code": "034930044",
+      "urban_rural": "Rural",
+      "population_2024": 1138
+    },
+    {
+      "barangay": "Pinagpanaan",
+      "ten_digit_code": "0304930045",
+      "correspondence_code": "034930045",
+      "urban_rural": "Urban",
+      "population_2024": 5534
+    },
+    {
+      "barangay": "Poblacion Sur",
+      "ten_digit_code": "0304930046",
+      "correspondence_code": "034930046",
+      "urban_rural": "Urban",
+      "population_2024": 3733
+    },
+    {
+      "barangay": "Pula",
+      "ten_digit_code": "0304930047",
+      "correspondence_code": "034930047",
+      "urban_rural": "Rural",
+      "population_2024": 2830
+    },
+    {
+      "barangay": "Pulong San Miguel",
+      "ten_digit_code": "0304930048",
+      "correspondence_code": "034930048",
+      "urban_rural": "Rural",
+      "population_2024": 1495
+    },
+    {
+      "barangay": "Sampaloc",
+      "ten_digit_code": "0304930049",
+      "correspondence_code": "034930049",
+      "urban_rural": "Rural",
+      "population_2024": 2015
+    },
+    {
+      "barangay": "San Miguel na Munti",
+      "ten_digit_code": "0304930050",
+      "correspondence_code": "034930050",
+      "urban_rural": "Urban",
+      "population_2024": 3818
+    },
+    {
+      "barangay": "San Pascual",
+      "ten_digit_code": "0304930051",
+      "correspondence_code": "034930051",
+      "urban_rural": "Urban",
+      "population_2024": 6485
+    },
+    {
+      "barangay": "San Ricardo",
+      "ten_digit_code": "0304930052",
+      "correspondence_code": "034930052",
+      "urban_rural": "Rural",
+      "population_2024": 2791
+    },
+    {
+      "barangay": "Sibul",
+      "ten_digit_code": "0304930053",
+      "correspondence_code": "034930053",
+      "urban_rural": "Rural",
+      "population_2024": 3011
+    },
+    {
+      "barangay": "Sicsican Matanda",
+      "ten_digit_code": "0304930054",
+      "correspondence_code": "034930054",
+      "urban_rural": "Rural",
+      "population_2024": 2454
+    },
+    {
+      "barangay": "Tabacao",
+      "ten_digit_code": "0304930055",
+      "correspondence_code": "034930055",
+      "urban_rural": "Rural",
+      "population_2024": 4810
+    },
+    {
+      "barangay": "Tagaytay",
+      "ten_digit_code": "0304930056",
+      "correspondence_code": "034930056",
+      "urban_rural": "Rural",
+      "population_2024": 1251
+    },
+    {
+      "barangay": "Valle",
+      "ten_digit_code": "0304930057",
+      "correspondence_code": "034930057",
+      "urban_rural": "Rural",
+      "population_2024": 1866
+    }
+  ]
+}

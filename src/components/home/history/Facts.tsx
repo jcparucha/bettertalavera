@@ -1,7 +1,7 @@
 import { Card, CardContent } from '@bettergov/kapwa/card';
 import { useIntersectionObserver } from '../../../hooks/useIntersectionObserver';
 import { useTranslation } from '../../../hooks/useTranslation';
-import type { IconName } from '../../../lib/iconRegistry';
+import type { IconName } from '../../../types/icons';
 import LucideIcon from '../../ui/LucideIcon';
 import { Text } from '../../ui/Text';
 

@@ -1,7 +1,7 @@
 import { Card, CardContent } from '@bettergov/kapwa/card';
 import { Link } from 'react-router';
 import { useTranslation } from '../../hooks/useTranslation';
-import type { IconName } from '../../lib/iconRegistry';
+import type { IconName } from '../../types/icons';
 import { Heading } from '../ui/Heading';
 import Section from '../ui/Section';
 import { Text } from '../ui/Text';

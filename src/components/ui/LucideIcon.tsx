@@ -1,4 +1,4 @@
-import { icons, type IconName } from '../../lib/iconRegistry';
+import { icons, type IconName } from '../../types/icons';
 
 interface IconProps {
   icon?: IconName;

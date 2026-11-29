@@ -5,10 +5,10 @@ import ComptitiveSection from '../components/statistics/CompetitiveSection';
 import FinanceSection from '../components/statistics/FinanceSection';
 import PopulationSection from '../components/statistics/PopulationSection';
 import { SectionHeader } from '../components/statistics/SectionHeader';
-import { StatisticsSection } from '../components/statistics/statistics';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import Section from '../components/ui/Section';
 import { useTranslation } from '../hooks/useTranslation';
+import { StatisticsSection } from '../types/statistics';
 
 export default function Statistics() {
   const { t } = useTranslation('statistics');

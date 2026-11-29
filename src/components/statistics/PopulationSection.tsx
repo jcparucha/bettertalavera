@@ -1,8 +1,8 @@
 import { useTranslation } from '../../hooks/useTranslation';
+import { StatisticsSection } from '../../types/statistics';
 import Section from '../ui/Section';
 import BarangayPopulation from './population';
 import { SectionHeader } from './SectionHeader';
-import { StatisticsSection } from './statistics';
 
 export default function PopulationSection() {
   const { t } = useTranslation('statistics');

@@ -5,7 +5,7 @@
   "population_census_year": 2024,
   "population_source": "POPCEN",
   "total_population": 137444,
-  "populations_history": [
+  "population_history": [
     {
       "population": 124829,
       "year": 2015
@@ -25,8 +25,7 @@
       "ten_digit_code": "0304930001",
       "correspondence_code": "034930001",
       "urban_rural": "Rural",
-      "population_2024": 2139,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1781,
           "year": 2015
@@ -46,8 +45,7 @@
       "ten_digit_code": "0304930002",
       "correspondence_code": "034930002",
       "urban_rural": "Rural",
-      "population_2024": 2206,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1965,
           "year": 2015
@@ -67,8 +65,7 @@
       "ten_digit_code": "0304930003",
       "correspondence_code": "034930003",
       "urban_rural": "Urban",
-      "population_2024": 1720,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1691,
           "year": 2015
@@ -88,8 +85,7 @@
       "ten_digit_code": "0304930004",
       "correspondence_code": "034930004",
       "urban_rural": "Rural",
-      "population_2024": 3835,
-      "populations_history": [
+      "population_history": [
         {
           "population": 2612,
           "year": 2015
@@ -109,8 +105,7 @@
       "ten_digit_code": "0304930005",
       "correspondence_code": "034930005",
       "urban_rural": "Urban",
-      "population_2024": 3370,
-      "populations_history": [
+      "population_history": [
         {
           "population": 4003,
           "year": 2015
@@ -130,8 +125,7 @@
       "ten_digit_code": "0304930006",
       "correspondence_code": "034930006",
       "urban_rural": "Urban",
-      "population_2024": 6863,
-      "populations_history": [
+      "population_history": [
         {
           "population": 6565,
           "year": 2015
@@ -151,8 +145,7 @@
       "ten_digit_code": "0304930008",
       "correspondence_code": "034930008",
       "urban_rural": "Rural",
-      "population_2024": 2756,
-      "populations_history": [
+      "population_history": [
         {
           "population": 2489,
           "year": 2015
@@ -172,8 +165,7 @@
       "ten_digit_code": "0304930009",
       "correspondence_code": "034930009",
       "urban_rural": "Rural",
-      "population_2024": 4963,
-      "populations_history": [
+      "population_history": [
         {
           "population": 4724,
           "year": 2015
@@ -193,8 +185,7 @@
       "ten_digit_code": "0304930010",
       "correspondence_code": "034930010",
       "urban_rural": "Rural",
-      "population_2024": 1680,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1585,
           "year": 2015
@@ -214,8 +205,7 @@
       "ten_digit_code": "0304930011",
       "correspondence_code": "034930011",
       "urban_rural": "Rural",
-      "population_2024": 2056,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1914,
           "year": 2015
@@ -235,8 +225,7 @@
       "ten_digit_code": "0304930012",
       "correspondence_code": "034930012",
       "urban_rural": "Rural",
-      "population_2024": 1240,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1083,
           "year": 2015
@@ -256,8 +245,7 @@
       "ten_digit_code": "0304930013",
       "correspondence_code": "034930013",
       "urban_rural": "Rural",
-      "population_2024": 1941,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1678,
           "year": 2015
@@ -277,8 +265,7 @@
       "ten_digit_code": "0304930014",
       "correspondence_code": "034930014",
       "urban_rural": "Rural",
-      "population_2024": 2706,
-      "populations_history": [
+      "population_history": [
         {
           "population": 2298,
           "year": 2015
@@ -298,8 +285,7 @@
       "ten_digit_code": "0304930015",
       "correspondence_code": "034930015",
       "urban_rural": "Urban",
-      "population_2024": 5520,
-      "populations_history": [
+      "population_history": [
         {
           "population": 5208,
           "year": 2015
@@ -319,8 +305,7 @@
       "ten_digit_code": "0304930016",
       "correspondence_code": "034930016",
       "urban_rural": "Rural",
-      "population_2024": 2095,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1971,
           "year": 2015
@@ -340,8 +325,7 @@
       "ten_digit_code": "0304930018",
       "correspondence_code": "034930018",
       "urban_rural": "Rural",
-      "population_2024": 863,
-      "populations_history": [
+      "population_history": [
         {
           "population": 953,
           "year": 2015
@@ -361,8 +345,7 @@
       "ten_digit_code": "0304930019",
       "correspondence_code": "034930019",
       "urban_rural": "Rural",
-      "population_2024": 2005,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1822,
           "year": 2015
@@ -382,8 +365,7 @@
       "ten_digit_code": "0304930020",
       "correspondence_code": "034930020",
       "urban_rural": "Rural",
-      "population_2024": 1659,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1445,
           "year": 2015
@@ -403,8 +385,7 @@
       "ten_digit_code": "0304930021",
       "correspondence_code": "034930021",
       "urban_rural": "Rural",
-      "population_2024": 1731,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1657,
           "year": 2015
@@ -424,8 +405,7 @@
       "ten_digit_code": "0304930022",
       "correspondence_code": "034930022",
       "urban_rural": "Rural",
-      "population_2024": 1330,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1210,
           "year": 2015
@@ -445,8 +425,7 @@
       "ten_digit_code": "0304930024",
       "correspondence_code": "034930024",
       "urban_rural": "Rural",
-      "population_2024": 3437,
-      "populations_history": [
+      "population_history": [
         {
           "population": 3202,
           "year": 2015
@@ -466,8 +445,7 @@
       "ten_digit_code": "0304930025",
       "correspondence_code": "034930025",
       "urban_rural": "Rural",
-      "population_2024": 1592,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1473,
           "year": 2015
@@ -487,8 +465,7 @@
       "ten_digit_code": "0304930026",
       "correspondence_code": "034930026",
       "urban_rural": "Rural",
-      "population_2024": 2049,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1755,
           "year": 2015
@@ -508,8 +485,7 @@
       "ten_digit_code": "0304930027",
       "correspondence_code": "034930027",
       "urban_rural": "Rural",
-      "population_2024": 2114,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1832,
           "year": 2015
@@ -529,8 +505,7 @@
       "ten_digit_code": "0304930028",
       "correspondence_code": "034930028",
       "urban_rural": "Rural",
-      "population_2024": 896,
-      "populations_history": [
+      "population_history": [
         {
           "population": 792,
           "year": 2015
@@ -550,8 +525,7 @@
       "ten_digit_code": "0304930029",
       "correspondence_code": "034930029",
       "urban_rural": "Rural",
-      "population_2024": 1676,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1613,
           "year": 2015
@@ -571,8 +545,7 @@
       "ten_digit_code": "0304930030",
       "correspondence_code": "034930030",
       "urban_rural": "Rural",
-      "population_2024": 2158,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1713,
           "year": 2015
@@ -592,8 +565,7 @@
       "ten_digit_code": "0304930031",
       "correspondence_code": "034930031",
       "urban_rural": "Rural",
-      "population_2024": 1427,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1047,
           "year": 2015
@@ -613,8 +585,7 @@
       "ten_digit_code": "0304930032",
       "correspondence_code": "034930032",
       "urban_rural": "Urban",
-      "population_2024": 4820,
-      "populations_history": [
+      "population_history": [
         {
           "population": 4427,
           "year": 2015
@@ -634,8 +605,7 @@
       "ten_digit_code": "0304930033",
       "correspondence_code": "034930033",
       "urban_rural": "Rural",
-      "population_2024": 2613,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1792,
           "year": 2015
@@ -655,8 +625,7 @@
       "ten_digit_code": "0304930034",
       "correspondence_code": "034930034",
       "urban_rural": "Rural",
-      "population_2024": 1118,
-      "populations_history": [
+      "population_history": [
         {
           "population": 887,
           "year": 2015
@@ -676,8 +645,7 @@
       "ten_digit_code": "0304930035",
       "correspondence_code": "034930035",
       "urban_rural": "Urban",
-      "population_2024": 3997,
-      "populations_history": [
+      "population_history": [
         {
           "population": 3536,
           "year": 2015
@@ -697,8 +665,7 @@
       "ten_digit_code": "0304930036",
       "correspondence_code": "034930036",
       "urban_rural": "Rural",
-      "population_2024": 1363,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1127,
           "year": 2015
@@ -718,8 +685,7 @@
       "ten_digit_code": "0304930037",
       "correspondence_code": "034930037",
       "urban_rural": "Urban",
-      "population_2024": 1174,
-      "populations_history": [
+      "population_history": [
         {
           "population": 948,
           "year": 2015
@@ -739,8 +705,7 @@
       "ten_digit_code": "0304930038",
       "correspondence_code": "034930038",
       "urban_rural": "Urban",
-      "population_2024": 1534,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1638,
           "year": 2015
@@ -760,8 +725,7 @@
       "ten_digit_code": "0304930039",
       "correspondence_code": "034930039",
       "urban_rural": "Rural",
-      "population_2024": 1449,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1201,
           "year": 2015
@@ -781,8 +745,7 @@
       "ten_digit_code": "0304930041",
       "correspondence_code": "034930041",
       "urban_rural": "Rural",
-      "population_2024": 2172,
-      "populations_history": [
+      "population_history": [
         {
           "population": 2227,
           "year": 2015
@@ -802,8 +765,7 @@
       "ten_digit_code": "0304930042",
       "correspondence_code": "034930042",
       "urban_rural": "Rural",
-      "population_2024": 4904,
-      "populations_history": [
+      "population_history": [
         {
           "population": 4989,
           "year": 2015
@@ -823,8 +785,7 @@
       "ten_digit_code": "0304930043",
       "correspondence_code": "034930043",
       "urban_rural": "Rural",
-      "population_2024": 1042,
-      "populations_history": [
+      "population_history": [
         {
           "population": 906,
           "year": 2015
@@ -844,8 +805,7 @@
       "ten_digit_code": "0304930044",
       "correspondence_code": "034930044",
       "urban_rural": "Rural",
-      "population_2024": 1138,
-      "populations_history": [
+      "population_history": [
         {
           "population": 851,
           "year": 2015
@@ -865,8 +825,7 @@
       "ten_digit_code": "0304930045",
       "correspondence_code": "034930045",
       "urban_rural": "Urban",
-      "population_2024": 5534,
-      "populations_history": [
+      "population_history": [
         {
           "population": 5581,
           "year": 2015
@@ -886,8 +845,7 @@
       "ten_digit_code": "0304930046",
       "correspondence_code": "034930046",
       "urban_rural": "Urban",
-      "population_2024": 3733,
-      "populations_history": [
+      "population_history": [
         {
           "population": 3409,
           "year": 2015
@@ -907,8 +865,7 @@
       "ten_digit_code": "0304930047",
       "correspondence_code": "034930047",
       "urban_rural": "Rural",
-      "population_2024": 2830,
-      "populations_history": [
+      "population_history": [
         {
           "population": 2454,
           "year": 2015
@@ -928,8 +885,7 @@
       "ten_digit_code": "0304930048",
       "correspondence_code": "034930048",
       "urban_rural": "Rural",
-      "population_2024": 1495,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1374,
           "year": 2015
@@ -949,8 +905,7 @@
       "ten_digit_code": "0304930049",
       "correspondence_code": "034930049",
       "urban_rural": "Rural",
-      "population_2024": 2015,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1470,
           "year": 2015
@@ -970,8 +925,7 @@
       "ten_digit_code": "0304930050",
       "correspondence_code": "034930050",
       "urban_rural": "Urban",
-      "population_2024": 3818,
-      "populations_history": [
+      "population_history": [
         {
           "population": 3340,
           "year": 2015
@@ -991,8 +945,7 @@
       "ten_digit_code": "0304930051",
       "correspondence_code": "034930051",
       "urban_rural": "Urban",
-      "population_2024": 6485,
-      "populations_history": [
+      "population_history": [
         {
           "population": 6435,
           "year": 2015
@@ -1012,8 +965,7 @@
       "ten_digit_code": "0304930052",
       "correspondence_code": "034930052",
       "urban_rural": "Rural",
-      "population_2024": 2791,
-      "populations_history": [
+      "population_history": [
         {
           "population": 2747,
           "year": 2015
@@ -1033,8 +985,7 @@
       "ten_digit_code": "0304930053",
       "correspondence_code": "034930053",
       "urban_rural": "Rural",
-      "population_2024": 3011,
-      "populations_history": [
+      "population_history": [
         {
           "population": 2771,
           "year": 2015
@@ -1054,8 +1005,7 @@
       "ten_digit_code": "0304930054",
       "correspondence_code": "034930054",
       "urban_rural": "Rural",
-      "population_2024": 2454,
-      "populations_history": [
+      "population_history": [
         {
           "population": 2053,
           "year": 2015
@@ -1075,8 +1025,7 @@
       "ten_digit_code": "0304930055",
       "correspondence_code": "034930055",
       "urban_rural": "Rural",
-      "population_2024": 4810,
-      "populations_history": [
+      "population_history": [
         {
           "population": 4042,
           "year": 2015
@@ -1096,8 +1045,7 @@
       "ten_digit_code": "0304930056",
       "correspondence_code": "034930056",
       "urban_rural": "Rural",
-      "population_2024": 1251,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1093,
           "year": 2015
@@ -1117,8 +1065,7 @@
       "ten_digit_code": "0304930057",
       "correspondence_code": "034930057",
       "urban_rural": "Rural",
-      "population_2024": 1866,
-      "populations_history": [
+      "population_history": [
         {
           "population": 1450,
           "year": 2015

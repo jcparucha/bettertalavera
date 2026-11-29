@@ -19,9 +19,16 @@ import {
   useActiveTooltipDataPoints,
   useIsTooltipActive,
 } from 'recharts';
-import populationData from '../../../data/statistics/2024-barangays-population.json';
+import municipalityPopulationData from '../../../data/statistics/population-data.json';
+import type {
+  BarangayPopulation,
+  MunicipalityPopulationsData,
+  StatisticsData,
+} from '../../../types/statistics';
 import { SectionHeader } from '../SectionHeader';
-import { StatisticsData } from '../statistics';
+
+const populationData =
+  municipalityPopulationData as MunicipalityPopulationsData;
 
 const chartColors = [
   '#4f46e5',
@@ -42,13 +49,12 @@ const formatPopulation = (population: number) =>
 const formatShare = (population: number, totalPopulation: number) =>
   new Intl.NumberFormat('en-PH', {
     style: 'percent',
+    minimumFractionDigits: 2,
     maximumFractionDigits: 2,
   }).format(population / totalPopulation);
 
 const getNameByPopulation = (data: ChartDatum[], population: number): string =>
   data.filter(barangay => barangay.population === population)[0].name;
-
-type Barangay = (typeof populationData.barangays)[number];
 
 type ChartDatum = {
   name: string;
@@ -189,10 +195,11 @@ function TopBarangays({
   totalPopulation,
   scalePopulation,
 }: {
-  barangays: Barangay[];
+  barangays: BarangayPopulation[];
   totalPopulation: number;
   scalePopulation: number;
 }) {
+  console.log(barangays);
   return (
     <div>
       <h4 className="mb-1 text-lg font-semibold text-gray-900">
@@ -209,7 +216,7 @@ function TopBarangays({
             barangay={barangay.barangay}
             population={{
               top: scalePopulation,
-              current: barangay.population_2024,
+              current: barangay.population_latest,
               total: totalPopulation,
             }}
           />
@@ -224,12 +231,12 @@ function OtherBarangays({
   totalPopulation,
   scalePopulation,
 }: {
-  barangays: Barangay[];
+  barangays: BarangayPopulation[];
   totalPopulation: number;
   scalePopulation: number;
 }) {
   const totalOtherPopulation = barangays.reduce(
-    (total, barangay) => total + barangay.population_2024,
+    (total, barangay) => total + barangay.population_latest,
     0
   );
 
@@ -257,7 +264,7 @@ function OtherBarangays({
             isTop10={false}
             population={{
               top: scalePopulation,
-              current: barangay.population_2024,
+              current: barangay.population_latest,
               total: totalPopulation,
             }}
           />
@@ -269,21 +276,31 @@ function OtherBarangays({
 
 // TODO - review code changes and make each component has their own files
 export default function BarangayPopulation({ data }: { data: StatisticsData }) {
-  const sortedBarangays = [...populationData.barangays].sort(
-    (first, second) =>
-      second.population_2024 - first.population_2024 ||
-      first.barangay.localeCompare(second.barangay)
-  );
+  const sortedBarangays = populationData.barangays
+    .map(barangay => ({
+      ...barangay,
+      // add `population_latest` property
+      // sort `population_history` by YEAR in DESC order
+      // get the first `population_history` population (latest) value
+      population_latest: [...barangay.population_history].sort(
+        (a, b) => b.year - a.year
+      )[0].population,
+    }))
+    .sort(
+      (first, second) =>
+        second.population_latest - first.population_latest ||
+        first.barangay.localeCompare(second.barangay)
+    );
 
   // the top barangay population count
-  const scalePopulation = sortedBarangays[0].population_2024;
+  const scalePopulation = sortedBarangays[0].population_latest;
   const topBarangays = sortedBarangays.slice(0, 10);
   const otherBarangays = sortedBarangays.slice(10);
 
   const chartData: ChartDatum[] = [
     ...topBarangays.map((barangay, index) => ({
       name: barangay.barangay,
-      population: barangay.population_2024,
+      population: barangay.population_latest,
       fill: chartColors[index],
     })),
   ];

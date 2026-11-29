@@ -1,9 +1,10 @@
 /**
  * SECTION: BarangayPopulation
  * TODO - ✅ General: Review deprecated `Cell` component, and adjust the width between Barangays and the horizontal line
- *  - UI Adjustment: Adjust Pie to have better Custom Active Pie Chart
+ *  - ❌ UI Adjustment: Adjust Pie to have better Custom Active Pie Chart
  *    - https://recharts.github.io/en-US/examples/CustomActiveShapePieChart/
- *  - UI Adjustment: Adjust to use rounded Pie chard instead
+ *    - Status: No need
+ *  - ✅ UI Adjustment: Adjust to use rounded Pie chard instead
  *    - https://recharts.github.io/en-US/examples/PieChartWithPaddingAngle/
  *
  */
@@ -15,22 +16,24 @@ import {
   ResponsiveContainer,
   Sector,
   Tooltip,
+  useActiveTooltipDataPoints,
+  useIsTooltipActive,
 } from 'recharts';
 import populationData from '../../../data/statistics/2024-barangays-population.json';
 import { SectionHeader } from '../SectionHeader';
 import { StatisticsData } from '../statistics';
 
 const chartColors = [
-  '#2563eb',
-  '#16a34a',
-  '#f59e0b',
-  '#9333ea',
-  '#0891b2',
-  '#ea580c',
-  '#db2777',
-  '#65a30d',
   '#4f46e5',
-  '#0d9488',
+  '#60a5fa',
+  '#34d399',
+  '#fbbf24',
+  '#a78bfa',
+  '#f472b6',
+  '#fb7185',
+  '#2dd4bf',
+  '#f97316',
+  '#94a3b8',
 ];
 
 const formatPopulation = (population: number) =>
@@ -42,6 +45,9 @@ const formatShare = (population: number, totalPopulation: number) =>
     maximumFractionDigits: 2,
   }).format(population / totalPopulation);
 
+const getNameByPopulation = (data: ChartDatum[], population: number): string =>
+  data.filter(barangay => barangay.population === population)[0].name;
+
 type Barangay = (typeof populationData.barangays)[number];
 
 type ChartDatum = {
@@ -51,7 +57,21 @@ type ChartDatum = {
 };
 
 function PieShape(props: PieSectorShapeProps) {
-  return <Sector {...props} fill={chartColors[props.index]} />;
+  const p = useActiveTooltipDataPoints();
+  const isAnyPieActive = useIsTooltipActive();
+  const isThisPieActive = isAnyPieActive && props.payload === p?.[0];
+
+  const fillOpacity = isAnyPieActive && !isThisPieActive ? 0.5 : 1;
+
+  return (
+    <Sector
+      {...props}
+      className="outline-none hover:drop-shadow-md hover:drop-shadow-gray-700"
+      fill={chartColors[props.index]}
+      fillOpacity={fillOpacity}
+      style={{ transition: 'fill-opacity 0.3s ease' }}
+    />
+  );
 }
 
 function PieChart({
@@ -65,26 +85,29 @@ function PieChart({
     <div
       className="h-100 w-full"
       role="img"
-      aria-label="Pie chart showing the population of Talavera's ten largest barangays and all other barangays"
+      aria-label="Pie chart showing the population of Talavera's ten largest barangays"
     >
       <ResponsiveContainer width="100%" height="100%">
-        <RechartsPieChart>
+        <RechartsPieChart style={{ aspectRatio: 1 }}>
           <Pie
             data={data}
             dataKey="population"
             nameKey="name"
-            cx="50%"
-            cy="50%"
-            outerRadius="90%"
-            stroke="#ffffff"
-            strokeWidth={2}
+            // innerRadius="2%"
+            outerRadius="100%"
+            cornerRadius="8%"
             shape={PieShape}
           />
           <Tooltip
             formatter={value => [
               `${formatPopulation(Number(value))} (${formatShare(Number(value), totalPopulation)} of total)`,
-              'Population',
+              getNameByPopulation(data, Number(value)),
             ]}
+            contentStyle={{
+              borderRadius: 16,
+              boxShadow: '0px 2px 4px #99c2f7',
+              border: '2px solid #3385ef',
+            }}
           />
         </RechartsPieChart>
       </ResponsiveContainer>

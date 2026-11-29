@@ -1,13 +1,19 @@
 /**
  * SECTION: BarangayPopulation
- * TODO - General: Review deprecated `Cell` component, and adjust the width between Barangays and the horizontal line
+ * TODO - ✅ General: Review deprecated `Cell` component, and adjust the width between Barangays and the horizontal line
+ *  - UI Adjustment: Adjust Pie to have better Custom Active Pie Chart
+ *    - https://recharts.github.io/en-US/examples/CustomActiveShapePieChart/
+ *  - UI Adjustment: Adjust to use rounded Pie chard instead
+ *    - https://recharts.github.io/en-US/examples/PieChartWithPaddingAngle/
+ *
  */
 
 import {
-  Cell, // TODO - check alternative for deprecated `Cell`
   Pie,
+  PieSectorShapeProps,
   PieChart as RechartsPieChart,
   ResponsiveContainer,
+  Sector,
   Tooltip,
 } from 'recharts';
 import populationData from '../../../data/statistics/2024-barangays-population.json';
@@ -41,8 +47,12 @@ type Barangay = (typeof populationData.barangays)[number];
 type ChartDatum = {
   name: string;
   population: number;
-  color: string;
+  fill: string;
 };
+
+function PieShape(props: PieSectorShapeProps) {
+  return <Sector {...props} fill={chartColors[props.index]} />;
+}
 
 function PieChart({
   data,
@@ -68,11 +78,8 @@ function PieChart({
             outerRadius="90%"
             stroke="#ffffff"
             strokeWidth={2}
-          >
-            {data.map(item => (
-              <Cell key={item.name} fill={item.color} />
-            ))}
-          </Pie>
+            shape={PieShape}
+          />
           <Tooltip
             formatter={value => [
               `${formatPopulation(Number(value))} (${formatShare(Number(value), totalPopulation)} of total)`,
@@ -234,21 +241,13 @@ export default function BarangayPopulation({ data }: { data: StatisticsData }) {
   const scalePopulation = sortedBarangays[0].population_2024;
   const topBarangays = sortedBarangays.slice(0, 10);
   const otherBarangays = sortedBarangays.slice(10);
-  const topTenPopulation = topBarangays.reduce(
-    (total, barangay) => total + barangay.population_2024,
-    0
-  );
+
   const chartData: ChartDatum[] = [
     ...topBarangays.map((barangay, index) => ({
       name: barangay.barangay,
       population: barangay.population_2024,
-      color: chartColors[index],
+      fill: chartColors[index],
     })),
-    {
-      name: 'Other barangays',
-      population: populationData.total_population - topTenPopulation,
-      color: '#676767',
-    },
   ];
 
   return (

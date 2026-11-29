@@ -7,22 +7,16 @@
   "total_population": 137444,
   "populations_history": [
     {
-      "id": 7435,
-      "population": " 124,829 ",
-      "year": 2015,
-      "psgc": "0304930000"
+      "population": 124829,
+      "year": 2015
     },
     {
-      "id": 51220,
-      "population": " 132,338 ",
-      "year": 2020,
-      "psgc": "0304930000"
+      "population": 132338,
+      "year": 2020
     },
     {
-      "id": 98016,
-      "population": "137,444",
-      "year": 2024,
-      "psgc": "0304930000"
+      "population": 137444,
+      "year": 2024
     }
   ],
   "barangays": [
@@ -34,22 +28,16 @@
       "population_2024": 2139,
       "populations_history": [
         {
-          "id": 7436,
-          "population": " 1,781 ",
-          "year": 2015,
-          "psgc": "0304930001"
+          "population": 1781,
+          "year": 2015
         },
         {
-          "id": 51221,
-          "population": " 2,105 ",
-          "year": 2020,
-          "psgc": "0304930001"
+          "population": 2105,
+          "year": 2020
         },
         {
-          "id": 98017,
-          "population": "2,139",
-          "year": 2024,
-          "psgc": "0304930001"
+          "population": 2139,
+          "year": 2024
         }
       ]
     },
@@ -61,22 +49,16 @@
       "population_2024": 2206,
       "populations_history": [
         {
-          "id": 7437,
-          "population": " 1,965 ",
-          "year": 2015,
-          "psgc": "0304930002"
+          "population": 1965,
+          "year": 2015
         },
         {
-          "id": 51222,
-          "population": " 2,090 ",
-          "year": 2020,
-          "psgc": "0304930002"
+          "population": 2090,
+          "year": 2020
         },
         {
-          "id": 98018,
-          "population": "2,206",
-          "year": 2024,
-          "psgc": "0304930002"
+          "population": 2206,
+          "year": 2024
         }
       ]
     },
@@ -88,22 +70,16 @@
       "population_2024": 1720,
       "populations_history": [
         {
-          "id": 7438,
-          "population": " 1,691 ",
-          "year": 2015,
-          "psgc": "0304930003"
+          "population": 1691,
+          "year": 2015
         },
         {
-          "id": 51223,
-          "population": " 1,719 ",
-          "year": 2020,
-          "psgc": "0304930003"
+          "population": 1719,
+          "year": 2020
         },
         {
-          "id": 98019,
-          "population": "1,720",
-          "year": 2024,
-          "psgc": "0304930003"
+          "population": 1720,
+          "year": 2024
         }
       ]
     },
@@ -115,22 +91,16 @@
       "population_2024": 3835,
       "populations_history": [
         {
-          "id": 7439,
-          "population": " 2,612 ",
-          "year": 2015,
-          "psgc": "0304930004"
+          "population": 2612,
+          "year": 2015
         },
         {
-          "id": 51224,
-          "population": " 2,671 ",
-          "year": 2020,
-          "psgc": "0304930004"
+          "population": 2671,
+          "year": 2020
         },
         {
-          "id": 98020,
-          "population": "3,835",
-          "year": 2024,
-          "psgc": "0304930004"
+          "population": 3835,
+          "year": 2024
         }
       ]
     },
@@ -142,22 +112,16 @@
       "population_2024": 3370,
       "populations_history": [
         {
-          "id": 7440,
-          "population": " 4,003 ",
-          "year": 2015,
-          "psgc": "0304930005"
+          "population": 4003,
+          "year": 2015
         },
         {
-          "id": 51225,
-          "population": " 3,724 ",
-          "year": 2020,
-          "psgc": "0304930005"
+          "population": 3724,
+          "year": 2020
         },
         {
-          "id": 98021,
-          "population": "3,370",
-          "year": 2024,
-          "psgc": "0304930005"
+          "population": 3370,
+          "year": 2024
         }
       ]
     },
@@ -169,22 +133,16 @@
       "population_2024": 6863,
       "populations_history": [
         {
-          "id": 7441,
-          "population": " 6,565 ",
-          "year": 2015,
-          "psgc": "0304930006"
+          "population": 6565,
+          "year": 2015
         },
         {
-          "id": 51226,
-          "population": " 6,555 ",
-          "year": 2020,
-          "psgc": "0304930006"
+          "population": 6555,
+          "year": 2020
         },
         {
-          "id": 98022,
-          "population": "6,863",
-          "year": 2024,
-          "psgc": "0304930006"
+          "population": 6863,
+          "year": 2024
         }
       ]
     },
@@ -196,22 +154,16 @@
       "population_2024": 2756,
       "populations_history": [
         {
-          "id": 7442,
-          "population": " 2,489 ",
-          "year": 2015,
-          "psgc": "0304930008"
+          "population": 2489,
+          "year": 2015
         },
         {
-          "id": 51227,
-          "population": " 2,740 ",
-          "year": 2020,
-          "psgc": "0304930008"
+          "population": 2740,
+          "year": 2020
         },
         {
-          "id": 98023,
-          "population": "2,756",
-          "year": 2024,
-          "psgc": "0304930008"
+          "population": 2756,
+          "year": 2024
         }
       ]
     },
@@ -223,22 +175,16 @@
       "population_2024": 4963,
       "populations_history": [
         {
-          "id": 7443,
-          "population": " 4,724 ",
-          "year": 2015,
-          "psgc": "0304930009"
+          "population": 4724,
+          "year": 2015
         },
         {
-          "id": 51228,
-          "population": " 4,924 ",
-          "year": 2020,
-          "psgc": "0304930009"
+          "population": 4924,
+          "year": 2020
         },
         {
-          "id": 98024,
-          "population": "4,963",
-          "year": 2024,
-          "psgc": "0304930009"
+          "population": 4963,
+          "year": 2024
         }
       ]
     },
@@ -250,22 +196,16 @@
       "population_2024": 1680,
       "populations_history": [
         {
-          "id": 7444,
-          "population": " 1,585 ",
-          "year": 2015,
-          "psgc": "0304930010"
+          "population": 1585,
+          "year": 2015
         },
         {
-          "id": 51229,
-          "population": " 1,651 ",
-          "year": 2020,
-          "psgc": "0304930010"
+          "population": 1651,
+          "year": 2020
         },
         {
-          "id": 98025,
-          "population": "1,680",
-          "year": 2024,
-          "psgc": "0304930010"
+          "population": 1680,
+          "year": 2024
         }
       ]
     },
@@ -277,22 +217,16 @@
       "population_2024": 2056,
       "populations_history": [
         {
-          "id": 7445,
-          "population": " 1,914 ",
-          "year": 2015,
-          "psgc": "0304930011"
+          "population": 1914,
+          "year": 2015
         },
         {
-          "id": 51230,
-          "population": " 2,029 ",
-          "year": 2020,
-          "psgc": "0304930011"
+          "population": 2029,
+          "year": 2020
         },
         {
-          "id": 98026,
-          "population": "2,056",
-          "year": 2024,
-          "psgc": "0304930011"
+          "population": 2056,
+          "year": 2024
         }
       ]
     },
@@ -304,22 +238,16 @@
       "population_2024": 1240,
       "populations_history": [
         {
-          "id": 7446,
-          "population": " 1,083 ",
-          "year": 2015,
-          "psgc": "0304930012"
+          "population": 1083,
+          "year": 2015
         },
         {
-          "id": 51231,
-          "population": " 1,110 ",
-          "year": 2020,
-          "psgc": "0304930012"
+          "population": 1110,
+          "year": 2020
         },
         {
-          "id": 98027,
-          "population": "1,240",
-          "year": 2024,
-          "psgc": "0304930012"
+          "population": 1240,
+          "year": 2024
         }
       ]
     },
@@ -331,22 +259,16 @@
       "population_2024": 1941,
       "populations_history": [
         {
-          "id": 7447,
-          "population": " 1,678 ",
-          "year": 2015,
-          "psgc": "0304930013"
+          "population": 1678,
+          "year": 2015
         },
         {
-          "id": 51232,
-          "population": " 1,872 ",
-          "year": 2020,
-          "psgc": "0304930013"
+          "population": 1872,
+          "year": 2020
         },
         {
-          "id": 98028,
-          "population": "1,941",
-          "year": 2024,
-          "psgc": "0304930013"
+          "population": 1941,
+          "year": 2024
         }
       ]
     },
@@ -358,22 +280,16 @@
       "population_2024": 2706,
       "populations_history": [
         {
-          "id": 7448,
-          "population": " 2,298 ",
-          "year": 2015,
-          "psgc": "0304930014"
+          "population": 2298,
+          "year": 2015
         },
         {
-          "id": 51233,
-          "population": " 2,477 ",
-          "year": 2020,
-          "psgc": "0304930014"
+          "population": 2477,
+          "year": 2020
         },
         {
-          "id": 98029,
-          "population": "2,706",
-          "year": 2024,
-          "psgc": "0304930014"
+          "population": 2706,
+          "year": 2024
         }
       ]
     },
@@ -385,22 +301,16 @@
       "population_2024": 5520,
       "populations_history": [
         {
-          "id": 7449,
-          "population": " 5,208 ",
-          "year": 2015,
-          "psgc": "0304930015"
+          "population": 5208,
+          "year": 2015
         },
         {
-          "id": 51234,
-          "population": " 5,013 ",
-          "year": 2020,
-          "psgc": "0304930015"
+          "population": 5013,
+          "year": 2020
         },
         {
-          "id": 98030,
-          "population": "5,520",
-          "year": 2024,
-          "psgc": "0304930015"
+          "population": 5520,
+          "year": 2024
         }
       ]
     },
@@ -412,22 +322,16 @@
       "population_2024": 2095,
       "populations_history": [
         {
-          "id": 7450,
-          "population": " 1,971 ",
-          "year": 2015,
-          "psgc": "0304930016"
+          "population": 1971,
+          "year": 2015
         },
         {
-          "id": 51235,
-          "population": " 2,152 ",
-          "year": 2020,
-          "psgc": "0304930016"
+          "population": 2152,
+          "year": 2020
         },
         {
-          "id": 98031,
-          "population": "2,095",
-          "year": 2024,
-          "psgc": "0304930016"
+          "population": 2095,
+          "year": 2024
         }
       ]
     },
@@ -439,22 +343,16 @@
       "population_2024": 863,
       "populations_history": [
         {
-          "id": 7451,
-          "population": " 953 ",
-          "year": 2015,
-          "psgc": "0304930018"
+          "population": 953,
+          "year": 2015
         },
         {
-          "id": 51236,
-          "population": " 904 ",
-          "year": 2020,
-          "psgc": "0304930018"
+          "population": 904,
+          "year": 2020
         },
         {
-          "id": 98032,
-          "population": "863",
-          "year": 2024,
-          "psgc": "0304930018"
+          "population": 863,
+          "year": 2024
         }
       ]
     },
@@ -466,22 +364,16 @@
       "population_2024": 2005,
       "populations_history": [
         {
-          "id": 7452,
-          "population": " 1,822 ",
-          "year": 2015,
-          "psgc": "0304930019"
+          "population": 1822,
+          "year": 2015
         },
         {
-          "id": 51237,
-          "population": " 1,960 ",
-          "year": 2020,
-          "psgc": "0304930019"
+          "population": 1960,
+          "year": 2020
         },
         {
-          "id": 98033,
-          "population": "2,005",
-          "year": 2024,
-          "psgc": "0304930019"
+          "population": 2005,
+          "year": 2024
         }
       ]
     },
@@ -493,22 +385,16 @@
       "population_2024": 1659,
       "populations_history": [
         {
-          "id": 7453,
-          "population": " 1,445 ",
-          "year": 2015,
-          "psgc": "0304930020"
+          "population": 1445,
+          "year": 2015
         },
         {
-          "id": 51238,
-          "population": " 1,536 ",
-          "year": 2020,
-          "psgc": "0304930020"
+          "population": 1536,
+          "year": 2020
         },
         {
-          "id": 98034,
-          "population": "1,659",
-          "year": 2024,
-          "psgc": "0304930020"
+          "population": 1659,
+          "year": 2024
         }
       ]
     },
@@ -520,22 +406,16 @@
       "population_2024": 1731,
       "populations_history": [
         {
-          "id": 7454,
-          "population": " 1,657 ",
-          "year": 2015,
-          "psgc": "0304930021"
+          "population": 1657,
+          "year": 2015
         },
         {
-          "id": 51239,
-          "population": " 1,653 ",
-          "year": 2020,
-          "psgc": "0304930021"
+          "population": 1653,
+          "year": 2020
         },
         {
-          "id": 98035,
-          "population": "1,731",
-          "year": 2024,
-          "psgc": "0304930021"
+          "population": 1731,
+          "year": 2024
         }
       ]
     },
@@ -547,22 +427,16 @@
       "population_2024": 1330,
       "populations_history": [
         {
-          "id": 7455,
-          "population": " 1,210 ",
-          "year": 2015,
-          "psgc": "0304930022"
+          "population": 1210,
+          "year": 2015
         },
         {
-          "id": 51240,
-          "population": " 1,302 ",
-          "year": 2020,
-          "psgc": "0304930022"
+          "population": 1302,
+          "year": 2020
         },
         {
-          "id": 98036,
-          "population": "1,330",
-          "year": 2024,
-          "psgc": "0304930022"
+          "population": 1330,
+          "year": 2024
         }
       ]
     },
@@ -574,22 +448,16 @@
       "population_2024": 3437,
       "populations_history": [
         {
-          "id": 7456,
-          "population": " 3,202 ",
-          "year": 2015,
-          "psgc": "0304930024"
+          "population": 3202,
+          "year": 2015
         },
         {
-          "id": 51241,
-          "population": " 3,563 ",
-          "year": 2020,
-          "psgc": "0304930024"
+          "population": 3563,
+          "year": 2020
         },
         {
-          "id": 98037,
-          "population": "3,437",
-          "year": 2024,
-          "psgc": "0304930024"
+          "population": 3437,
+          "year": 2024
         }
       ]
     },
@@ -601,22 +469,16 @@
       "population_2024": 1592,
       "populations_history": [
         {
-          "id": 7457,
-          "population": " 1,473 ",
-          "year": 2015,
-          "psgc": "0304930025"
+          "population": 1473,
+          "year": 2015
         },
         {
-          "id": 51242,
-          "population": " 1,535 ",
-          "year": 2020,
-          "psgc": "0304930025"
+          "population": 1535,
+          "year": 2020
         },
         {
-          "id": 98038,
-          "population": "1,592",
-          "year": 2024,
-          "psgc": "0304930025"
+          "population": 1592,
+          "year": 2024
         }
       ]
     },
@@ -628,22 +490,16 @@
       "population_2024": 2049,
       "populations_history": [
         {
-          "id": 7458,
-          "population": " 1,755 ",
-          "year": 2015,
-          "psgc": "0304930026"
+          "population": 1755,
+          "year": 2015
         },
         {
-          "id": 51243,
-          "population": " 2,041 ",
-          "year": 2020,
-          "psgc": "0304930026"
+          "population": 2041,
+          "year": 2020
         },
         {
-          "id": 98039,
-          "population": "2,049",
-          "year": 2024,
-          "psgc": "0304930026"
+          "population": 2049,
+          "year": 2024
         }
       ]
     },
@@ -655,22 +511,16 @@
       "population_2024": 2114,
       "populations_history": [
         {
-          "id": 7459,
-          "population": " 1,832 ",
-          "year": 2015,
-          "psgc": "0304930027"
+          "population": 1832,
+          "year": 2015
         },
         {
-          "id": 51244,
-          "population": " 2,019 ",
-          "year": 2020,
-          "psgc": "0304930027"
+          "population": 2019,
+          "year": 2020
         },
         {
-          "id": 98040,
-          "population": "2,114",
-          "year": 2024,
-          "psgc": "0304930027"
+          "population": 2114,
+          "year": 2024
         }
       ]
     },
@@ -682,22 +532,16 @@
       "population_2024": 896,
       "populations_history": [
         {
-          "id": 7460,
-          "population": " 792 ",
-          "year": 2015,
-          "psgc": "0304930028"
+          "population": 792,
+          "year": 2015
         },
         {
-          "id": 51245,
-          "population": " 816 ",
-          "year": 2020,
-          "psgc": "0304930028"
+          "population": 816,
+          "year": 2020
         },
         {
-          "id": 98041,
-          "population": "896",
-          "year": 2024,
-          "psgc": "0304930028"
+          "population": 896,
+          "year": 2024
         }
       ]
     },
@@ -709,22 +553,16 @@
       "population_2024": 1676,
       "populations_history": [
         {
-          "id": 7461,
-          "population": " 1,613 ",
-          "year": 2015,
-          "psgc": "0304930029"
+          "population": 1613,
+          "year": 2015
         },
         {
-          "id": 51246,
-          "population": " 1,697 ",
-          "year": 2020,
-          "psgc": "0304930029"
+          "population": 1697,
+          "year": 2020
         },
         {
-          "id": 98042,
-          "population": "1,676",
-          "year": 2024,
-          "psgc": "0304930029"
+          "population": 1676,
+          "year": 2024
         }
       ]
     },
@@ -736,22 +574,16 @@
       "population_2024": 2158,
       "populations_history": [
         {
-          "id": 7462,
-          "population": " 1,713 ",
-          "year": 2015,
-          "psgc": "0304930030"
+          "population": 1713,
+          "year": 2015
         },
         {
-          "id": 51247,
-          "population": " 1,746 ",
-          "year": 2020,
-          "psgc": "0304930030"
+          "population": 1746,
+          "year": 2020
         },
         {
-          "id": 98043,
-          "population": "2,158",
-          "year": 2024,
-          "psgc": "0304930030"
+          "population": 2158,
+          "year": 2024
         }
       ]
     },
@@ -763,22 +595,16 @@
       "population_2024": 1427,
       "populations_history": [
         {
-          "id": 7463,
-          "population": " 1,047 ",
-          "year": 2015,
-          "psgc": "0304930031"
+          "population": 1047,
+          "year": 2015
         },
         {
-          "id": 51248,
-          "population": " 1,172 ",
-          "year": 2020,
-          "psgc": "0304930031"
+          "population": 1172,
+          "year": 2020
         },
         {
-          "id": 98044,
-          "population": "1,427",
-          "year": 2024,
-          "psgc": "0304930031"
+          "population": 1427,
+          "year": 2024
         }
       ]
     },
@@ -790,22 +616,16 @@
       "population_2024": 4820,
       "populations_history": [
         {
-          "id": 7464,
-          "population": " 4,427 ",
-          "year": 2015,
-          "psgc": "0304930032"
+          "population": 4427,
+          "year": 2015
         },
         {
-          "id": 51249,
-          "population": " 4,876 ",
-          "year": 2020,
-          "psgc": "0304930032"
+          "population": 4876,
+          "year": 2020
         },
         {
-          "id": 98045,
-          "population": "4,820",
-          "year": 2024,
-          "psgc": "0304930032"
+          "population": 4820,
+          "year": 2024
         }
       ]
     },
@@ -817,22 +637,16 @@
       "population_2024": 2613,
       "populations_history": [
         {
-          "id": 7465,
-          "population": " 1,792 ",
-          "year": 2015,
-          "psgc": "0304930033"
+          "population": 1792,
+          "year": 2015
         },
         {
-          "id": 51250,
-          "population": " 2,022 ",
-          "year": 2020,
-          "psgc": "0304930033"
+          "population": 2022,
+          "year": 2020
         },
         {
-          "id": 98046,
-          "population": "2,613",
-          "year": 2024,
-          "psgc": "0304930033"
+          "population": 2613,
+          "year": 2024
         }
       ]
     },
@@ -844,22 +658,16 @@
       "population_2024": 1118,
       "populations_history": [
         {
-          "id": 7466,
-          "population": " 887 ",
-          "year": 2015,
-          "psgc": "0304930034"
+          "population": 887,
+          "year": 2015
         },
         {
-          "id": 51251,
-          "population": " 961 ",
-          "year": 2020,
-          "psgc": "0304930034"
+          "population": 961,
+          "year": 2020
         },
         {
-          "id": 98047,
-          "population": "1,118",
-          "year": 2024,
-          "psgc": "0304930034"
+          "population": 1118,
+          "year": 2024
         }
       ]
     },
@@ -871,22 +679,16 @@
       "population_2024": 3997,
       "populations_history": [
         {
-          "id": 7467,
-          "population": " 3,536 ",
-          "year": 2015,
-          "psgc": "0304930035"
+          "population": 3536,
+          "year": 2015
         },
         {
-          "id": 51252,
-          "population": " 3,937 ",
-          "year": 2020,
-          "psgc": "0304930035"
+          "population": 3937,
+          "year": 2020
         },
         {
-          "id": 98048,
-          "population": "3,997",
-          "year": 2024,
-          "psgc": "0304930035"
+          "population": 3997,
+          "year": 2024
         }
       ]
     },
@@ -898,22 +700,16 @@
       "population_2024": 1363,
       "populations_history": [
         {
-          "id": 7468,
-          "population": " 1,127 ",
-          "year": 2015,
-          "psgc": "0304930036"
+          "population": 1127,
+          "year": 2015
         },
         {
-          "id": 51253,
-          "population": " 1,301 ",
-          "year": 2020,
-          "psgc": "0304930036"
+          "population": 1301,
+          "year": 2020
         },
         {
-          "id": 98049,
-          "population": "1,363",
-          "year": 2024,
-          "psgc": "0304930036"
+          "population": 1363,
+          "year": 2024
         }
       ]
     },
@@ -925,22 +721,16 @@
       "population_2024": 1174,
       "populations_history": [
         {
-          "id": 7469,
-          "population": " 948 ",
-          "year": 2015,
-          "psgc": "0304930037"
+          "population": 948,
+          "year": 2015
         },
         {
-          "id": 51254,
-          "population": " 1,156 ",
-          "year": 2020,
-          "psgc": "0304930037"
+          "population": 1156,
+          "year": 2020
         },
         {
-          "id": 98050,
-          "population": "1,174",
-          "year": 2024,
-          "psgc": "0304930037"
+          "population": 1174,
+          "year": 2024
         }
       ]
     },
@@ -952,22 +742,16 @@
       "population_2024": 1534,
       "populations_history": [
         {
-          "id": 7470,
-          "population": " 1,638 ",
-          "year": 2015,
-          "psgc": "0304930038"
+          "population": 1638,
+          "year": 2015
         },
         {
-          "id": 51255,
-          "population": " 1,444 ",
-          "year": 2020,
-          "psgc": "0304930038"
+          "population": 1444,
+          "year": 2020
         },
         {
-          "id": 98051,
-          "population": "1,534",
-          "year": 2024,
-          "psgc": "0304930038"
+          "population": 1534,
+          "year": 2024
         }
       ]
     },
@@ -979,22 +763,16 @@
       "population_2024": 1449,
       "populations_history": [
         {
-          "id": 7471,
-          "population": " 1,201 ",
-          "year": 2015,
-          "psgc": "0304930039"
+          "population": 1201,
+          "year": 2015
         },
         {
-          "id": 51256,
-          "population": " 1,405 ",
-          "year": 2020,
-          "psgc": "0304930039"
+          "population": 1405,
+          "year": 2020
         },
         {
-          "id": 98052,
-          "population": "1,449",
-          "year": 2024,
-          "psgc": "0304930039"
+          "population": 1449,
+          "year": 2024
         }
       ]
     },
@@ -1006,22 +784,16 @@
       "population_2024": 2172,
       "populations_history": [
         {
-          "id": 7472,
-          "population": " 2,227 ",
-          "year": 2015,
-          "psgc": "0304930041"
+          "population": 2227,
+          "year": 2015
         },
         {
-          "id": 51257,
-          "population": " 2,243 ",
-          "year": 2020,
-          "psgc": "0304930041"
+          "population": 2243,
+          "year": 2020
         },
         {
-          "id": 98053,
-          "population": "2,172",
-          "year": 2024,
-          "psgc": "0304930041"
+          "population": 2172,
+          "year": 2024
         }
       ]
     },
@@ -1033,22 +805,16 @@
       "population_2024": 4904,
       "populations_history": [
         {
-          "id": 7473,
-          "population": " 4,989 ",
-          "year": 2015,
-          "psgc": "0304930042"
+          "population": 4989,
+          "year": 2015
         },
         {
-          "id": 51258,
-          "population": " 5,162 ",
-          "year": 2020,
-          "psgc": "0304930042"
+          "population": 5162,
+          "year": 2020
         },
         {
-          "id": 98054,
-          "population": "4,904",
-          "year": 2024,
-          "psgc": "0304930042"
+          "population": 4904,
+          "year": 2024
         }
       ]
     },
@@ -1060,22 +826,16 @@
       "population_2024": 1042,
       "populations_history": [
         {
-          "id": 7474,
-          "population": " 906 ",
-          "year": 2015,
-          "psgc": "0304930043"
+          "population": 906,
+          "year": 2015
         },
         {
-          "id": 51259,
-          "population": " 1,016 ",
-          "year": 2020,
-          "psgc": "0304930043"
+          "population": 1016,
+          "year": 2020
         },
         {
-          "id": 98055,
-          "population": "1,042",
-          "year": 2024,
-          "psgc": "0304930043"
+          "population": 1042,
+          "year": 2024
         }
       ]
     },
@@ -1087,22 +847,16 @@
       "population_2024": 1138,
       "populations_history": [
         {
-          "id": 7475,
-          "population": " 851 ",
-          "year": 2015,
-          "psgc": "0304930044"
+          "population": 851,
+          "year": 2015
         },
         {
-          "id": 51260,
-          "population": " 1,017 ",
-          "year": 2020,
-          "psgc": "0304930044"
+          "population": 1017,
+          "year": 2020
         },
         {
-          "id": 98056,
-          "population": "1,138",
-          "year": 2024,
-          "psgc": "0304930044"
+          "population": 1138,
+          "year": 2024
         }
       ]
     },
@@ -1114,22 +868,16 @@
       "population_2024": 5534,
       "populations_history": [
         {
-          "id": 7476,
-          "population": " 5,581 ",
-          "year": 2015,
-          "psgc": "0304930045"
+          "population": 5581,
+          "year": 2015
         },
         {
-          "id": 51261,
-          "population": " 5,445 ",
-          "year": 2020,
-          "psgc": "0304930045"
+          "population": 5445,
+          "year": 2020
         },
         {
-          "id": 98057,
-          "population": "5,534",
-          "year": 2024,
-          "psgc": "0304930045"
+          "population": 5534,
+          "year": 2024
         }
       ]
     },
@@ -1141,22 +889,16 @@
       "population_2024": 3733,
       "populations_history": [
         {
-          "id": 7477,
-          "population": " 3,409 ",
-          "year": 2015,
-          "psgc": "0304930046"
+          "population": 3409,
+          "year": 2015
         },
         {
-          "id": 51262,
-          "population": " 3,651 ",
-          "year": 2020,
-          "psgc": "0304930046"
+          "population": 3651,
+          "year": 2020
         },
         {
-          "id": 98058,
-          "population": "3,733",
-          "year": 2024,
-          "psgc": "0304930046"
+          "population": 3733,
+          "year": 2024
         }
       ]
     },
@@ -1168,22 +910,16 @@
       "population_2024": 2830,
       "populations_history": [
         {
-          "id": 7478,
-          "population": " 2,454 ",
-          "year": 2015,
-          "psgc": "0304930047"
+          "population": 2454,
+          "year": 2015
         },
         {
-          "id": 51263,
-          "population": " 2,667 ",
-          "year": 2020,
-          "psgc": "0304930047"
+          "population": 2667,
+          "year": 2020
         },
         {
-          "id": 98059,
-          "population": "2,830",
-          "year": 2024,
-          "psgc": "0304930047"
+          "population": 2830,
+          "year": 2024
         }
       ]
     },
@@ -1195,22 +931,16 @@
       "population_2024": 1495,
       "populations_history": [
         {
-          "id": 7479,
-          "population": " 1,374 ",
-          "year": 2015,
-          "psgc": "0304930048"
+          "population": 1374,
+          "year": 2015
         },
         {
-          "id": 51264,
-          "population": " 1,481 ",
-          "year": 2020,
-          "psgc": "0304930048"
+          "population": 1481,
+          "year": 2020
         },
         {
-          "id": 98060,
-          "population": "1,495",
-          "year": 2024,
-          "psgc": "0304930048"
+          "population": 1495,
+          "year": 2024
         }
       ]
     },
@@ -1222,22 +952,16 @@
       "population_2024": 2015,
       "populations_history": [
         {
-          "id": 7480,
-          "population": " 1,470 ",
-          "year": 2015,
-          "psgc": "0304930049"
+          "population": 1470,
+          "year": 2015
         },
         {
-          "id": 51265,
-          "population": " 1,786 ",
-          "year": 2020,
-          "psgc": "0304930049"
+          "population": 1786,
+          "year": 2020
         },
         {
-          "id": 98061,
-          "population": "2,015",
-          "year": 2024,
-          "psgc": "0304930049"
+          "population": 2015,
+          "year": 2024
         }
       ]
     },
@@ -1249,22 +973,16 @@
       "population_2024": 3818,
       "populations_history": [
         {
-          "id": 7481,
-          "population": " 3,340 ",
-          "year": 2015,
-          "psgc": "0304930050"
+          "population": 3340,
+          "year": 2015
         },
         {
-          "id": 51266,
-          "population": " 3,750 ",
-          "year": 2020,
-          "psgc": "0304930050"
+          "population": 3750,
+          "year": 2020
         },
         {
-          "id": 98062,
-          "population": "3,818",
-          "year": 2024,
-          "psgc": "0304930050"
+          "population": 3818,
+          "year": 2024
         }
       ]
     },
@@ -1276,22 +994,16 @@
       "population_2024": 6485,
       "populations_history": [
         {
-          "id": 7482,
-          "population": " 6,435 ",
-          "year": 2015,
-          "psgc": "0304930051"
+          "population": 6435,
+          "year": 2015
         },
         {
-          "id": 51267,
-          "population": " 6,542 ",
-          "year": 2020,
-          "psgc": "0304930051"
+          "population": 6542,
+          "year": 2020
         },
         {
-          "id": 98063,
-          "population": "6,485",
-          "year": 2024,
-          "psgc": "0304930051"
+          "population": 6485,
+          "year": 2024
         }
       ]
     },
@@ -1303,22 +1015,16 @@
       "population_2024": 2791,
       "populations_history": [
         {
-          "id": 7483,
-          "population": " 2,747 ",
-          "year": 2015,
-          "psgc": "0304930052"
+          "population": 2747,
+          "year": 2015
         },
         {
-          "id": 51268,
-          "population": " 2,769 ",
-          "year": 2020,
-          "psgc": "0304930052"
+          "population": 2769,
+          "year": 2020
         },
         {
-          "id": 98064,
-          "population": "2,791",
-          "year": 2024,
-          "psgc": "0304930052"
+          "population": 2791,
+          "year": 2024
         }
       ]
     },
@@ -1330,22 +1036,16 @@
       "population_2024": 3011,
       "populations_history": [
         {
-          "id": 7484,
-          "population": " 2,771 ",
-          "year": 2015,
-          "psgc": "0304930053"
+          "population": 2771,
+          "year": 2015
         },
         {
-          "id": 51269,
-          "population": " 3,240 ",
-          "year": 2020,
-          "psgc": "0304930053"
+          "population": 3240,
+          "year": 2020
         },
         {
-          "id": 98065,
-          "population": "3,011",
-          "year": 2024,
-          "psgc": "0304930053"
+          "population": 3011,
+          "year": 2024
         }
       ]
     },
@@ -1357,22 +1057,16 @@
       "population_2024": 2454,
       "populations_history": [
         {
-          "id": 7485,
-          "population": " 2,053 ",
-          "year": 2015,
-          "psgc": "0304930054"
+          "population": 2053,
+          "year": 2015
         },
         {
-          "id": 51270,
-          "population": " 2,411 ",
-          "year": 2020,
-          "psgc": "0304930054"
+          "population": 2411,
+          "year": 2020
         },
         {
-          "id": 98066,
-          "population": "2,454",
-          "year": 2024,
-          "psgc": "0304930054"
+          "population": 2454,
+          "year": 2024
         }
       ]
     },
@@ -1384,22 +1078,16 @@
       "population_2024": 4810,
       "populations_history": [
         {
-          "id": 7486,
-          "population": " 4,042 ",
-          "year": 2015,
-          "psgc": "0304930055"
+          "population": 4042,
+          "year": 2015
         },
         {
-          "id": 51271,
-          "population": " 4,455 ",
-          "year": 2020,
-          "psgc": "0304930055"
+          "population": 4455,
+          "year": 2020
         },
         {
-          "id": 98067,
-          "population": "4,810",
-          "year": 2024,
-          "psgc": "0304930055"
+          "population": 4810,
+          "year": 2024
         }
       ]
     },
@@ -1411,22 +1099,16 @@
       "population_2024": 1251,
       "populations_history": [
         {
-          "id": 7487,
-          "population": " 1,093 ",
-          "year": 2015,
-          "psgc": "0304930056"
+          "population": 1093,
+          "year": 2015
         },
         {
-          "id": 51272,
-          "population": " 1,200 ",
-          "year": 2020,
-          "psgc": "0304930056"
+          "population": 1200,
+          "year": 2020
         },
         {
-          "id": 98068,
-          "population": "1,251",
-          "year": 2024,
-          "psgc": "0304930056"
+          "population": 1251,
+          "year": 2024
         }
       ]
     },
@@ -1438,22 +1120,16 @@
       "population_2024": 1866,
       "populations_history": [
         {
-          "id": 7488,
-          "population": " 1,450 ",
-          "year": 2015,
-          "psgc": "0304930057"
+          "population": 1450,
+          "year": 2015
         },
         {
-          "id": 51273,
-          "population": " 1,625 ",
-          "year": 2020,
-          "psgc": "0304930057"
+          "population": 1625,
+          "year": 2020
         },
         {
-          "id": 98069,
-          "population": "1,866",
-          "year": 2024,
-          "psgc": "0304930057"
+          "population": 1866,
+          "year": 2024
         }
       ]
     }

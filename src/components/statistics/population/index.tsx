@@ -115,6 +115,75 @@ function PieChart({
   );
 }
 
+const top3Colors = [
+  'bg-amber-100 text-amber-800',
+  'bg-slate-200 text-slate-700',
+  'bg-orange-100 text-orange-800',
+];
+
+function BarangayRank({
+  barangay,
+  index,
+  population,
+  isTop10 = true,
+}: {
+  barangay: string;
+  index: number;
+  isTop10?: boolean;
+  population: {
+    top: number;
+    current: number;
+    total: number;
+  };
+}) {
+  const rank = isTop10 ? index + 1 : index + 11;
+  const rankColor = isTop10 && index < 3 ? top3Colors[index] : 'text-gray-600';
+
+  return (
+    <li className={'flex gap-2 flex-col md:flex-row'}>
+      <div className="text-md flex gap-2 w-full md:max-w-50">
+        <span
+          aria-label={`Rank ${rank}`}
+          className={`flex size-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ${rankColor}`}
+        >
+          #{rank}.
+        </span>
+
+        <span className="flex min-w-0 items-center gap-2 text-gray-800">
+          {isTop10 && (
+            <span
+              aria-hidden="true"
+              className="size-3 shrink-0 rounded-sm"
+              style={{ backgroundColor: chartColors[index] }}
+            />
+          )}
+          <span className="truncate">{barangay}</span>
+        </span>
+      </div>
+
+      <div className="w-full grid grid-cols-[minmax(0,1fr)_7rem] items-center">
+        <span
+          role="img"
+          aria-label={`${formatShare(population.current, population.top)} of the largest barangay's population`}
+          className="relative h-3.5 min-w-0 overflow-hidden rounded-full bg-primary-50"
+        >
+          <span
+            aria-hidden="true"
+            className="absolute inset-y-0 left-0 rounded-full bg-blue-600"
+            style={{
+              width: `${Math.min((population.current / population.top) * 100, 100)}%`,
+            }}
+          />
+        </span>
+        <span className="w-28 text-sm text-right tabular-nums text-gray-600">
+          {formatPopulation(population.current)} (
+          {formatShare(population.current, population.total)})
+        </span>
+      </div>
+    </li>
+  );
+}
+
 function TopBarangays({
   barangays,
   totalPopulation,
@@ -134,52 +203,16 @@ function TopBarangays({
       </p>
       <ol className="space-y-2">
         {barangays.map((barangay, index) => (
-          <li
+          <BarangayRank
             key={barangay.ten_digit_code}
-            // TODO adjust spacing between barangay name and horizontal line on md, lg, xl
-            className="grid grid-cols-[1.75rem_minmax(0,1.4fr)_minmax(2rem,1fr)_7rem] items-center gap-3 text-sm"
-          >
-            <span
-              aria-label={`Rank ${index + 1}`}
-              className={`flex size-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ${
-                index === 0
-                  ? 'bg-amber-100 text-amber-800'
-                  : index === 1
-                    ? 'bg-slate-200 text-slate-700'
-                    : index === 2
-                      ? 'bg-orange-100 text-orange-800'
-                      : 'text-gray-500'
-              }`}
-            >
-              #{index + 1}.
-            </span>
-            <span className="flex min-w-0 items-center gap-2 text-gray-800">
-              <span
-                aria-hidden="true"
-                className="size-3 shrink-0 rounded-sm"
-                style={{ backgroundColor: chartColors[index] }}
-              />
-              <span className="truncate">{barangay.barangay}</span>
-            </span>
-            {/* TODO - create reusable component for TopBarangays and OtherBarangays */}
-            <span
-              role="img"
-              aria-label={`${formatShare(barangay.population_2024, scalePopulation)} of the largest barangay's population`}
-              className="relative h-2 min-w-0 overflow-hidden rounded-full bg-gray-200"
-            >
-              <span
-                aria-hidden="true"
-                className="absolute inset-y-0 left-0 rounded-full bg-blue-600"
-                style={{
-                  width: `${Math.min((barangay.population_2024 / scalePopulation) * 100, 100)}%`,
-                }}
-              />
-            </span>
-            <span className="w-28 text-right tabular-nums text-gray-600">
-              {formatPopulation(barangay.population_2024)} (
-              {formatShare(barangay.population_2024, totalPopulation)})
-            </span>
-          </li>
+            index={index}
+            barangay={barangay.barangay}
+            population={{
+              top: scalePopulation,
+              current: barangay.population_2024,
+              total: totalPopulation,
+            }}
+          />
         ))}
       </ol>
     </div>
@@ -206,7 +239,7 @@ function OtherBarangays({
         <span className="flex items-center gap-3">
           <span
             aria-hidden="true"
-            className="size-3 shrink-0 rounded-sm bg-gray-300"
+            className="size-3 shrink-0 rounded-sm bg-secondary-300"
           />
           Other {barangays.length} barangays
         </span>
@@ -217,37 +250,17 @@ function OtherBarangays({
       </summary>
       <ol className="grid gap-x-8 gap-y-3 border-t border-gray-200 px-4 py-4 grid-cols-1 lg:grid-cols-2">
         {barangays.map((barangay, index) => (
-          <li
+          <BarangayRank
             key={barangay.ten_digit_code}
-            className="grid grid-cols-[1.75rem_minmax(0,1fr)_minmax(1.25rem,0.8fr)_7rem] items-center gap-2 text-sm"
-          >
-            <span
-              aria-label={`Rank ${index + 11}`}
-              className="flex size-7 shrink-0 items-center justify-center text-xs font-medium text-gray-500"
-            >
-              #{index + 11}.
-            </span>
-            <span className="min-w-0 truncate text-gray-800">
-              {barangay.barangay}
-            </span>
-            <span
-              role="img"
-              aria-label={`${formatShare(barangay.population_2024, scalePopulation)} of the largest barangay's population`}
-              className="relative h-2 min-w-0 overflow-hidden rounded-full bg-gray-200"
-            >
-              <span
-                aria-hidden="true"
-                className="absolute inset-y-0 left-0 rounded-full bg-blue-600"
-                style={{
-                  width: `${Math.min((barangay.population_2024 / scalePopulation) * 100, 100)}%`,
-                }}
-              />
-            </span>
-            <span className="w-28 text-right tabular-nums text-gray-600">
-              {formatPopulation(barangay.population_2024)} (
-              {formatShare(barangay.population_2024, totalPopulation)})
-            </span>
-          </li>
+            index={index}
+            barangay={barangay.barangay}
+            isTop10={false}
+            population={{
+              top: scalePopulation,
+              current: barangay.population_2024,
+              total: totalPopulation,
+            }}
+          />
         ))}
       </ol>
     </details>
@@ -261,6 +274,8 @@ export default function BarangayPopulation({ data }: { data: StatisticsData }) {
       second.population_2024 - first.population_2024 ||
       first.barangay.localeCompare(second.barangay)
   );
+
+  // the top barangay population count
   const scalePopulation = sortedBarangays[0].population_2024;
   const topBarangays = sortedBarangays.slice(0, 10);
   const otherBarangays = sortedBarangays.slice(10);

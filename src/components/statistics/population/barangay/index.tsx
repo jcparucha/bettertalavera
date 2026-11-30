@@ -1,6 +1,6 @@
-import { populationInfo } from '../../../lib/statistics';
-import type { StatisticsData } from '../../../types/statistics';
-import { SectionHeader } from '../SectionHeader';
+import { populationInfo } from '../../../../lib/statistics';
+import type { StatisticsData } from '../../../../types/statistics';
+import { SectionHeader } from '../../SectionHeader';
 import { OtherBarangays, TopBarangays } from './BarangayRankings';
 import { PieChart } from './PieChart';
 

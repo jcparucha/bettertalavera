@@ -12,8 +12,8 @@ import {
   chartColors,
   formatPopulation,
   formatShare,
-} from '../../../lib/statistics';
-import { ChartData } from '../../../types/statistics';
+} from '../../../../lib/statistics';
+import { ChartData } from '../../../../types/statistics';
 
 function PieShape(props: PieSectorShapeProps) {
   const p = useActiveTooltipDataPoints();

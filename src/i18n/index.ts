@@ -2,8 +2,8 @@ import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 
 // Import translation files
-import en from './locales/en.json';
-import fil from './locales/fil.json';
+import en from '@/i18n/locales/en.json';
+import fil from '@/i18n/locales/fil.json';
 
 const resources = {
   en: {

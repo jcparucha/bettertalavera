@@ -1,13 +1,13 @@
-import GovernmentActivitySection from '../components/home/GovernmentActivitySection';
-import HistorySection from '../components/home/HistorySection';
-import ServicesSection from '../components/home/ServicesSection';
-import StatisticsSection from '../components/home/StatisticsSections';
-import WeatherMapSection from '../components/home/WeatherMapSection';
-import Hero from '../components/sections/Hero';
-import SEO from '../components/SEO';
-import { Heading } from '../components/ui/Heading';
-import { Text } from '../components/ui/Text';
-import { useTranslation } from '../hooks/useTranslation';
+import GovernmentActivitySection from '@/components/home/GovernmentActivitySection';
+import HistorySection from '@/components/home/HistorySection';
+import ServicesSection from '@/components/home/ServicesSection';
+import StatisticsSection from '@/components/home/StatisticsSections';
+import WeatherMapSection from '@/components/home/WeatherMapSection';
+import Hero from '@/components/sections/Hero';
+import SEO from '@/components/SEO';
+import { Heading } from '@/components/ui/Heading';
+import { Text } from '@/components/ui/Text';
+import { useTranslation } from '@/hooks/useTranslation';
 
 const Home: React.FC = () => {
   const { t } = useTranslation();

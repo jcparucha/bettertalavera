@@ -1,8 +1,8 @@
 import { Card, CardContent } from '@bettergov/kapwa/card';
-import { useTranslation } from '../../hooks/useTranslation';
-import { IconName } from '../../types/icons';
-import LucideIcon from '../ui/LucideIcon';
-import { Text } from '../ui/Text';
+import { useTranslation } from '@/hooks/useTranslation';
+import { IconName } from '@/types/icons';
+import LucideIcon from '@/components/ui/LucideIcon';
+import { Text } from '@/components/ui/Text';
 
 export type StateBasicKey =
   'population' | 'barangays' | 'classification' | 'landArea';

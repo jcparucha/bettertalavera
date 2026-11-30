@@ -1,16 +1,16 @@
 import { NuqsAdapter } from 'nuqs/adapters/react';
 import { HelmetProvider } from 'react-helmet-async';
 import { Route, BrowserRouter as Router, Routes } from 'react-router';
-import Footer from './components/layout/Footer';
-import Navbar from './components/layout/Navbar';
-import ScrollToTop from './components/ui/ScrollToTop';
-import { isMeilisearchEnabled } from './lib/meilisearch';
-import Document from './pages/Document';
-import Government from './pages/Government';
-import Home from './pages/Home';
-import Search from './pages/Search';
-import Services from './pages/Services';
-import Statistics from './pages/Statistics';
+import Footer from '@/components/layout/Footer';
+import Navbar from '@/components/layout/Navbar';
+import ScrollToTop from '@/components/ui/ScrollToTop';
+import { isMeilisearchEnabled } from '@/lib/meilisearch';
+import Document from '@/pages/Document';
+import Government from '@/pages/Government';
+import Home from '@/pages/Home';
+import Search from '@/pages/Search';
+import Services from '@/pages/Services';
+import Statistics from '@/pages/Statistics';
 
 function App() {
   return (

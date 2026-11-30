@@ -1,13 +1,13 @@
 import { Card, CardContent } from '@bettergov/kapwa/card';
 import { Link } from 'react-router';
-import { useTranslation } from '../../hooks/useTranslation';
-import type { IconName } from '../../types/icons';
-import { Heading } from '../ui/Heading';
-import Section from '../ui/Section';
-import { Text } from '../ui/Text';
+import { useTranslation } from '@/hooks/useTranslation';
+import type { IconName } from '@/types/icons';
+import { Heading } from '@/components/ui/Heading';
+import Section from '@/components/ui/Section';
+import { Text } from '@/components/ui/Text';
 
-import { governmentCategories } from '../../data/yamlLoader';
-import LucideIcon from '../ui/LucideIcon';
+import { governmentCategories } from '@/data/yamlLoader';
+import LucideIcon from '@/components/ui/LucideIcon';
 
 interface Subcategory {
   name: string;

@@ -1,7 +1,7 @@
-import Section from '../components/ui/Section';
-import Breadcrumbs from '../components/ui/Breadcrumbs';
-import { Heading } from '../components/ui/Heading';
-import { Text } from '../components/ui/Text';
+import Section from '@/components/ui/Section';
+import Breadcrumbs from '@/components/ui/Breadcrumbs';
+import { Heading } from '@/components/ui/Heading';
+import { Text } from '@/components/ui/Text';
 import { Banner } from '@bettergov/kapwa/banner';
 import { useParams } from 'react-router';
 import { useEffect, useState } from 'react';
@@ -10,10 +10,10 @@ import remarkGfm from 'remark-gfm';
 import {
   loadMarkdownContent,
   type MarkdownContent,
-} from '../lib/markdownLoader';
-import { createMarkdownComponents } from '../lib/markdownComponents';
+} from '@/lib/markdownLoader';
+import { createMarkdownComponents } from '@/lib/markdownComponents';
 import { Card, CardContent, CardHeader } from '@bettergov/kapwa/card';
-import { getTypographyTheme } from '../lib/typographyThemes';
+import { getTypographyTheme } from '@/lib/typographyThemes';
 import {
   serviceCategories,
   governmentCategories,
@@ -21,8 +21,8 @@ import {
   isNestedCategory,
   type Subcategory,
   type CategoryIndex,
-} from '../data/yamlLoader';
-import SEO from '../components/SEO';
+} from '@/data/yamlLoader';
+import SEO from '@/components/SEO';
 
 interface DocumentProps {
   theme?: string;

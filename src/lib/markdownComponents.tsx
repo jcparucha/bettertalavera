@@ -2,9 +2,9 @@
  * ReactMarkdown components with configurable typography themes
  */
 
-import { type TypographyTheme } from './typographyThemes';
+import { type TypographyTheme } from '@/lib/typographyThemes';
 import { type ReactNode, type HTMLAttributes } from 'react';
-import { TableWithToggle } from './TableWithToggle';
+import { TableWithToggle } from '@/lib/TableWithToggle';
 
 // Extended theme type to include dynamic component keys
 type ExtendedTheme = TypographyTheme & {

@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import { useQueryState } from 'nuqs';
 import { Search as SearchIcon } from 'lucide-react';
-import { searchClient, SEARCH_INDEX } from '../lib/meilisearch';
-import type { SearchHit } from '../lib/meilisearch';
+import { searchClient, SEARCH_INDEX } from '@/lib/meilisearch';
+import type { SearchHit } from '@/lib/meilisearch';
 
 export default function Search() {
   const [query, setQuery] = useQueryState('q', { defaultValue: '' });

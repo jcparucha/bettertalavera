@@ -1,9 +1,9 @@
 import { Link } from 'react-router';
-import { useTranslation } from '../../hooks/useTranslation';
-import BasicStatistics from '../sections/BasicStatistics';
-import { Heading } from '../ui/Heading';
-import LucideIcon from '../ui/LucideIcon';
-import Section from '../ui/Section';
+import { useTranslation } from '@/hooks/useTranslation';
+import BasicStatistics from '@/components/sections/BasicStatistics';
+import { Heading } from '@/components/ui/Heading';
+import LucideIcon from '@/components/ui/LucideIcon';
+import Section from '@/components/ui/Section';
 
 export default function StatisticsSection() {
   const { t } = useTranslation();

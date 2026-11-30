@@ -3,7 +3,7 @@
  */
 
 import { useState } from 'react';
-import { typographyThemes } from '../../lib/typographyThemes';
+import { typographyThemes } from '@/lib/typographyThemes';
 
 interface ThemeSelectorProps {
   currentTheme: string;

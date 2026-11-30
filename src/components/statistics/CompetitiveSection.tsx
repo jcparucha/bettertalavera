@@ -1,7 +1,7 @@
-import { useTranslation } from '../../hooks/useTranslation';
-import { StatisticsSection } from '../../types/statistics';
-import Section from '../ui/Section';
-import { SectionHeader } from './SectionHeader';
+import { useTranslation } from '@/hooks/useTranslation';
+import { StatisticsSection } from '@/types/statistics';
+import Section from '@/components/ui/Section';
+import { SectionHeader } from '@/components/statistics/SectionHeader';
 
 export default function ComptitiveSection() {
   const { t } = useTranslation('statistics');

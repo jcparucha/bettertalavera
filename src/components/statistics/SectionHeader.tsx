@@ -1,7 +1,7 @@
-import { StatisticsData, StatisticsSection } from '../../types/statistics';
-import { Heading } from '../ui/Heading';
-import LucideIcon from '../ui/LucideIcon';
-import { Text } from '../ui/Text';
+import { StatisticsData, StatisticsSection } from '@/types/statistics';
+import { Heading } from '@/components/ui/Heading';
+import LucideIcon from '@/components/ui/LucideIcon';
+import { Text } from '@/components/ui/Text';
 
 export function SectionHeader({
   data,

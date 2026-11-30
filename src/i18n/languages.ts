@@ -1,4 +1,4 @@
-import type { LanguageType } from '../types';
+import type { LanguageType } from '@/types';
 
 export interface LanguageInfo {
   code: LanguageType;

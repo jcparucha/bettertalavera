@@ -1,11 +1,11 @@
-import municipalityPopulationData from '../data/statistics/population-data.json';
+import municipalityPopulationData from '@/data/statistics/population-data.json';
 import {
   AreaNames,
   BarangayPopulation,
   ChartData,
   MunicipalityPopulationData,
   PopulationHistory,
-} from '../types/statistics';
+} from '@/types/statistics';
 
 export const chartColors = [
   '#4f46e5',

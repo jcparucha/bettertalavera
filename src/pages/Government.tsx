@@ -1,17 +1,17 @@
-import Section from '../components/ui/Section';
+import Section from '@/components/ui/Section';
 import { useParams, Link } from 'react-router';
-import { Heading } from '../components/ui/Heading';
-import { Text } from '../components/ui/Text';
+import { Heading } from '@/components/ui/Heading';
+import { Text } from '@/components/ui/Text';
 import {
   governmentCategories,
   getCategorySubcategories,
   type Subcategory,
   type CategoryIndex,
-} from '../data/yamlLoader';
+} from '@/data/yamlLoader';
 import * as LucideIcons from 'lucide-react';
-import Breadcrumbs from '../components/ui/Breadcrumbs';
-import GovernmentActivitySection from '../components/home/GovernmentActivitySection';
-import SEO from '../components/SEO';
+import Breadcrumbs from '@/components/ui/Breadcrumbs';
+import GovernmentActivitySection from '@/components/home/GovernmentActivitySection';
+import SEO from '@/components/SEO';
 import { Card, CardContent } from '@bettergov/kapwa/card';
 import { Banner } from '@bettergov/kapwa/banner';
 import { useState, useEffect } from 'react';

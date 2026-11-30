@@ -10,7 +10,7 @@ import {
   useEffect,
 } from 'react';
 import { Table, List } from 'lucide-react';
-import { type TypographyTheme } from './typographyThemes';
+import { type TypographyTheme } from '@/lib/typographyThemes';
 
 // Helper functions to extract text from React children
 const extractTextFromChildren = (children: ReactNode): string[] => {

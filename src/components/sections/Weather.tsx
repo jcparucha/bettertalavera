@@ -1,13 +1,13 @@
 import { Card, CardContent } from '@bettergov/kapwa/card';
 import { formatDistanceToNowStrict } from 'date-fns';
 import { useEffect, useId, useState } from 'react';
-import { formatHour } from '../../lib/utils';
+import { formatHour } from '@/lib/utils';
 import {
   describeWeather,
   fetchWeatherData,
   type WeatherData,
-} from '../../lib/weather';
-import LucideIcon from '../ui/LucideIcon';
+} from '@/lib/weather';
+import LucideIcon from '@/components/ui/LucideIcon';
 
 export default function Weather({ className }: { className?: string }) {
   const weatherHeadingId = useId();

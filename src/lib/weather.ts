@@ -1,5 +1,5 @@
 import { fetchWeatherApi } from 'openmeteo';
-import type { IconName } from '../types/icons';
+import type { IconName } from '@/types/icons';
 
 export interface WeatherData {
   timezone: string;

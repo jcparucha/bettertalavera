@@ -1,4 +1,4 @@
-import { IconName } from './icons';
+import { IconName } from '@/types/icons';
 
 export interface StatisticsData {
   id: string;

@@ -1,6 +1,6 @@
-import Map from '../sections/Map';
-import Weather from '../sections/Weather';
-import Section from '../ui/Section';
+import Map from '@/components/sections/Map';
+import Weather from '@/components/sections/Weather';
+import Section from '@/components/ui/Section';
 
 export default function WeatherMapSection() {
   return (

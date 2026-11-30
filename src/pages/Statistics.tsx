@@ -1,14 +1,14 @@
-import BasicStatistics from '../components/sections/BasicStatistics';
-import Hero from '../components/sections/Hero';
-import SEO from '../components/SEO';
-import ComptitiveSection from '../components/statistics/CompetitiveSection';
-import FinanceSection from '../components/statistics/FinanceSection';
-import PopulationSection from '../components/statistics/PopulationSection';
-import { SectionHeader } from '../components/statistics/SectionHeader';
-import Breadcrumbs from '../components/ui/Breadcrumbs';
-import Section from '../components/ui/Section';
-import { useTranslation } from '../hooks/useTranslation';
-import { StatisticsSection } from '../types/statistics';
+import BasicStatistics from '@/components/sections/BasicStatistics';
+import Hero from '@/components/sections/Hero';
+import SEO from '@/components/SEO';
+import ComptitiveSection from '@/components/statistics/CompetitiveSection';
+import FinanceSection from '@/components/statistics/FinanceSection';
+import PopulationSection from '@/components/statistics/PopulationSection';
+import { SectionHeader } from '@/components/statistics/SectionHeader';
+import Breadcrumbs from '@/components/ui/Breadcrumbs';
+import Section from '@/components/ui/Section';
+import { useTranslation } from '@/hooks/useTranslation';
+import { StatisticsSection } from '@/types/statistics';
 
 export default function Statistics() {
   const { t } = useTranslation('statistics');

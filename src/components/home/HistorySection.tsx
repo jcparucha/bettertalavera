@@ -1,8 +1,8 @@
-import { useTranslation } from '../../hooks/useTranslation';
-import { Heading } from '../ui/Heading';
-import Section from '../ui/Section';
-import Facts from './history/Facts';
-import Timeline from './history/Timeline';
+import { useTranslation } from '@/hooks/useTranslation';
+import { Heading } from '@/components/ui/Heading';
+import Section from '@/components/ui/Section';
+import Facts from '@/components/home/history/Facts';
+import Timeline from '@/components/home/history/Timeline';
 
 export default function HistorySection() {
   const { t } = useTranslation('history');

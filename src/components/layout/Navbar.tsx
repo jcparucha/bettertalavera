@@ -7,12 +7,12 @@ import {
   Search,
   CheckCircle2,
 } from 'lucide-react';
-import { mainNavigation } from '../../data/navigation';
-import type { LanguageType } from '../../types/index';
+import { mainNavigation } from '@/data/navigation';
+import type { LanguageType } from '@/types/index';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
-import { LANGUAGES } from '../../i18n/languages';
-import { isMeilisearchEnabled } from '../../lib/meilisearch';
+import { LANGUAGES } from '@/i18n/languages';
+import { isMeilisearchEnabled } from '@/lib/meilisearch';
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);

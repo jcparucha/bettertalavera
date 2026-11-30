@@ -2,7 +2,7 @@ import { Card, CardContent } from '@bettergov/kapwa/card';
 import { divIcon, type LatLngExpression } from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { MapContainer, Marker, TileLayer } from 'react-leaflet';
-import LucideIcon from '../ui/LucideIcon';
+import LucideIcon from '@/components/ui/LucideIcon';
 
 const longitude = 120.91842047296477;
 const latitude = 15.584260432092078;

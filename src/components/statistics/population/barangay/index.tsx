@@ -1,8 +1,11 @@
-import { populationInfo } from '../../../../lib/statistics';
-import type { StatisticsData } from '../../../../types/statistics';
-import { SectionHeader } from '../../SectionHeader';
-import { OtherBarangays, TopBarangays } from './BarangayRankings';
-import { PieChart } from './PieChart';
+import { populationInfo } from '@/lib/statistics';
+import type { StatisticsData } from '@/types/statistics';
+import { SectionHeader } from '@/components/statistics/SectionHeader';
+import {
+  OtherBarangays,
+  TopBarangays,
+} from '@/components/statistics/population/barangay/BarangayRankings';
+import { PieChart } from '@/components/statistics/population/barangay/PieChart';
 
 const {
   totalPopulation,

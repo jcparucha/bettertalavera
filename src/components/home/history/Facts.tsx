@@ -1,9 +1,9 @@
 import { Card, CardContent } from '@bettergov/kapwa/card';
-import { useIntersectionObserver } from '../../../hooks/useIntersectionObserver';
-import { useTranslation } from '../../../hooks/useTranslation';
-import type { IconName } from '../../../types/icons';
-import LucideIcon from '../../ui/LucideIcon';
-import { Text } from '../../ui/Text';
+import { useIntersectionObserver } from '@/hooks/useIntersectionObserver';
+import { useTranslation } from '@/hooks/useTranslation';
+import type { IconName } from '@/types/icons';
+import LucideIcon from '@/components/ui/LucideIcon';
+import { Text } from '@/components/ui/Text';
 
 export interface FactItem {
   icon: IconName;

@@ -8,9 +8,9 @@ import {
   useActiveTooltipDataPoints,
   useIsTooltipActive,
 } from 'recharts';
-import { chartColors } from '../../../../lib/statistics';
-import { formatPopulation, formatShare } from '../../../../lib/utils';
-import { ChartData } from '../../../../types/statistics';
+import { chartColors } from '@/lib/statistics';
+import { formatPopulation, formatShare } from '@/lib/utils';
+import { ChartData } from '@/types/statistics';
 
 function PieShape(props: PieSectorShapeProps) {
   const p = useActiveTooltipDataPoints();

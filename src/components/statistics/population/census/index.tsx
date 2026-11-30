@@ -1,5 +1,5 @@
-import { StatisticsData } from '../../../../types/statistics';
-import { SectionHeader } from '../../SectionHeader';
+import { StatisticsData } from '@/types/statistics';
+import { SectionHeader } from '@/components/statistics/SectionHeader';
 
 export default function BarangayCensus({ data }: { data: StatisticsData }) {
   return (

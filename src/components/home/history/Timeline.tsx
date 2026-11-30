@@ -1,6 +1,6 @@
-import { useIntersectionObserver } from '../../../hooks/useIntersectionObserver';
-import { useTranslation } from '../../../hooks/useTranslation';
-import { cn } from '../../../lib/utils';
+import { useIntersectionObserver } from '@/hooks/useIntersectionObserver';
+import { useTranslation } from '@/hooks/useTranslation';
+import { cn } from '@/lib/utils';
 
 export interface TimelineItem {
   event: string;

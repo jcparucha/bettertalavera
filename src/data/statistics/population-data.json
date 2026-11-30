@@ -7,6 +7,10 @@
   "total_population": 137444,
   "population_history": [
     {
+      "year": 2000,
+      "population": 97329
+    },
+    {
       "year": 2010,
       "population": 112515
     },
@@ -31,20 +35,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1239
+        },
+        {
           "year": 2010,
           "population": 1624
         },
         {
-          "population": 1781,
-          "year": 2015
+          "year": 2015,
+          "population": 1781
         },
         {
-          "population": 2105,
-          "year": 2020
+          "year": 2020,
+          "population": 2105
         },
         {
-          "population": 2139,
-          "year": 2024
+          "year": 2024,
+          "population": 2139
         }
       ]
     },
@@ -55,20 +63,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1489
+        },
+        {
           "year": 2010,
           "population": 1736
         },
         {
-          "population": 1965,
-          "year": 2015
+          "year": 2015,
+          "population": 1965
         },
         {
-          "population": 2090,
-          "year": 2020
+          "year": 2020,
+          "population": 2090
         },
         {
-          "population": 2206,
-          "year": 2024
+          "year": 2024,
+          "population": 2206
         }
       ]
     },
@@ -79,20 +91,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 928
+        },
+        {
           "year": 2010,
           "population": 1372
         },
         {
-          "population": 1691,
-          "year": 2015
+          "year": 2015,
+          "population": 1691
         },
         {
-          "population": 1719,
-          "year": 2020
+          "year": 2020,
+          "population": 1719
         },
         {
-          "population": 1720,
-          "year": 2024
+          "year": 2024,
+          "population": 1720
         }
       ]
     },
@@ -103,20 +119,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 2099
+        },
+        {
           "year": 2010,
           "population": 2349
         },
         {
-          "population": 2612,
-          "year": 2015
+          "year": 2015,
+          "population": 2612
         },
         {
-          "population": 2671,
-          "year": 2020
+          "year": 2020,
+          "population": 2671
         },
         {
-          "population": 3835,
-          "year": 2024
+          "year": 2024,
+          "population": 3835
         }
       ]
     },
@@ -127,20 +147,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 2684
+        },
+        {
           "year": 2010,
           "population": 3452
         },
         {
-          "population": 4003,
-          "year": 2015
+          "year": 2015,
+          "population": 4003
         },
         {
-          "population": 3724,
-          "year": 2020
+          "year": 2020,
+          "population": 3724
         },
         {
-          "population": 3370,
-          "year": 2024
+          "year": 2024,
+          "population": 3370
         }
       ]
     },
@@ -151,20 +175,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 6881
+        },
+        {
           "year": 2010,
           "population": 5817
         },
         {
-          "population": 6565,
-          "year": 2015
+          "year": 2015,
+          "population": 6565
         },
         {
-          "population": 6555,
-          "year": 2020
+          "year": 2020,
+          "population": 6555
         },
         {
-          "population": 6863,
-          "year": 2024
+          "year": 2024,
+          "population": 6863
         }
       ]
     },
@@ -175,20 +203,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 2039
+        },
+        {
           "year": 2010,
           "population": 2381
         },
         {
-          "population": 2489,
-          "year": 2015
+          "year": 2015,
+          "population": 2489
         },
         {
-          "population": 2740,
-          "year": 2020
+          "year": 2020,
+          "population": 2740
         },
         {
-          "population": 2756,
-          "year": 2024
+          "year": 2024,
+          "population": 2756
         }
       ]
     },
@@ -199,20 +231,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 3669
+        },
+        {
           "year": 2010,
           "population": 4389
         },
         {
-          "population": 4724,
-          "year": 2015
+          "year": 2015,
+          "population": 4724
         },
         {
-          "population": 4924,
-          "year": 2020
+          "year": 2020,
+          "population": 4924
         },
         {
-          "population": 4963,
-          "year": 2024
+          "year": 2024,
+          "population": 4963
         }
       ]
     },
@@ -223,20 +259,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1168
+        },
+        {
           "year": 2010,
           "population": 1417
         },
         {
-          "population": 1585,
-          "year": 2015
+          "year": 2015,
+          "population": 1585
         },
         {
-          "population": 1651,
-          "year": 2020
+          "year": 2020,
+          "population": 1651
         },
         {
-          "population": 1680,
-          "year": 2024
+          "year": 2024,
+          "population": 1680
         }
       ]
     },
@@ -247,20 +287,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1560
+        },
+        {
           "year": 2010,
           "population": 1826
         },
         {
-          "population": 1914,
-          "year": 2015
+          "year": 2015,
+          "population": 1914
         },
         {
-          "population": 2029,
-          "year": 2020
+          "year": 2020,
+          "population": 2029
         },
         {
-          "population": 2056,
-          "year": 2024
+          "year": 2024,
+          "population": 2056
         }
       ]
     },
@@ -271,20 +315,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 772
+        },
+        {
           "year": 2010,
           "population": 1001
         },
         {
-          "population": 1083,
-          "year": 2015
+          "year": 2015,
+          "population": 1083
         },
         {
-          "population": 1110,
-          "year": 2020
+          "year": 2020,
+          "population": 1110
         },
         {
-          "population": 1240,
-          "year": 2024
+          "year": 2024,
+          "population": 1240
         }
       ]
     },
@@ -295,20 +343,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1284
+        },
+        {
           "year": 2010,
           "population": 1498
         },
         {
-          "population": 1678,
-          "year": 2015
+          "year": 2015,
+          "population": 1678
         },
         {
-          "population": 1872,
-          "year": 2020
+          "year": 2020,
+          "population": 1872
         },
         {
-          "population": 1941,
-          "year": 2024
+          "year": 2024,
+          "population": 1941
         }
       ]
     },
@@ -319,20 +371,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1609
+        },
+        {
           "year": 2010,
           "population": 2052
         },
         {
-          "population": 2298,
-          "year": 2015
+          "year": 2015,
+          "population": 2298
         },
         {
-          "population": 2477,
-          "year": 2020
+          "year": 2020,
+          "population": 2477
         },
         {
-          "population": 2706,
-          "year": 2024
+          "year": 2024,
+          "population": 2706
         }
       ]
     },
@@ -343,20 +399,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 3890
+        },
+        {
           "year": 2010,
           "population": 4438
         },
         {
-          "population": 5208,
-          "year": 2015
+          "year": 2015,
+          "population": 5208
         },
         {
-          "population": 5013,
-          "year": 2020
+          "year": 2020,
+          "population": 5013
         },
         {
-          "population": 5520,
-          "year": 2024
+          "year": 2024,
+          "population": 5520
         }
       ]
     },
@@ -367,20 +427,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1261
+        },
+        {
           "year": 2010,
           "population": 1735
         },
         {
-          "population": 1971,
-          "year": 2015
+          "year": 2015,
+          "population": 1971
         },
         {
-          "population": 2152,
-          "year": 2020
+          "year": 2020,
+          "population": 2152
         },
         {
-          "population": 2095,
-          "year": 2024
+          "year": 2024,
+          "population": 2095
         }
       ]
     },
@@ -391,20 +455,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 705
+        },
+        {
           "year": 2010,
           "population": 812
         },
         {
-          "population": 953,
-          "year": 2015
+          "year": 2015,
+          "population": 953
         },
         {
-          "population": 904,
-          "year": 2020
+          "year": 2020,
+          "population": 904
         },
         {
-          "population": 863,
-          "year": 2024
+          "year": 2024,
+          "population": 863
         }
       ]
     },
@@ -415,20 +483,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1275
+        },
+        {
           "year": 2010,
           "population": 1634
         },
         {
-          "population": 1822,
-          "year": 2015
+          "year": 2015,
+          "population": 1822
         },
         {
-          "population": 1960,
-          "year": 2020
+          "year": 2020,
+          "population": 1960
         },
         {
-          "population": 2005,
-          "year": 2024
+          "year": 2024,
+          "population": 2005
         }
       ]
     },
@@ -439,20 +511,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 997
+        },
+        {
           "year": 2010,
           "population": 1336
         },
         {
-          "population": 1445,
-          "year": 2015
+          "year": 2015,
+          "population": 1445
         },
         {
-          "population": 1536,
-          "year": 2020
+          "year": 2020,
+          "population": 1536
         },
         {
-          "population": 1659,
-          "year": 2024
+          "year": 2024,
+          "population": 1659
         }
       ]
     },
@@ -463,20 +539,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1028
+        },
+        {
           "year": 2010,
           "population": 1336
         },
         {
-          "population": 1657,
-          "year": 2015
+          "year": 2015,
+          "population": 1657
         },
         {
-          "population": 1653,
-          "year": 2020
+          "year": 2020,
+          "population": 1653
         },
         {
-          "population": 1731,
-          "year": 2024
+          "year": 2024,
+          "population": 1731
         }
       ]
     },
@@ -487,20 +567,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1047
+        },
+        {
           "year": 2010,
           "population": 1072
         },
         {
-          "population": 1210,
-          "year": 2015
+          "year": 2015,
+          "population": 1210
         },
         {
-          "population": 1302,
-          "year": 2020
+          "year": 2020,
+          "population": 1302
         },
         {
-          "population": 1330,
-          "year": 2024
+          "year": 2024,
+          "population": 1330
         }
       ]
     },
@@ -511,20 +595,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 2378
+        },
+        {
           "year": 2010,
           "population": 2453
         },
         {
-          "population": 3202,
-          "year": 2015
+          "year": 2015,
+          "population": 3202
         },
         {
-          "population": 3563,
-          "year": 2020
+          "year": 2020,
+          "population": 3563
         },
         {
-          "population": 3437,
-          "year": 2024
+          "year": 2024,
+          "population": 3437
         }
       ]
     },
@@ -535,20 +623,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 941
+        },
+        {
           "year": 2010,
           "population": 1246
         },
         {
-          "population": 1473,
-          "year": 2015
+          "year": 2015,
+          "population": 1473
         },
         {
-          "population": 1535,
-          "year": 2020
+          "year": 2020,
+          "population": 1535
         },
         {
-          "population": 1592,
-          "year": 2024
+          "year": 2024,
+          "population": 1592
         }
       ]
     },
@@ -559,20 +651,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1449
+        },
+        {
           "year": 2010,
           "population": 1746
         },
         {
-          "population": 1755,
-          "year": 2015
+          "year": 2015,
+          "population": 1755
         },
         {
-          "population": 2041,
-          "year": 2020
+          "year": 2020,
+          "population": 2041
         },
         {
-          "population": 2049,
-          "year": 2024
+          "year": 2024,
+          "population": 2049
         }
       ]
     },
@@ -583,20 +679,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1476
+        },
+        {
           "year": 2010,
           "population": 1689
         },
         {
-          "population": 1832,
-          "year": 2015
+          "year": 2015,
+          "population": 1832
         },
         {
-          "population": 2019,
-          "year": 2020
+          "year": 2020,
+          "population": 2019
         },
         {
-          "population": 2114,
-          "year": 2024
+          "year": 2024,
+          "population": 2114
         }
       ]
     },
@@ -607,20 +707,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 603
+        },
+        {
           "year": 2010,
           "population": 703
         },
         {
-          "population": 792,
-          "year": 2015
+          "year": 2015,
+          "population": 792
         },
         {
-          "population": 816,
-          "year": 2020
+          "year": 2020,
+          "population": 816
         },
         {
-          "population": 896,
-          "year": 2024
+          "year": 2024,
+          "population": 896
         }
       ]
     },
@@ -631,20 +735,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1221
+        },
+        {
           "year": 2010,
           "population": 1454
         },
         {
-          "population": 1613,
-          "year": 2015
+          "year": 2015,
+          "population": 1613
         },
         {
-          "population": 1697,
-          "year": 2020
+          "year": 2020,
+          "population": 1697
         },
         {
-          "population": 1676,
-          "year": 2024
+          "year": 2024,
+          "population": 1676
         }
       ]
     },
@@ -655,20 +763,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1307
+        },
+        {
           "year": 2010,
           "population": 1545
         },
         {
-          "population": 1713,
-          "year": 2015
+          "year": 2015,
+          "population": 1713
         },
         {
-          "population": 1746,
-          "year": 2020
+          "year": 2020,
+          "population": 1746
         },
         {
-          "population": 2158,
-          "year": 2024
+          "year": 2024,
+          "population": 2158
         }
       ]
     },
@@ -679,20 +791,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 697
+        },
+        {
           "year": 2010,
           "population": 962
         },
         {
-          "population": 1047,
-          "year": 2015
+          "year": 2015,
+          "population": 1047
         },
         {
-          "population": 1172,
-          "year": 2020
+          "year": 2020,
+          "population": 1172
         },
         {
-          "population": 1427,
-          "year": 2024
+          "year": 2024,
+          "population": 1427
         }
       ]
     },
@@ -703,20 +819,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 3545
+        },
+        {
           "year": 2010,
           "population": 4059
         },
         {
-          "population": 4427,
-          "year": 2015
+          "year": 2015,
+          "population": 4427
         },
         {
-          "population": 4876,
-          "year": 2020
+          "year": 2020,
+          "population": 4876
         },
         {
-          "population": 4820,
-          "year": 2024
+          "year": 2024,
+          "population": 4820
         }
       ]
     },
@@ -727,20 +847,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 954
+        },
+        {
           "year": 2010,
           "population": 1329
         },
         {
-          "population": 1792,
-          "year": 2015
+          "year": 2015,
+          "population": 1792
         },
         {
-          "population": 2022,
-          "year": 2020
+          "year": 2020,
+          "population": 2022
         },
         {
-          "population": 2613,
-          "year": 2024
+          "year": 2024,
+          "population": 2613
         }
       ]
     },
@@ -751,20 +875,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 618
+        },
+        {
           "year": 2010,
           "population": 762
         },
         {
-          "population": 887,
-          "year": 2015
+          "year": 2015,
+          "population": 887
         },
         {
-          "population": 961,
-          "year": 2020
+          "year": 2020,
+          "population": 961
         },
         {
-          "population": 1118,
-          "year": 2024
+          "year": 2024,
+          "population": 1118
         }
       ]
     },
@@ -775,20 +903,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 3075
+        },
+        {
           "year": 2010,
           "population": 3469
         },
         {
-          "population": 3536,
-          "year": 2015
+          "year": 2015,
+          "population": 3536
         },
         {
-          "population": 3937,
-          "year": 2020
+          "year": 2020,
+          "population": 3937
         },
         {
-          "population": 3997,
-          "year": 2024
+          "year": 2024,
+          "population": 3997
         }
       ]
     },
@@ -799,20 +931,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 904
+        },
+        {
           "year": 2010,
           "population": 1039
         },
         {
-          "population": 1127,
-          "year": 2015
+          "year": 2015,
+          "population": 1127
         },
         {
-          "population": 1301,
-          "year": 2020
+          "year": 2020,
+          "population": 1301
         },
         {
-          "population": 1363,
-          "year": 2024
+          "year": 2024,
+          "population": 1363
         }
       ]
     },
@@ -823,20 +959,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1104
+        },
+        {
           "year": 2010,
           "population": 930
         },
         {
-          "population": 948,
-          "year": 2015
+          "year": 2015,
+          "population": 948
         },
         {
-          "population": 1156,
-          "year": 2020
+          "year": 2020,
+          "population": 1156
         },
         {
-          "population": 1174,
-          "year": 2024
+          "year": 2024,
+          "population": 1174
         }
       ]
     },
@@ -847,20 +987,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1488
+        },
+        {
           "year": 2010,
           "population": 1503
         },
         {
-          "population": 1638,
-          "year": 2015
+          "year": 2015,
+          "population": 1638
         },
         {
-          "population": 1444,
-          "year": 2020
+          "year": 2020,
+          "population": 1444
         },
         {
-          "population": 1534,
-          "year": 2024
+          "year": 2024,
+          "population": 1534
         }
       ]
     },
@@ -871,20 +1015,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 903
+        },
+        {
           "year": 2010,
           "population": 1180
         },
         {
-          "population": 1201,
-          "year": 2015
+          "year": 2015,
+          "population": 1201
         },
         {
-          "population": 1405,
-          "year": 2020
+          "year": 2020,
+          "population": 1405
         },
         {
-          "population": 1449,
-          "year": 2024
+          "year": 2024,
+          "population": 1449
         }
       ]
     },
@@ -895,20 +1043,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1645
+        },
+        {
           "year": 2010,
           "population": 1974
         },
         {
-          "population": 2227,
-          "year": 2015
+          "year": 2015,
+          "population": 2227
         },
         {
-          "population": 2243,
-          "year": 2020
+          "year": 2020,
+          "population": 2243
         },
         {
-          "population": 2172,
-          "year": 2024
+          "year": 2024,
+          "population": 2172
         }
       ]
     },
@@ -919,20 +1071,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 4186
+        },
+        {
           "year": 2010,
           "population": 4628
         },
         {
-          "population": 4989,
-          "year": 2015
+          "year": 2015,
+          "population": 4989
         },
         {
-          "population": 5162,
-          "year": 2020
+          "year": 2020,
+          "population": 5162
         },
         {
-          "population": 4904,
-          "year": 2024
+          "year": 2024,
+          "population": 4904
         }
       ]
     },
@@ -943,20 +1099,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 645
+        },
+        {
           "year": 2010,
           "population": 878
         },
         {
-          "population": 906,
-          "year": 2015
+          "year": 2015,
+          "population": 906
         },
         {
-          "population": 1016,
-          "year": 2020
+          "year": 2020,
+          "population": 1016
         },
         {
-          "population": 1042,
-          "year": 2024
+          "year": 2024,
+          "population": 1042
         }
       ]
     },
@@ -967,20 +1127,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 633
+        },
+        {
           "year": 2010,
           "population": 793
         },
         {
-          "population": 851,
-          "year": 2015
+          "year": 2015,
+          "population": 851
         },
         {
-          "population": 1017,
-          "year": 2020
+          "year": 2020,
+          "population": 1017
         },
         {
-          "population": 1138,
-          "year": 2024
+          "year": 2024,
+          "population": 1138
         }
       ]
     },
@@ -991,20 +1155,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 4681
+        },
+        {
           "year": 2010,
           "population": 5332
         },
         {
-          "population": 5581,
-          "year": 2015
+          "year": 2015,
+          "population": 5581
         },
         {
-          "population": 5445,
-          "year": 2020
+          "year": 2020,
+          "population": 5445
         },
         {
-          "population": 5534,
-          "year": 2024
+          "year": 2024,
+          "population": 5534
         }
       ]
     },
@@ -1015,20 +1183,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 2750
+        },
+        {
           "year": 2010,
           "population": 3158
         },
         {
-          "population": 3409,
-          "year": 2015
+          "year": 2015,
+          "population": 3409
         },
         {
-          "population": 3651,
-          "year": 2020
+          "year": 2020,
+          "population": 3651
         },
         {
-          "population": 3733,
-          "year": 2024
+          "year": 2024,
+          "population": 3733
         }
       ]
     },
@@ -1039,20 +1211,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1893
+        },
+        {
           "year": 2010,
           "population": 2107
         },
         {
-          "population": 2454,
-          "year": 2015
+          "year": 2015,
+          "population": 2454
         },
         {
-          "population": 2667,
-          "year": 2020
+          "year": 2020,
+          "population": 2667
         },
         {
-          "population": 2830,
-          "year": 2024
+          "year": 2024,
+          "population": 2830
         }
       ]
     },
@@ -1063,20 +1239,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1275
+        },
+        {
           "year": 2010,
           "population": 1307
         },
         {
-          "population": 1374,
-          "year": 2015
+          "year": 2015,
+          "population": 1374
         },
         {
-          "population": 1481,
-          "year": 2020
+          "year": 2020,
+          "population": 1481
         },
         {
-          "population": 1495,
-          "year": 2024
+          "year": 2024,
+          "population": 1495
         }
       ]
     },
@@ -1087,20 +1267,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1140
+        },
+        {
           "year": 2010,
           "population": 1449
         },
         {
-          "population": 1470,
-          "year": 2015
+          "year": 2015,
+          "population": 1470
         },
         {
-          "population": 1786,
-          "year": 2020
+          "year": 2020,
+          "population": 1786
         },
         {
-          "population": 2015,
-          "year": 2024
+          "year": 2024,
+          "population": 2015
         }
       ]
     },
@@ -1111,20 +1295,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 2634
+        },
+        {
           "year": 2010,
           "population": 3186
         },
         {
-          "population": 3340,
-          "year": 2015
+          "year": 2015,
+          "population": 3340
         },
         {
-          "population": 3750,
-          "year": 2020
+          "year": 2020,
+          "population": 3750
         },
         {
-          "population": 3818,
-          "year": 2024
+          "year": 2024,
+          "population": 3818
         }
       ]
     },
@@ -1135,20 +1323,24 @@
       "urban_rural": "Urban",
       "population_history": [
         {
+          "year": 2000,
+          "population": 4480
+        },
+        {
           "year": 2010,
           "population": 5269
         },
         {
-          "population": 6435,
-          "year": 2015
+          "year": 2015,
+          "population": 6435
         },
         {
-          "population": 6542,
-          "year": 2020
+          "year": 2020,
+          "population": 6542
         },
         {
-          "population": 6485,
-          "year": 2024
+          "year": 2024,
+          "population": 6485
         }
       ]
     },
@@ -1159,20 +1351,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 2207
+        },
+        {
           "year": 2010,
           "population": 2493
         },
         {
-          "population": 2747,
-          "year": 2015
+          "year": 2015,
+          "population": 2747
         },
         {
-          "population": 2769,
-          "year": 2020
+          "year": 2020,
+          "population": 2769
         },
         {
-          "population": 2791,
-          "year": 2024
+          "year": 2024,
+          "population": 2791
         }
       ]
     },
@@ -1183,20 +1379,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 2090
+        },
+        {
           "year": 2010,
           "population": 2440
         },
         {
-          "population": 2771,
-          "year": 2015
+          "year": 2015,
+          "population": 2771
         },
         {
-          "population": 3240,
-          "year": 2020
+          "year": 2020,
+          "population": 3240
         },
         {
-          "population": 3011,
-          "year": 2024
+          "year": 2024,
+          "population": 3011
         }
       ]
     },
@@ -1207,20 +1407,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1655
+        },
+        {
           "year": 2010,
           "population": 1975
         },
         {
-          "population": 2053,
-          "year": 2015
+          "year": 2015,
+          "population": 2053
         },
         {
-          "population": 2411,
-          "year": 2020
+          "year": 2020,
+          "population": 2411
         },
         {
-          "population": 2454,
-          "year": 2024
+          "year": 2024,
+          "population": 2454
         }
       ]
     },
@@ -1231,20 +1435,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 3058
+        },
+        {
           "year": 2010,
           "population": 3749
         },
         {
-          "population": 4042,
-          "year": 2015
+          "year": 2015,
+          "population": 4042
         },
         {
-          "population": 4455,
-          "year": 2020
+          "year": 2020,
+          "population": 4455
         },
         {
-          "population": 4810,
-          "year": 2024
+          "year": 2024,
+          "population": 4810
         }
       ]
     },
@@ -1255,20 +1463,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 950
+        },
+        {
           "year": 2010,
           "population": 1037
         },
         {
-          "population": 1093,
-          "year": 2015
+          "year": 2015,
+          "population": 1093
         },
         {
-          "population": 1200,
-          "year": 2020
+          "year": 2020,
+          "population": 1200
         },
         {
-          "population": 1251,
-          "year": 2024
+          "year": 2024,
+          "population": 1251
         }
       ]
     },
@@ -1279,20 +1491,24 @@
       "urban_rural": "Rural",
       "population_history": [
         {
+          "year": 2000,
+          "population": 1120
+        },
+        {
           "year": 2010,
           "population": 1394
         },
         {
-          "population": 1450,
-          "year": 2015
+          "year": 2015,
+          "population": 1450
         },
         {
-          "population": 1625,
-          "year": 2020
+          "year": 2020,
+          "population": 1625
         },
         {
-          "population": 1866,
-          "year": 2024
+          "year": 2024,
+          "population": 1866
         }
       ]
     }

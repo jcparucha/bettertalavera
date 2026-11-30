@@ -13,6 +13,12 @@ export interface StatisticsSection extends StatisticsData {
   subsections: Record<string, StatisticsData>;
 }
 
+export type ChartData = {
+  name: string;
+  population: number;
+  fill: string;
+};
+
 export type UrbanRural = 'Urban' | 'Rural';
 
 export interface PopulationRecord {
@@ -20,13 +26,16 @@ export interface PopulationRecord {
   year: number;
 }
 
-export interface BarangayPopulation {
+export interface BarangayPopulationRecord {
   barangay: string;
   ten_digit_code: string;
   correspondence_code: string;
   urban_rural: UrbanRural;
-  population_latest: number;
   population_history: PopulationRecord[];
+}
+
+export interface BarangayPopulation extends BarangayPopulationRecord {
+  population_latest: number;
 }
 
 export interface MunicipalityPopulationsData {
@@ -37,5 +46,5 @@ export interface MunicipalityPopulationsData {
   population_source: string;
   total_population: number;
   population_history: PopulationRecord[];
-  barangays: BarangayPopulation[];
+  barangays: BarangayPopulationRecord[];
 }

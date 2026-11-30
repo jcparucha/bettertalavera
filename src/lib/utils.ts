@@ -36,3 +36,13 @@ export function truncateText(text: string, maxLength: number): string {
 export const getRandomNumber = (min: number, max: number): number => {
   return Math.floor(Math.random() * (max - min + 1)) + min;
 };
+
+export const formatPopulation = (population: number) =>
+  new Intl.NumberFormat('en-PH').format(population);
+
+export const formatShare = (population: number, totalPopulation: number) =>
+  new Intl.NumberFormat('en-PH', {
+    style: 'percent',
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  }).format(population / totalPopulation);

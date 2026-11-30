@@ -1,8 +1,5 @@
-import {
-  chartColors,
-  formatPopulation,
-  formatShare,
-} from '../../../../lib/statistics';
+import { chartColors } from '../../../../lib/statistics';
+import { formatPopulation, formatShare } from '../../../../lib/utils';
 import { BarangayPopulation } from '../../../../types/statistics';
 
 const top3Colors = [

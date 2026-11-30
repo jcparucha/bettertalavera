@@ -1,8 +1,10 @@
 import municipalityPopulationData from '../data/statistics/population-data.json';
 import {
+  AreaNames,
   BarangayPopulation,
   ChartData,
-  MunicipalityPopulationsData,
+  MunicipalityPopulationData,
+  PopulationHistory,
 } from '../types/statistics';
 
 export const chartColors = [
@@ -18,28 +20,16 @@ export const chartColors = [
   '#94a3b8',
 ];
 
-export const formatPopulation = (population: number) =>
-  new Intl.NumberFormat('en-PH').format(population);
-
-export const formatShare = (population: number, totalPopulation: number) =>
-  new Intl.NumberFormat('en-PH', {
-    style: 'percent',
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2,
-  }).format(population / totalPopulation);
-
-const populationData =
-  municipalityPopulationData as MunicipalityPopulationsData;
+const populationData = municipalityPopulationData as MunicipalityPopulationData;
 
 const sortedBarangays = populationData.barangays
   .map(barangay => ({
     ...barangay,
     // add `population_latest` property
-    // sort `population_history` by YEAR in DESC order
-    // get the first `population_history` population (latest) value
-    population_latest: [...barangay.population_history].sort(
-      (a, b) => b.year - a.year
-    )[0].population,
+    population_latest: getLatestPopulation(
+      barangay.population_history,
+      barangay.barangay
+    ).population,
   }))
   .sort(
     (first, second) =>
@@ -58,7 +48,10 @@ interface BarangayData {
 }
 
 export const populationInfo = {
-  totalPopulation: populationData.total_population,
+  totalPopulation: getLatestPopulation(
+    populationData.population_history,
+    'Talavera'
+  ).population,
   // the top barangay population count
   largestPopulation: sortedBarangays[0].population_latest,
   topBarangays: topBarangays,
@@ -71,3 +64,22 @@ export const populationInfo = {
     })),
   ],
 } satisfies BarangayData;
+
+function getLatestPopulation(
+  history: PopulationHistory[],
+  name: AreaNames
+): PopulationHistory {
+  if (history.length === 0) {
+    throw new Error('Population history is empty');
+  }
+
+  // sort `population_history` by YEAR in DESC order
+  // get the first `population_history` population (latest) value
+  const latest = [...history].sort((a, b) => b.year - a.year)[0];
+
+  if (!latest) {
+    throw new Error(`Population history is empty for ${name}`);
+  }
+
+  return latest;
+}

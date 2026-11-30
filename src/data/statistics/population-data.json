@@ -2,9 +2,7 @@
   "municipality": "Talavera",
   "as_of": "2025-07-31",
   "total_barangays": 53,
-  "population_census_year": 2024,
   "population_source": "POPCEN",
-  "total_population": 137444,
   "population_history": [
     {
       "year": 1903,

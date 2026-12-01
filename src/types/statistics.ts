@@ -1,5 +1,8 @@
 import { IconName } from '@/types/icons';
 
+export type PopulationSubsection = 'byBarangay' | 'censusYears' | 'growth';
+export type FinanceSubsection = 'income' | 'spending' | 'borrowing';
+
 export interface StatisticsData {
   id: string;
   title: string;
@@ -9,8 +12,10 @@ export interface StatisticsData {
   source?: string;
 }
 
-export interface StatisticsSection extends StatisticsData {
-  subsections: Record<string, StatisticsData>;
+export interface StatisticsSection<
+  TSubsection extends string = string,
+> extends StatisticsData {
+  subsections: Record<TSubsection, StatisticsData>;
 }
 
 export type PieChartData = {

@@ -1,5 +1,6 @@
-import { StatisticsData } from '@/types/statistics';
+import { LineChart } from '@/components/statistics/population/census/LineChart';
 import { SectionHeader } from '@/components/statistics/SectionHeader';
+import { StatisticsData } from '@/types/statistics';
 
 export default function BarangayCensus({ data }: { data: StatisticsData }) {
   return (
@@ -11,6 +12,8 @@ export default function BarangayCensus({ data }: { data: StatisticsData }) {
           descriptionClass="text-gray-700"
         />
       </div>
+
+      <LineChart />
     </>
   );
 }

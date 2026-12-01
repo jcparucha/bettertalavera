@@ -2,8 +2,9 @@ import municipalityPopulationData from '@/data/statistics/population-data.json';
 import {
   AreaNames,
   BarangayPopulation,
-  ChartData,
+  LineChartData,
   MunicipalityPopulationData,
+  PieChartData,
   PopulationHistory,
 } from '@/types/statistics';
 
@@ -44,7 +45,6 @@ interface BarangayData {
   largestPopulation: number;
   topBarangays: BarangayPopulation[];
   otherBarangays: BarangayPopulation[];
-  chartData: ChartData[];
 }
 
 export const populationInfo = {
@@ -56,14 +56,35 @@ export const populationInfo = {
   largestPopulation: sortedBarangays[0].population_latest,
   topBarangays: topBarangays,
   otherBarangays: sortedBarangays.slice(10),
-  chartData: [
-    ...topBarangays.map((barangay, index) => ({
-      name: barangay.barangay,
-      population: barangay.population_latest,
-      fill: chartColors[index],
-    })),
-  ],
 } satisfies BarangayData;
+
+export const pieChartData: PieChartData[] = [
+  ...topBarangays.map((barangay, index) => ({
+    name: barangay.barangay,
+    population: barangay.population_latest,
+    fill: chartColors[index],
+  })),
+];
+
+export const censusYears = topBarangays[0].population_history.map(
+  ({ year }) => year
+);
+
+export const lineChartData: LineChartData[] = censusYears.map(year => {
+  const populationByBarangay: LineChartData = { year };
+
+  populationInfo.topBarangays.forEach(barangay => {
+    const census = barangay.population_history.find(
+      history => history.year === year
+    );
+
+    if (census) {
+      populationByBarangay[barangay.barangay] = census.population;
+    }
+  });
+
+  return populationByBarangay;
+});
 
 function getLatestPopulation(
   history: PopulationHistory[],

@@ -1,3 +1,6 @@
+import { chartColors } from '@/lib/statistics';
+import { formatPopulation, formatShare } from '@/lib/utils';
+import { PieChartData } from '@/types/statistics';
 import {
   Pie,
   PieSectorShapeProps,
@@ -8,9 +11,6 @@ import {
   useActiveTooltipDataPoints,
   useIsTooltipActive,
 } from 'recharts';
-import { chartColors } from '@/lib/statistics';
-import { formatPopulation, formatShare } from '@/lib/utils';
-import { ChartData } from '@/types/statistics';
 
 function PieShape(props: PieSectorShapeProps) {
   const p = useActiveTooltipDataPoints();
@@ -34,10 +34,13 @@ export function PieChart({
   data,
   totalPopulation,
 }: {
-  data: ChartData[];
+  data: PieChartData[];
   totalPopulation: number;
 }) {
-  const getNameByPopulation = (data: ChartData[], population: number): string =>
+  const getNameByPopulation = (
+    data: PieChartData[],
+    population: number
+  ): string =>
     data.filter(barangay => barangay.population === population)[0].name;
 
   return (

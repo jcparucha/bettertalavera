@@ -13,11 +13,15 @@ export interface StatisticsSection extends StatisticsData {
   subsections: Record<string, StatisticsData>;
 }
 
-export type ChartData = {
+export type PieChartData = {
   name: string;
   population: number;
   fill: string;
 };
+
+export type LineChartData = {
+  year: number;
+} & Partial<Record<BarangayName, number>>;
 
 type MunicipalityName = 'Talavera';
 

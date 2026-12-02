@@ -1,8 +1,8 @@
 import {
-  censusYears,
+  barangayCensusYears,
+  barangayData,
+  barangayLineChartData,
   chartColors,
-  lineChartData,
-  populationInfo,
 } from '@/lib/statistics';
 import { formatPopulation } from '@/lib/utils';
 import {
@@ -25,12 +25,12 @@ export function LineChart() {
       >
         <ResponsiveContainer width="100%" height="100%">
           <RechartsLineChart
-            data={lineChartData}
+            data={barangayLineChartData}
             margin={{ top: 16, right: 16, bottom: 8, left: 0 }}
             responsive
           >
             <CartesianGrid strokeDasharray="3 3" />
-            <XAxis dataKey="year" ticks={censusYears} />
+            <XAxis dataKey="year" ticks={barangayCensusYears} />
             <YAxis
               domain={[1000, 10000]}
               ticks={[
@@ -53,7 +53,7 @@ export function LineChart() {
               }}
             />
             {/* <Legend layout="horizontal" position="bottom" offset={16} /> */}
-            {populationInfo.topBarangays.map((barangay, index) => (
+            {barangayData.topBarangays.map((barangay, index) => (
               <Line
                 key={barangay.barangay}
                 type="monotone"
@@ -72,7 +72,7 @@ export function LineChart() {
         className="grid grid-cols-2 gap-x-3 gap-y-2 mx-auto text-sm md:grid-cols-1 md:gap-2"
         aria-label="Legend for the ten largest barangays"
       >
-        {populationInfo.topBarangays.map((barangay, index) => (
+        {barangayData.topBarangays.map((barangay, index) => (
           <li key={barangay.barangay} className="flex items-center gap-2">
             <span
               className="h-1 w-5 rounded-full shrink-0"

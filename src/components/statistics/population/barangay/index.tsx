@@ -4,11 +4,11 @@ import {
   TopBarangays,
 } from '@/components/statistics/population/barangay/BarangayRankings';
 import { PieChart } from '@/components/statistics/population/barangay/PieChart';
-import { pieChartData, populationInfo } from '@/lib/statistics';
+import { barangayData, barangayPieChartData } from '@/lib/statistics';
 import type { StatisticsData } from '@/types/statistics';
 
 const { totalPopulation, largestPopulation, topBarangays, otherBarangays } =
-  populationInfo;
+  barangayData;
 
 export default function BarangayPopulation({ data }: { data: StatisticsData }) {
   return (
@@ -22,7 +22,10 @@ export default function BarangayPopulation({ data }: { data: StatisticsData }) {
       </div>
 
       <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-2">
-        <PieChart data={pieChartData} totalPopulation={totalPopulation} />
+        <PieChart
+          data={barangayPieChartData}
+          totalPopulation={totalPopulation}
+        />
         <TopBarangays
           barangays={topBarangays}
           totalPopulation={totalPopulation}

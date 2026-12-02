@@ -23,6 +23,10 @@ export const chartColors = [
 
 const populationData = municipalityPopulationData as MunicipalityPopulationData;
 
+/***********************
+ * BARANGAY POPULATION *
+ ***********************/
+
 const sortedBarangays = populationData.barangays
   .map(barangay => ({
     ...barangay,
@@ -47,7 +51,7 @@ interface BarangayData {
   otherBarangays: BarangayPopulation[];
 }
 
-export const populationInfo = {
+export const barangayData = {
   totalPopulation: getLatestPopulation(
     populationData.population_history,
     'Talavera'
@@ -58,7 +62,7 @@ export const populationInfo = {
   otherBarangays: sortedBarangays.slice(10),
 } satisfies BarangayData;
 
-export const pieChartData: PieChartData[] = [
+export const barangayPieChartData: PieChartData[] = [
   ...topBarangays.map((barangay, index) => ({
     name: barangay.barangay,
     population: barangay.population_latest,
@@ -66,25 +70,35 @@ export const pieChartData: PieChartData[] = [
   })),
 ];
 
-export const censusYears = topBarangays[0].population_history.map(
+/*******************
+ * BARANGAY CENSUS *
+ *******************/
+
+export const barangayCensusYears = topBarangays[0].population_history.map(
   ({ year }) => year
 );
 
-export const lineChartData: LineChartData[] = censusYears.map(year => {
-  const populationByBarangay: LineChartData = { year };
+export const barangayLineChartData: LineChartData[] = barangayCensusYears.map(
+  year => {
+    const populationByBarangay: LineChartData = { year };
 
-  populationInfo.topBarangays.forEach(barangay => {
-    const census = barangay.population_history.find(
-      history => history.year === year
-    );
+    barangayData.topBarangays.forEach(barangay => {
+      const census = barangay.population_history.find(
+        history => history.year === year
+      );
 
-    if (census) {
-      populationByBarangay[barangay.barangay] = census.population;
-    }
-  });
+      if (census) {
+        populationByBarangay[barangay.barangay] = census.population;
+      }
+    });
 
-  return populationByBarangay;
-});
+    return populationByBarangay;
+  }
+);
+
+/***********************
+ * MUNICIPALITY GROWTH *
+ ***********************/
 
 function getLatestPopulation(
   history: PopulationHistory[],

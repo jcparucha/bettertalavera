@@ -1,14 +1,18 @@
+import {
+  barangayCensusYears,
+  barangayData,
+  barangayLineChartData,
+} from '@/lib/statistics';
 import { describe, expect, it } from 'vitest';
-import { censusYears, lineChartData, populationInfo } from '@/lib/statistics';
 
-describe('populationInfo', () => {
+describe('Population: barangayData', () => {
   it('uses the latest municipality census population', () => {
-    expect(populationInfo.totalPopulation).toBe(137444);
+    expect(barangayData.totalPopulation).toBe(137444);
   });
 
   it('ranks the ten largest barangays by their latest population', () => {
     expect(
-      populationInfo.topBarangays.map(({ barangay, population_latest }) => [
+      barangayData.topBarangays.map(({ barangay, population_latest }) => [
         barangay,
         population_latest,
       ])
@@ -25,13 +29,13 @@ describe('populationInfo', () => {
       ['Bakal I', 3835],
     ]);
 
-    expect(populationInfo.otherBarangays).toHaveLength(43);
+    expect(barangayData.otherBarangays).toHaveLength(43);
   });
 
   it('aligns census years and chart values with the top barangays', () => {
-    expect(censusYears).toEqual([2000, 2010, 2015, 2020, 2024]);
-    expect(lineChartData).toHaveLength(censusYears.length);
-    expect(lineChartData.at(-1)).toMatchObject({
+    expect(barangayCensusYears).toEqual([2000, 2010, 2015, 2020, 2024]);
+    expect(barangayLineChartData).toHaveLength(barangayCensusYears.length);
+    expect(barangayLineChartData.at(-1)).toMatchObject({
       year: 2024,
       'Bakal III': 6863,
       'San Pascual': 6485,

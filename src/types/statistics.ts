@@ -24,9 +24,14 @@ export type PieChartData = {
   fill: string;
 };
 
-export type LineChartData = {
+export type BarangayLineChartData = {
   year: number;
 } & Partial<Record<BarangayName, number>>;
+
+export type MunicipalityAreaChartData = {
+  label: number;
+  population: number;
+};
 
 type MunicipalityName = 'Talavera';
 

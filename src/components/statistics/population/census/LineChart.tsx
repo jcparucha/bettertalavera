@@ -40,16 +40,19 @@ export function LineChart() {
               width={40}
             />
             <Tooltip
-              labelFormatter={label => (
-                <h4 className="font-semibold text-md text-center pb-2 mb-2 border-b border-gray-400 text-primary-600">
-                  YEAR {label}
-                </h4>
-              )}
+              labelFormatter={label => `YEAR ${label}`}
               formatter={value => formatPopulation(Number(value))}
               contentStyle={{
                 borderRadius: 16,
                 boxShadow: '0px 2px 4px #99c2f7',
                 border: '2px solid #3385ef',
+              }}
+              labelStyle={{
+                fontWeight: 600,
+                textAlign: 'center',
+                paddingBottom: 8,
+                borderBottom: '1px solid #ced4da',
+                color: '#0052bc',
               }}
             />
             {/* <Legend layout="horizontal" position="bottom" offset={16} /> */}

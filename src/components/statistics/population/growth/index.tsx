@@ -1,11 +1,8 @@
 import { StatisticsData } from '@/types/statistics';
 import { SectionHeader } from '../../SectionHeader';
+import { AreaChart } from './AreaChart';
 
-export default function MunicipalityGrownth({
-  data,
-}: {
-  data: StatisticsData;
-}) {
+export default function MunicipalityGrowth({ data }: { data: StatisticsData }) {
   return (
     <>
       <div className="py-12">
@@ -18,7 +15,7 @@ export default function MunicipalityGrownth({
 
       {/* TODO Growth % Visualization from Talavera 1903 to 2024 population  */}
 
-      {/* TODO <LineChart /> for Municipality */}
+      <AreaChart />
     </>
   );
 }

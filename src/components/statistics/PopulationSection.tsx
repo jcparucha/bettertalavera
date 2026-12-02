@@ -4,7 +4,7 @@ import { SectionHeader } from '@/components/statistics/SectionHeader';
 import Section from '@/components/ui/Section';
 import { useTranslation } from '@/hooks/useTranslation';
 import { PopulationSubsection, StatisticsSection } from '@/types/statistics';
-import MunicipalityGrownth from './population/growth';
+import MunicipalityGrowth from './population/growth';
 
 export default function PopulationSection() {
   const { t } = useTranslation('statistics');
@@ -18,7 +18,7 @@ export default function PopulationSection() {
       <SectionHeader data={population} descriptionClass="text-gray-700" />
       <BarangayPopulation data={population.subsections.byBarangay} />
       <BarangayCensus data={population.subsections.censusYears} />
-      <MunicipalityGrownth data={population.subsections.growth} />
+      <MunicipalityGrowth data={population.subsections.growth} />
     </Section>
   );
 }

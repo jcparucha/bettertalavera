@@ -1,8 +1,9 @@
 import municipalityPopulationData from '@/data/statistics/population-data.json';
 import {
   AreaNames,
+  BarangayLineChartData,
   BarangayPopulation,
-  LineChartData,
+  MunicipalityAreaChartData,
   MunicipalityPopulationData,
   PieChartData,
   PopulationHistory,
@@ -78,9 +79,9 @@ export const barangayCensusYears = topBarangays[0].population_history.map(
   ({ year }) => year
 );
 
-export const barangayLineChartData: LineChartData[] = barangayCensusYears.map(
-  year => {
-    const populationByBarangay: LineChartData = { year };
+export const barangayLineChartData: BarangayLineChartData[] =
+  barangayCensusYears.map(year => {
+    const populationByBarangay: BarangayLineChartData = { year };
 
     barangayData.topBarangays.forEach(barangay => {
       const census = barangay.population_history.find(
@@ -93,12 +94,25 @@ export const barangayLineChartData: LineChartData[] = barangayCensusYears.map(
     });
 
     return populationByBarangay;
-  }
-);
+  });
 
 /***********************
  * MUNICIPALITY GROWTH *
  ***********************/
+
+const sortedMunicipalityHistory = sortPopulationHistory(
+  populationData.population_history
+);
+
+export const municipalityAreaChartData: MunicipalityAreaChartData[] =
+  sortedMunicipalityHistory.map(history => ({
+    label: history.year,
+    population: history.population,
+  }));
+
+/***********
+ * HELPERS *
+ ***********/
 
 function getLatestPopulation(
   history: PopulationHistory[],
@@ -108,13 +122,22 @@ function getLatestPopulation(
     throw new Error('Population history is empty');
   }
 
-  // sort `population_history` by YEAR in DESC order
   // get the first `population_history` population (latest) value
-  const latest = [...history].sort((a, b) => b.year - a.year)[0];
+  const latest = sortPopulationHistory(history, false)[0];
 
   if (!latest) {
     throw new Error(`Population history is empty for ${name}`);
   }
 
   return latest;
+}
+
+// This will sort `population_history` into descending order via `year` property
+function sortPopulationHistory(
+  history: PopulationHistory[],
+  isAscending: boolean = true
+): PopulationHistory[] {
+  return [...history].sort((a, b) =>
+    isAscending ? a.year - b.year : b.year - a.year
+  );
 }

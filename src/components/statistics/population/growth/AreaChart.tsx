@@ -61,8 +61,8 @@ export function AreaChart() {
           <Area
             type="monotone"
             dataKey="population"
-            stroke="#3385ef"
-            activeDot={{ stroke: '#3385ef' }}
+            stroke="#0052bc"
+            activeDot={{ stroke: '#0052bc' }}
             fillOpacity={1}
             fill="url(#colorUv)"
             strokeWidth={2}

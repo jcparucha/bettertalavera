@@ -33,7 +33,7 @@
       "growth": {
         "id": "population-growth",
         "title": "Total Population Growth",
-        "description": "How much Talavera’s total population has grown in percentage.",
+        "description": "Explore how Talavera's population has evolved over time.",
         "icon": "TrendingUp",
         "iconLabel": "Growth",
         "source": ""

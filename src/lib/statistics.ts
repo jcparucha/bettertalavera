@@ -19,7 +19,7 @@ export const chartColors = [
   '#fb7185',
   '#2dd4bf',
   '#f97316',
-  '#94a3b8',
+  '#677280',
 ];
 
 const populationData = municipalityPopulationData as MunicipalityPopulationData;

@@ -1,4 +1,5 @@
 import {
+  ArrowRight,
   ArrowUpRight,
   Banknote,
   Beef,
@@ -46,6 +47,7 @@ import {
 
 export const icons = {
   ArrowUpRight,
+  ArrowRight,
   Banknote,
   Beef,
   Book,

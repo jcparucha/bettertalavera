@@ -1,0 +1,465 @@
+{
+  "meta": {
+    "lgu": "Municipality of Talavera, Nueva Ecija",
+    "region": "Region III",
+    "source": "Bureau of Local Government Finance (BLGF) - Statement of Receipts and Expenditures (SRE) & ARI",
+    "currency": "PHP",
+    "notes": [
+      "FY 2024 figures are Final; FY 2025 figures are Preliminary and subject to BLGF revision.",
+      "Figures reflect actual cash receipts and expenditures, not proposed budget appropriations.",
+      "Quarterly data includes both cumulative Year-to-Date (YTD) totals and computed per-quarter inflows/outflows."
+    ]
+  },
+  "annual": {
+    "2024": {
+      "fiscal_year": 2024,
+      "status": "Final",
+      "headline": {
+        "total_operating_income": 554933197.58,
+        "total_operating_expenditures": 439834981.01,
+        "operating_surplus": 115098216.57,
+        "total_cash_inflows": 574168815.99,
+        "total_cash_outflows": 529557337.4,
+        "net_cash_change": 44611478.59,
+        "ending_cash_balance": 146611512.26
+      },
+      "income_sources": {
+        "external_total": 403204343.34,
+        "local_total": 151728854.24,
+        "breakdown": [
+          {
+            "id": "nta",
+            "label": "National Tax Allotment (NTA)",
+            "group": "External",
+            "amount": 389364756.96,
+            "share_pct": 70.16
+          },
+          {
+            "id": "business_tax",
+            "label": "Business Taxes",
+            "group": "Local",
+            "amount": 52335788.75,
+            "share_pct": 9.43
+          },
+          {
+            "id": "rpt",
+            "label": "Real Property Tax (General + SEF)",
+            "group": "Local",
+            "amount": 51424840.08,
+            "share_pct": 9.27
+          },
+          {
+            "id": "regulatory_fees",
+            "label": "Permits & Regulatory Fees",
+            "group": "Local",
+            "amount": 19766658.51,
+            "share_pct": 3.56
+          },
+          {
+            "id": "econ_enterprises",
+            "label": "Public Market & Economic Enterprises",
+            "group": "Local",
+            "amount": 15887472.3,
+            "share_pct": 2.86
+          },
+          {
+            "id": "grants_aids",
+            "label": "Grants, Donations & Aids",
+            "group": "External",
+            "amount": 13159104.0,
+            "share_pct": 2.37
+          },
+          {
+            "id": "service_charges",
+            "label": "Service & User Charges",
+            "group": "Local",
+            "amount": 9252040.0,
+            "share_pct": 1.67
+          },
+          {
+            "id": "other_local_ext",
+            "label": "Other Taxes, Fees & National Shares",
+            "group": "Mixed",
+            "amount": 3742536.98,
+            "share_pct": 0.67
+          }
+        ],
+        "dependency_ari": {
+          "annual_regular_income": 513193976.33,
+          "nta_dependency_pct": 75.87,
+          "local_revenue_dependency_pct": 23.92,
+          "other_national_shares_pct": 0.13
+        }
+      },
+      "expenditures": {
+        "operating_total": 439834981.01,
+        "by_sector": [
+          {
+            "id": "social_services",
+            "label": "Social Services (Health, Welfare, Education)",
+            "amount": 176668487.8,
+            "share_pct": 40.17
+          },
+          {
+            "id": "general_public",
+            "label": "General Public Services (Admin & Operations)",
+            "amount": 176044232.23,
+            "share_pct": 40.03
+          },
+          {
+            "id": "economic_services",
+            "label": "Economic Services (Agriculture, Infra, Livelihood)",
+            "amount": 62122994.55,
+            "share_pct": 14.12
+          },
+          {
+            "id": "debt_interest",
+            "label": "Loan Interest & Bank Charges",
+            "amount": 24999266.43,
+            "share_pct": 5.68
+          }
+        ],
+        "social_services_breakdown": [
+          {
+            "id": "social_welfare",
+            "label": "Social Welfare & Assistance",
+            "amount": 87031795.87
+          },
+          {
+            "id": "health",
+            "label": "Health & Nutrition",
+            "amount": 52899289.52
+          },
+          {
+            "id": "education",
+            "label": "Education, Culture & Sports",
+            "amount": 30119654.71
+          },
+          {
+            "id": "labor",
+            "label": "Labor & Employment",
+            "amount": 3452759.95
+          },
+          {
+            "id": "housing",
+            "label": "Housing & Community Dev",
+            "amount": 3164987.75
+          }
+        ]
+      },
+      "capital_and_debt": {
+        "new_loans_borrowed": 19235618.41,
+        "capital_projects_capex": 48165237.4,
+        "loan_principal_paid": 41557118.99,
+        "loan_interest_paid": 24999266.43,
+        "total_debt_service": 66556385.42
+      },
+      "cash_reconciliation": {
+        "beginning_cash": 133482697.25,
+        "operating_surplus": 115098216.57,
+        "plus_new_loans": 19235618.41,
+        "less_capital_projects": 48165237.4,
+        "less_loan_principal": 41557118.99,
+        "net_increase_in_funds": 44611478.59,
+        "fund_cash_available": 178094175.84,
+        "less_prior_year_payables": 646521.43,
+        "less_continuing_appropriations": 30836142.15,
+        "ending_cash_balance": 146611512.26
+      }
+    },
+    "2025": {
+      "fiscal_year": 2025,
+      "status": "Preliminary",
+      "headline": {
+        "total_operating_income": 644268759.3,
+        "total_operating_expenditures": 486332895.55,
+        "operating_surplus": 157935863.75,
+        "total_cash_inflows": 817386782.65,
+        "total_cash_outflows": 777859022.64,
+        "net_cash_change": 39527760.01,
+        "ending_cash_balance": 160292649.42
+      },
+      "income_sources": {
+        "external_total": 484239897.08,
+        "local_total": 160028862.22,
+        "breakdown": [
+          {
+            "id": "nta",
+            "label": "National Tax Allotment (NTA)",
+            "group": "External",
+            "amount": 462333181.0,
+            "share_pct": 71.76
+          },
+          {
+            "id": "business_tax",
+            "label": "Business Taxes",
+            "group": "Local",
+            "amount": 56150889.51,
+            "share_pct": 8.72
+          },
+          {
+            "id": "rpt",
+            "label": "Real Property Tax (General + SEF)",
+            "group": "Local",
+            "amount": 50927460.51,
+            "share_pct": 7.9
+          },
+          {
+            "id": "service_charges",
+            "label": "Service & User Charges",
+            "group": "Local",
+            "amount": 29938543.12,
+            "share_pct": 4.65
+          },
+          {
+            "id": "grants_aids",
+            "label": "Grants, Donations & Aids",
+            "group": "External",
+            "amount": 21502029.2,
+            "share_pct": 3.34
+          },
+          {
+            "id": "regulatory_fees",
+            "label": "Permits & Regulatory Fees",
+            "group": "Local",
+            "amount": 19535687.79,
+            "share_pct": 3.03
+          },
+          {
+            "id": "other_local_ext",
+            "label": "Other Taxes, Fees & National Shares",
+            "group": "Mixed",
+            "amount": 3880968.17,
+            "share_pct": 0.6
+          },
+          {
+            "id": "econ_enterprises",
+            "label": "Public Market & Economic Enterprises",
+            "group": "Local",
+            "amount": 0.0,
+            "share_pct": 0.0
+          }
+        ],
+        "dependency_ari": {
+          "annual_regular_income": 593760461.07,
+          "nta_dependency_pct": 77.87,
+          "local_revenue_dependency_pct": 22.05,
+          "other_national_shares_pct": 0.07
+        }
+      },
+      "expenditures": {
+        "operating_total": 486332895.55,
+        "by_sector": [
+          {
+            "id": "social_services",
+            "label": "Social Services (Health, Welfare, Education)",
+            "amount": 204263101.38,
+            "share_pct": 42.0
+          },
+          {
+            "id": "general_public",
+            "label": "General Public Services (Admin & Operations)",
+            "amount": 183806517.45,
+            "share_pct": 37.79
+          },
+          {
+            "id": "economic_services",
+            "label": "Economic Services (Agriculture, Infra, Livelihood)",
+            "amount": 67733809.57,
+            "share_pct": 13.93
+          },
+          {
+            "id": "debt_interest",
+            "label": "Loan Interest & Bank Charges",
+            "amount": 30529467.15,
+            "share_pct": 6.28
+          }
+        ],
+        "social_services_breakdown": [
+          {
+            "id": "social_welfare",
+            "label": "Social Welfare & Assistance",
+            "amount": 104795939.56
+          },
+          {
+            "id": "health",
+            "label": "Health & Nutrition",
+            "amount": 58391737.84
+          },
+          {
+            "id": "education",
+            "label": "Education, Culture & Sports",
+            "amount": 30334539.92
+          },
+          {
+            "id": "labor",
+            "label": "Labor & Employment",
+            "amount": 8121155.69
+          },
+          {
+            "id": "housing",
+            "label": "Housing & Community Dev",
+            "amount": 2619728.37
+          }
+        ]
+      },
+      "capital_and_debt": {
+        "new_loans_borrowed": 173118023.35,
+        "capital_projects_capex": 252890799.47,
+        "loan_principal_paid": 38635327.62,
+        "loan_interest_paid": 30529467.15,
+        "total_debt_service": 69164794.77
+      },
+      "cash_reconciliation": {
+        "beginning_cash": 146611512.26,
+        "operating_surplus": 157935863.75,
+        "plus_new_loans": 173118023.35,
+        "less_capital_projects": 252890799.47,
+        "less_loan_principal": 38635327.62,
+        "net_increase_in_funds": 39527760.01,
+        "fund_cash_available": 186139272.27,
+        "less_prior_year_payables": 4007977.62,
+        "less_continuing_appropriations": 21838645.23,
+        "ending_cash_balance": 160292649.42
+      }
+    }
+  },
+  "quarterly": [
+    {
+      "quarter": "Q1",
+      "label": "Q1 (Jan\u2013Mar)",
+      "2024_ytd": {
+        "income": 196835161.39,
+        "local_income": 99282856.63,
+        "nta": 97341189.24,
+        "expenditure": 87229020.02,
+        "capex": 7534412.57,
+        "loans": 0.0,
+        "ending_cash": 222740302.0
+      },
+      "2025_ytd": {
+        "income": 222221113.52,
+        "local_income": 106637817.52,
+        "nta": 115583296.0,
+        "expenditure": 164793884.75,
+        "capex": 34874152.9,
+        "loans": 37223928.17,
+        "ending_cash": 185903298.3
+      },
+      "2024_standalone": {
+        "income": 196835161.39,
+        "expenditure": 87229020.02,
+        "capex": 7534412.57,
+        "loans": 0.0
+      },
+      "2025_standalone": {
+        "income": 222221113.52,
+        "expenditure": 164793884.75,
+        "capex": 34874152.9,
+        "loans": 37223928.17
+      }
+    },
+    {
+      "quarter": "Q2",
+      "label": "Q2 (Apr\u2013Jun)",
+      "2024_ytd": {
+        "income": 326561383.5,
+        "local_income": 118288796.7,
+        "nta": 194682378.48,
+        "expenditure": 183031209.63,
+        "capex": 22160040.68,
+        "loans": 0.0,
+        "ending_cash": 222183078.01
+      },
+      "2025_ytd": {
+        "income": 370677218.13,
+        "local_income": 127733107.13,
+        "nta": 231166591.0,
+        "expenditure": 268507741.47,
+        "capex": 221234942.12,
+        "loans": 163045074.71,
+        "ending_cash": 158727708.74
+      },
+      "2024_standalone": {
+        "income": 129726222.11,
+        "expenditure": 95802189.61,
+        "capex": 14625628.11,
+        "loans": 0.0
+      },
+      "2025_standalone": {
+        "income": 148456104.61,
+        "expenditure": 103713856.72,
+        "capex": 186360789.22,
+        "loans": 125821146.54
+      }
+    },
+    {
+      "quarter": "Q3",
+      "label": "Q3 (Jul\u2013Sep)",
+      "2024_ytd": {
+        "income": 436893051.55,
+        "local_income": 137750745.06,
+        "nta": 292023567.72,
+        "expenditure": 285219927.16,
+        "capex": 26955248.7,
+        "loans": 19235618.41,
+        "ending_cash": 242191117.97
+      },
+      "2025_ytd": {
+        "income": 506875713.22,
+        "local_income": 143607690.75,
+        "nta": 346749886.0,
+        "expenditure": 340914808.87,
+        "capex": 223556183.33,
+        "loans": 173118023.35,
+        "ending_cash": 221046842.56
+      },
+      "2024_standalone": {
+        "income": 110331668.05,
+        "expenditure": 102188717.53,
+        "capex": 4795208.02,
+        "loans": 19235618.41
+      },
+      "2025_standalone": {
+        "income": 136198495.09,
+        "expenditure": 72407067.4,
+        "capex": 2321241.21,
+        "loans": 10072948.64
+      }
+    },
+    {
+      "quarter": "Q4",
+      "label": "Q4 (Oct\u2013Dec)",
+      "2024_ytd": {
+        "income": 554933197.58,
+        "local_income": 151728854.24,
+        "nta": 389364756.96,
+        "expenditure": 439834981.01,
+        "capex": 48165237.4,
+        "loans": 19235618.41,
+        "ending_cash": 146611512.26
+      },
+      "2025_ytd": {
+        "income": 644268759.3,
+        "local_income": 160028862.22,
+        "nta": 462333181.0,
+        "expenditure": 486332895.55,
+        "capex": 252890799.47,
+        "loans": 173118023.35,
+        "ending_cash": 160292649.42
+      },
+      "2024_standalone": {
+        "income": 118040146.03,
+        "expenditure": 154615053.85,
+        "capex": 21209988.7,
+        "loans": 0.0
+      },
+      "2025_standalone": {
+        "income": 137393046.08,
+        "expenditure": 145418086.68,
+        "capex": 29334616.14,
+        "loans": 0.0
+      }
+    }
+  ]
+}

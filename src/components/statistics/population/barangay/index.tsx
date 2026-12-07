@@ -5,7 +5,7 @@ import {
 } from '@/components/statistics/population/barangay/BarangayRankings';
 import { PieChart } from '@/components/statistics/population/barangay/PieChart';
 import { barangayData, barangayPieChartData } from '@/lib/statistics';
-import type { StatisticsData } from '@/types/statistics';
+import { StatisticsData } from '@/types/statistics';
 
 const { totalPopulation, largestPopulation, topBarangays, otherBarangays } =
   barangayData;

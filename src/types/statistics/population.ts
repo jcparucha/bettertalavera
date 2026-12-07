@@ -1,22 +1,4 @@
-import { IconName } from '../icons';
-
 export type PopulationSubsection = 'byBarangay' | 'censusYears' | 'growth';
-export type FinanceSubsection = 'income' | 'spending' | 'borrowing';
-
-export interface StatisticsData {
-  id: string;
-  title: string;
-  description: string;
-  icon: IconName;
-  iconLabel: string;
-  source?: string;
-}
-
-export interface StatisticsSection<
-  TSubsection extends string = string,
-> extends StatisticsData {
-  subsections: Record<TSubsection, StatisticsData>;
-}
 
 export type PieChartData = {
   name: string;

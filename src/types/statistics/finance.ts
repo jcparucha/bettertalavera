@@ -1,3 +1,6 @@
+export type FinanceSubsection =
+  'overview' | 'income' | 'spending' | 'otherCashFlow' | 'quarterly';
+
 type FinancialStatus = 'Final' | 'Preliminary';
 type FinancialYear = '2024' | '2025';
 type FinancialQuarter = 'Q1' | 'Q2' | 'Q3' | 'Q4';
@@ -57,7 +60,7 @@ interface ExpendituresBySector {
   share_pct: number;
 }
 
-interface SocialServiceBreadown {
+interface SocialServicesBreakdown {
   id: SocialServiceId;
   label: string;
   amount: number;
@@ -66,7 +69,7 @@ interface SocialServiceBreadown {
 interface Expenditures {
   operating_total: number;
   by_sector: ExpendituresBySector[];
-  social_service_breakdown: SocialServiceBreadown[];
+  social_services_breakdown: SocialServicesBreakdown[];
 }
 
 interface CapitalAndDebt {
@@ -100,7 +103,9 @@ interface YearlyFinancialData {
   cash_reconciliation: CashReconciliation;
 }
 
-type AnnualData = Partial<Record<FinancialYear, YearlyFinancialData>>;
+export type AnnualFinancialData = Partial<
+  Record<FinancialYear, YearlyFinancialData>
+>;
 
 interface CommonQuartlyData {
   income: number;
@@ -116,7 +121,7 @@ interface QuarterlyYTDData extends CommonQuartlyData {
   ending_cash: number;
 }
 
-type QuarterlyFinancialData = {
+export type QuarterlyFinancialData = {
   quarter: FinancialQuarter;
   label: string;
 } & {
@@ -125,7 +130,7 @@ type QuarterlyFinancialData = {
   [Year in FinancialYear as `${Year}_standalone`]: CommonQuartlyData;
 };
 
-export interface FinancialReport {
-  annual: AnnualData;
-  quarterly: QuarterlyFinancialData;
+export interface MunicipalityFinancialData {
+  annual: AnnualFinancialData;
+  quarterly: QuarterlyFinancialData[];
 }

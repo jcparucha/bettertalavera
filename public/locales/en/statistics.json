@@ -43,14 +43,22 @@
   "finance": {
     "id": "finance",
     "title": "Municipal Finance",
-    "description": "Where the municipality’s money comes from, where it goes, and how much it spends on projects and borrows, comparing FY 2024 and FY 2025.",
+    "description": "How much Talavera collects and spends, where money comes from and goes, and how loans, big projects, and quarterly cash flow move across FY 2024 and FY 2025.",
     "icon": "Banknote",
     "iconLabel": "Finance",
     "subsections": {
+      "overview": {
+        "id": "finance-overview",
+        "title": "Annual Operating Overview",
+        "description": "Compare money collected, day-to-day spending, and net operating income side-by-side for FY 2024 and FY 2025.",
+        "icon": "Wallet",
+        "iconLabel": "Overview",
+        "source": ""
+      },
       "income": {
         "id": "finance-income",
         "title": "Where the Money Comes From",
-        "description": "Regular income, local revenue, and National Tax Allotment, and how much the municipality depends on each.",
+        "description": "See how much comes from national tax allotments versus local taxes and fees, and how each source shares in total income.",
         "icon": "HandCoins",
         "iconLabel": "Income",
         "source": ""
@@ -58,17 +66,25 @@
       "spending": {
         "id": "finance-spending",
         "title": "Where the Money Goes",
-        "description": "Spending by sector: general public services, social services, economic services, and debt interest.",
+        "description": "Explore day-to-day spending across sectors and social programs alongside big projects (capital outlay).",
         "icon": "ReceiptText",
         "iconLabel": "Spending",
         "source": ""
       },
-      "borrowing": {
-        "id": "finance-capital-borrowing",
-        "title": "Capital Spending and Borrowing",
-        "description": "How much was spent on projects, how much was borrowed and repaid, and what debt payments take from regular income.",
-        "icon": "Construction",
-        "iconLabel": "Borrowing",
+      "otherCashFlow": {
+        "id": "finance-other-cash-flow",
+        "title": "Other In & Out of Money",
+        "description": "Trace new loans, loan repayments, and cash adjustments from beginning cash to year-end cash balance.",
+        "icon": "ArrowLeftRight",
+        "iconLabel": "Cash & Loans",
+        "source": ""
+      },
+      "quarterly": {
+        "id": "finance-quarterly",
+        "title": "Quarterly Cash Flow",
+        "description": "Track how income, day-to-day spending, big projects, and loans move from quarter to quarter in 2024 and 2025.",
+        "icon": "CalendarRange",
+        "iconLabel": "Quarterly",
         "source": ""
       }
     }

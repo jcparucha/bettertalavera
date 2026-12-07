@@ -1,18 +1,7 @@
 {
-  "meta": {
-    "lgu": "Municipality of Talavera, Nueva Ecija",
-    "region": "Region III",
-    "source": "Bureau of Local Government Finance (BLGF) - Statement of Receipts and Expenditures (SRE) & ARI",
-    "currency": "PHP",
-    "notes": [
-      "FY 2024 figures are Final; FY 2025 figures are Preliminary and subject to BLGF revision.",
-      "Figures reflect actual cash receipts and expenditures, not proposed budget appropriations.",
-      "Quarterly data includes both cumulative Year-to-Date (YTD) totals and computed per-quarter inflows/outflows."
-    ]
-  },
   "annual": {
     "2024": {
-      "fiscal_year": 2024,
+      "fiscal_year": "2024",
       "status": "Final",
       "headline": {
         "total_operating_income": 554933197.58,
@@ -168,7 +157,7 @@
       }
     },
     "2025": {
-      "fiscal_year": 2025,
+      "fiscal_year": "2025",
       "status": "Preliminary",
       "headline": {
         "total_operating_income": 644268759.3,

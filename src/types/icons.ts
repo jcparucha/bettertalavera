@@ -1,10 +1,12 @@
 import {
+  ArrowLeftRight,
   ArrowRight,
   ArrowUpRight,
   Banknote,
   Beef,
   Book,
   Building2,
+  CalendarRange,
   ChartBar,
   ChartLine,
   Church,
@@ -39,6 +41,7 @@ import {
   TrendingUp,
   Trophy,
   Users,
+  Wallet,
   Wheat,
   Wind,
   Wrench,
@@ -46,12 +49,14 @@ import {
 } from 'lucide-react';
 
 export const icons = {
+  ArrowLeftRight,
   ArrowUpRight,
   ArrowRight,
   Banknote,
   Beef,
   Book,
   Building2,
+  CalendarRange,
   ChartBar,
   ChartLine,
   Church,
@@ -86,6 +91,7 @@ export const icons = {
   TrendingUp,
   Trophy,
   Users,
+  Wallet,
   Wheat,
   Wind,
   Wrench,

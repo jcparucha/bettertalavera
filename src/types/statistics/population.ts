@@ -1,4 +1,4 @@
-import { IconName } from '@/types/icons';
+import { IconName } from '../icons';
 
 export type PopulationSubsection = 'byBarangay' | 'censusYears' | 'growth';
 export type FinanceSubsection = 'income' | 'spending' | 'borrowing';

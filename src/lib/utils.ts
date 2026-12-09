@@ -46,3 +46,45 @@ export const formatShare = (population: number, totalPopulation: number) =>
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
   }).format(population / totalPopulation);
+
+export const formatMoney = (money: number) =>
+  new Intl.NumberFormat('en-PH', {
+    style: 'currency',
+    currency: 'PHP',
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  }).format(money);
+
+export const formatShortMoney = (money: number | string): string => {
+  const amount =
+    typeof money === 'number' ? money : Number(money.replace(/[₱,]/g, ''));
+
+  if (!Number.isFinite(amount)) {
+    throw new RangeError('Money value must be a finite number');
+  }
+
+  const absoluteAmount = Math.abs(amount);
+  if (absoluteAmount < 1_000) {
+    return typeof money === 'string' ? money : formatMoney(amount);
+  }
+
+  const [divisor, suffix, fractionDigits] =
+    absoluteAmount >= 1_000_000_000
+      ? [1_000_000_000, 'B', 2]
+      : absoluteAmount >= 1_000_000
+        ? [1_000_000, 'M', 2]
+        : [1_000, 'K', 1];
+
+  const factor = 10 ** fractionDigits;
+
+  const shortAmount = Math.trunc((amount / divisor) * factor) / factor;
+
+  return (
+    new Intl.NumberFormat('en-PH', {
+      style: 'currency',
+      currency: 'PHP',
+      minimumFractionDigits: fractionDigits,
+      maximumFractionDigits: fractionDigits,
+    }).format(shortAmount) + suffix
+  );
+};

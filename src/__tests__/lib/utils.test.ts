@@ -3,6 +3,8 @@ import {
   cn,
   formatDate,
   formatHour,
+  formatMoney,
+  formatShortMoney,
   formatPopulation,
   formatShare,
   formatTime,
@@ -44,6 +46,22 @@ describe('number and class formatting', () => {
 
   it('formats a share as a percentage with two decimal places', () => {
     expect(formatShare(1, 4)).toBe('25.00%');
+  });
+
+  it('formats money as Philippine pesos with two decimal places', () => {
+    expect(formatMoney(146611512.26)).toBe('₱146,611,512.26');
+    expect(formatMoney(1234)).toBe('₱1,234.00');
+  });
+
+  it('formats money with K, M, and B suffixes', () => {
+    expect(formatShortMoney('₱644,268,759.30')).toBe('₱644.26M');
+    expect(formatShortMoney('₱8,644,268,759.30')).toBe('₱8.64B');
+    expect(formatShortMoney('₱8,644.30')).toBe('₱8.6K');
+  });
+
+  it('keeps values below one thousand unchanged', () => {
+    expect(formatShortMoney('₱644.30')).toBe('₱644.30');
+    expect(formatShortMoney(644.3)).toBe('₱644.30');
   });
 
   it('keeps the later conflicting Tailwind class', () => {

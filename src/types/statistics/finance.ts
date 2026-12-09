@@ -1,8 +1,10 @@
 export type FinanceSubsection =
   'overview' | 'income' | 'spending' | 'otherCashFlow' | 'quarterly';
 
-type FinancialStatus = 'Final' | 'Preliminary';
-type FinancialYears = '2024' | '2025';
+export type FinancialYears = '2024' | '2025';
+
+export type FinancialStatus = 'Final' | 'Preliminary';
+
 type FinancialQuarter = 'Q1' | 'Q2' | 'Q3' | 'Q4';
 
 interface FinancialHeadline {

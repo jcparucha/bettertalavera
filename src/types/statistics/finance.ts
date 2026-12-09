@@ -2,7 +2,7 @@ export type FinanceSubsection =
   'overview' | 'income' | 'spending' | 'otherCashFlow' | 'quarterly';
 
 type FinancialStatus = 'Final' | 'Preliminary';
-type FinancialYear = '2024' | '2025';
+type FinancialYears = '2024' | '2025';
 type FinancialQuarter = 'Q1' | 'Q2' | 'Q3' | 'Q4';
 
 interface FinancialHeadline {
@@ -94,7 +94,7 @@ interface CashReconciliation {
 }
 
 interface YearlyFinancialData {
-  fiscal_year: FinancialYear;
+  fiscal_year: FinancialYears;
   status: FinancialStatus;
   headline: FinancialHeadline;
   income_sources: IncomeSources;
@@ -104,7 +104,7 @@ interface YearlyFinancialData {
 }
 
 export type AnnualFinancialData = Partial<
-  Record<FinancialYear, YearlyFinancialData>
+  Record<FinancialYears, YearlyFinancialData>
 >;
 
 interface CommonQuartlyData {
@@ -125,9 +125,9 @@ export type QuarterlyFinancialData = {
   quarter: FinancialQuarter;
   label: string;
 } & {
-  [Year in FinancialYear as `${Year}_ytd`]: QuarterlyYTDData;
+  [Year in FinancialYears as `${Year}_ytd`]: QuarterlyYTDData;
 } & {
-  [Year in FinancialYear as `${Year}_standalone`]: CommonQuartlyData;
+  [Year in FinancialYears as `${Year}_standalone`]: CommonQuartlyData;
 };
 
 export interface MunicipalityFinancialData {

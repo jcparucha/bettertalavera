@@ -5,6 +5,7 @@ import {
   OverviewLabels,
   StatisticsData,
 } from '@/types/statistics';
+import React from 'react';
 import { SectionHeader } from '../../SectionHeader';
 import { MoneyCard, MoneyLabel } from './MoneyCard';
 
@@ -79,18 +80,18 @@ export function AnnualOverview({ data }: { data: StatisticsData }) {
         />
       </div>
 
-      <div className="grid grid-cols-3 gap-2 md:gap-4 justify-center items-center">
+      <div className="grid grid-cols-3 gap-2 md:gap-4 justify-center items-center w-full lg:w-[80%] xl:w-[75%] mx-auto">
         <div>{/* Empty label */}</div>
 
         {years.map(
           (year, index) =>
             financialData[year] && (
               <div className="text-center" key={index}>
-                <h3 className="text-2xl font-bold text-gray-900">
+                <h3 className="text-xl md:text-2xl font-bold text-gray-900">
                   {financialData[year].fiscal_year}
                 </h3>
-                <p className="text-sm italic text-gray-700">
-                  ({financialData[year].status})
+                <p className="text-sm text-gray-700">
+                  {financialData[year].status}
                 </p>
               </div>
             )
@@ -102,7 +103,7 @@ export function AnnualOverview({ data }: { data: StatisticsData }) {
 
             return (
               data.labels?.[labelType] && (
-                <>
+                <React.Fragment key={type}>
                   <MoneyLabel
                     key={type}
                     index={index}
@@ -112,6 +113,7 @@ export function AnnualOverview({ data }: { data: StatisticsData }) {
 
                   {years.map(year => (
                     <MoneyCard
+                      key={year}
                       index={index}
                       type={labelType}
                       value={annualData[year][labelType]}
@@ -120,7 +122,7 @@ export function AnnualOverview({ data }: { data: StatisticsData }) {
                       }
                     />
                   ))}
-                </>
+                </React.Fragment>
               )
             );
           })}

@@ -1,16 +1,74 @@
-import { Text } from '@/components/ui/Text';
-import { useIntersectionObserver } from '@/hooks/useIntersectionObserver';
 import { annualFinancialData } from '@/lib/statistics';
-import { cn, formatMoney, formatShortMoney } from '@/lib/utils';
-import { FinancialYears, StatisticsData } from '@/types/statistics';
-import { Card, CardContent } from '@bettergov/kapwa/card';
+import { convertToPercentage } from '@/lib/utils';
+import {
+  FinancialYears,
+  OverviewLabels,
+  StatisticsData,
+} from '@/types/statistics';
 import { SectionHeader } from '../../SectionHeader';
+import { MoneyCard, MoneyLabel } from './MoneyCard';
+
+type AnnualDataObj = {
+  income: number;
+  expenditure: number;
+  netIncome: number;
+};
+
+type AnnualYoY = Partial<
+  Record<FinancialYears, Record<keyof AnnualDataObj, string>>
+>;
+
+type AnnualData = Record<FinancialYears, AnnualDataObj>;
 
 const financialData = annualFinancialData;
 
 const years = Object.keys(financialData) as FinancialYears[];
 
+const annualData = Object.fromEntries(
+  years.map(year => [
+    year,
+    {
+      income: financialData[year]?.headline.total_operating_income ?? 0,
+      expenditure:
+        financialData[year]?.headline.total_operating_expenditures ?? 0,
+      netIncome: financialData[year]?.headline.operating_surplus ?? 0,
+    },
+  ])
+) as AnnualData;
+
+const initialAnnualYoY: AnnualYoY = {};
+
+// Year-over-Year
+const annualYoY = years.reduce((result, year, index) => {
+  // check if have previous year to compare with, else skip
+  const previousYear = years[index - 1];
+
+  if (!previousYear) return result; // on initial loop, return initialAnnualYoY
+
+  const previousData = annualData[previousYear];
+  const currentData = annualData[year];
+
+  result[year] = {
+    income: convertToPercentage(
+      (currentData.income - previousData.income) / previousData.income
+    ),
+    expenditure: convertToPercentage(
+      (currentData.expenditure - previousData.expenditure) /
+        previousData.expenditure
+    ),
+    netIncome: convertToPercentage(
+      (currentData.netIncome - previousData.netIncome) / previousData.netIncome
+    ),
+  };
+
+  return result;
+}, initialAnnualYoY);
+
+console.log(annualYoY);
+
 export function AnnualOverview({ data }: { data: StatisticsData }) {
+  const overviewLabels = Object.keys(data.labels ?? {});
+
   return (
     <>
       <div className="py-12">
@@ -21,111 +79,52 @@ export function AnnualOverview({ data }: { data: StatisticsData }) {
         />
       </div>
 
-      <div className="flex gap-4 justify-center">
-        {years.map((year, index) => {
-          // console.log(financialData[year]);
-          const annualData = financialData[year];
+      <div className="grid grid-cols-3 gap-2 md:gap-4 justify-center items-center">
+        <div>{/* Empty label */}</div>
 
-          return (
-            annualData && (
-              <div key={year} className="space-y-4">
-                <div className="text-center">
-                  <h3 className="text-2xl font-bold text-gray-900">
-                    {annualData.fiscal_year}
-                  </h3>
-                  <p className="text-sm italic text-gray-700">
-                    ({annualData.status})
-                  </p>
-                </div>
-                <MoneyCard
-                  index={index}
-                  type="income"
-                  title="Money Collected"
-                  value={annualData.headline.total_operating_income}
-                />
-                <MoneyCard
-                  index={index + 1}
-                  type="expenditure"
-                  title="Everyday Spending"
-                  value={annualData.headline.total_operating_expenditures}
-                />
-                <MoneyCard
-                  index={index + 2}
-                  type="netIncome"
-                  title="Net Operating Income"
-                  value={annualData.headline.operating_surplus}
-                />
+        {years.map(
+          (year, index) =>
+            financialData[year] && (
+              <div className="text-center" key={index}>
+                <h3 className="text-2xl font-bold text-gray-900">
+                  {financialData[year].fiscal_year}
+                </h3>
+                <p className="text-sm italic text-gray-700">
+                  ({financialData[year].status})
+                </p>
               </div>
             )
-          );
-        })}
+        )}
+
+        {overviewLabels.length > 0 &&
+          overviewLabels.map((type, index) => {
+            const labelType = type as OverviewLabels;
+
+            return (
+              data.labels?.[labelType] && (
+                <>
+                  <MoneyLabel
+                    key={type}
+                    index={index}
+                    type={labelType}
+                    label={data.labels[labelType]}
+                  />
+
+                  {years.map(year => (
+                    <MoneyCard
+                      index={index}
+                      type={labelType}
+                      value={annualData[year][labelType]}
+                      yoyValue={
+                        annualYoY[year] ? annualYoY[year][labelType] : ''
+                      }
+                    />
+                  ))}
+                </>
+              )
+            );
+          })}
       </div>
     </>
-  );
-}
-
-type MoneyCardUI = 'income' | 'expenditure' | 'netIncome';
-
-const moneyCardUI = {
-  income: {
-    card: 'border-success-200 bg-linear-30 from-success-50/25 to-success-50',
-    money: 'text-success-700',
-    label: 'text-success-500',
-  },
-  expenditure: {
-    card: 'border-secondary-200 bg-linear-30 from-secondary-50/25 to-secondary-50',
-    money: 'text-secondary-600',
-    label: 'text-secondary-500/80',
-  },
-  netIncome: {
-    card: '',
-    money: 'text-gray-800',
-    label: 'text-gray-700',
-  },
-};
-
-function MoneyCard({
-  index,
-  type,
-  title,
-  value,
-}: {
-  index: number;
-  type: MoneyCardUI;
-  title: string;
-  value: number;
-}) {
-  const { ref, visible } = useIntersectionObserver();
-
-  const cardUI = moneyCardUI[type];
-
-  return (
-    <div
-      ref={ref}
-      style={{
-        opacity: visible ? 1 : 0,
-        transform: visible ? 'translateY(0)' : 'translateY(20px)',
-        transition: `opacity 0.5s ease ${index * 80}ms, transform 0.5s ease ${index * 80}ms`,
-      }}
-    >
-      <Card className={cardUI.card} hoverable>
-        <CardContent className="text-center">
-          <h2
-            className={cn([
-              'font-mono font-bold leading-relaxed text-xl md:text-3xl',
-              cardUI.money,
-            ])}
-          >
-            {formatShortMoney(formatMoney(value))}
-          </h2>
-          <Text size="sm" className={cn(['mb-0 font-mono', cardUI.label])}>
-            ({formatMoney(value)})
-          </Text>
-          <Text size="md" className={cn(['mb-0 font-medium', cardUI.label])}>
-            {title}
-          </Text>
-        </CardContent>
-      </Card>
-    </div>
   );
 }

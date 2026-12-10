@@ -1,3 +1,5 @@
+export type OverviewLabels = 'income' | 'expenditure' | 'netIncome';
+
 export type FinanceSubsection =
   'overview' | 'income' | 'spending' | 'otherCashFlow' | 'quarterly';
 

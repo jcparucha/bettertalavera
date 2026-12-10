@@ -1,4 +1,5 @@
 import { IconName } from '../icons';
+import { OverviewLabels } from './finance';
 
 export * from './competitiveIndex';
 export * from './finance';
@@ -11,6 +12,7 @@ export interface StatisticsData {
   icon: IconName;
   iconLabel: string;
   source?: string;
+  labels?: Record<OverviewLabels, string>;
 }
 
 export interface StatisticsSection<

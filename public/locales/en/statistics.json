@@ -53,7 +53,12 @@
         "description": "Compare money collected, day-to-day spending, and net operating income side-by-side for FY 2024 and FY 2025.",
         "icon": "Wallet",
         "iconLabel": "Overview",
-        "source": ""
+        "source": "",
+        "labels": {
+          "income": "Money Collected",
+          "expenditure": "Everyday Spending",
+          "netIncome": "Net Operating Income"
+        }
       },
       "income": {
         "id": "finance-income",

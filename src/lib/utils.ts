@@ -91,3 +91,10 @@ export const formatShortMoney = (money: number | string): string => {
     }).format(shortAmount) + suffix
   );
 };
+
+export const convertToPercentage = (value: number) =>
+  new Intl.NumberFormat('en-PH', {
+    style: 'percent',
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 2,
+  }).format(value);

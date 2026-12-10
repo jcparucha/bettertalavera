@@ -1,5 +1,6 @@
 import {
   cn,
+  convertToPercentage,
   formatDate,
   formatHour,
   formatMoney,
@@ -62,6 +63,11 @@ describe('number and class formatting', () => {
   it('keeps values below one thousand unchanged', () => {
     expect(formatShortMoney('₱644.30')).toBe('₱644.30');
     expect(formatShortMoney(644.3)).toBe('₱644.30');
+  });
+
+  it('formats a value into a percentage', () => {
+    expect(convertToPercentage(0.1234)).toBe('12.34%');
+    expect(convertToPercentage(-0.5678)).toBe('-56.78%');
   });
 
   it('keeps the later conflicting Tailwind class', () => {

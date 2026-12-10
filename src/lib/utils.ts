@@ -40,7 +40,10 @@ export const getRandomNumber = (min: number, max: number): number => {
 export const formatPopulation = (population: number) =>
   new Intl.NumberFormat('en-PH').format(population);
 
-export const formatShare = (population: number, totalPopulation: number) =>
+export const formatPopulationShare = (
+  population: number,
+  totalPopulation: number
+) =>
   new Intl.NumberFormat('en-PH', {
     style: 'percent',
     minimumFractionDigits: 2,

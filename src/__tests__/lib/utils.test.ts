@@ -1,15 +1,15 @@
-import { describe, expect, it } from 'vitest';
 import {
   cn,
   formatDate,
   formatHour,
   formatMoney,
-  formatShortMoney,
   formatPopulation,
-  formatShare,
+  formatPopulationShare,
+  formatShortMoney,
   formatTime,
   truncateText,
 } from '@/lib/utils';
+import { describe, expect, it } from 'vitest';
 
 describe('truncateText', () => {
   it('adds an ellipsis when text is longer than the limit', () => {
@@ -45,7 +45,7 @@ describe('number and class formatting', () => {
   });
 
   it('formats a share as a percentage with two decimal places', () => {
-    expect(formatShare(1, 4)).toBe('25.00%');
+    expect(formatPopulationShare(1, 4)).toBe('25.00%');
   });
 
   it('formats money as Philippine pesos with two decimal places', () => {

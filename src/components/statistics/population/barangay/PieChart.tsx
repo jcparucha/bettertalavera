@@ -1,5 +1,5 @@
 import { chartColors } from '@/lib/statistics';
-import { formatPopulation, formatShare } from '@/lib/utils';
+import { formatPopulation, formatPopulationShare } from '@/lib/utils';
 import { PieChartData } from '@/types/statistics';
 import {
   Pie,
@@ -62,7 +62,7 @@ export function PieChart({
           />
           <Tooltip
             formatter={value => [
-              `${formatPopulation(Number(value))} (${formatShare(Number(value), totalPopulation)} of total)`,
+              `${formatPopulation(Number(value))} (${formatPopulationShare(Number(value), totalPopulation)} of total)`,
               getNameByPopulation(data, Number(value)),
             ]}
             contentStyle={{

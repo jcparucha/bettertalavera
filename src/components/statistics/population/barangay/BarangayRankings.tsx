@@ -1,5 +1,5 @@
 import { chartColors } from '@/lib/statistics';
-import { formatPopulation, formatShare } from '@/lib/utils';
+import { formatPopulation, formatPopulationShare } from '@/lib/utils';
 import { BarangayPopulation } from '@/types/statistics';
 
 const top3Colors = [
@@ -51,7 +51,7 @@ function BarangayRank({
       <div className="w-full grid grid-cols-[minmax(0,1fr)_7rem] items-center">
         <span
           role="img"
-          aria-label={`${formatShare(population.current, population.largest)} of the largest barangay's population`}
+          aria-label={`${formatPopulationShare(population.current, population.largest)} of the largest barangay's population`}
           className="relative h-3.5 min-w-0 overflow-hidden rounded-full bg-primary-50"
         >
           <span
@@ -64,7 +64,7 @@ function BarangayRank({
         </span>
         <span className="w-28 text-sm text-right tabular-nums text-gray-600">
           {formatPopulation(population.current)} (
-          {formatShare(population.current, population.total)})
+          {formatPopulationShare(population.current, population.total)})
         </span>
       </div>
     </li>
@@ -132,7 +132,8 @@ export function OtherBarangays({
         </span>
         <span className="text-sm font-normal tabular-nums text-gray-600">
           {formatPopulation(totalOtherPopulation)} (
-          {formatShare(totalOtherPopulation, totalPopulation)} of total)
+          {formatPopulationShare(totalOtherPopulation, totalPopulation)} of
+          total)
         </span>
       </summary>
       <ol className="grid gap-x-8 gap-y-3 border-t border-gray-200 px-4 py-4 grid-cols-1 lg:grid-cols-2">

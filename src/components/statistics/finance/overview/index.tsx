@@ -1,4 +1,4 @@
-import { annualFinancialData } from '@/lib/statistics';
+import { annualFinancialData, financialYears } from '@/lib/statistics';
 import { convertToPercentage } from '@/lib/utils';
 import {
   FinancialYears,
@@ -23,10 +23,8 @@ type AnnualData = Record<FinancialYears, AnnualDataObj>;
 
 const financialData = annualFinancialData;
 
-const years = Object.keys(financialData) as FinancialYears[];
-
 const annualData = Object.fromEntries(
-  years.map(year => [
+  financialYears.map(year => [
     year,
     {
       income: financialData[year]?.headline.total_operating_income ?? 0,
@@ -40,9 +38,9 @@ const annualData = Object.fromEntries(
 const initialAnnualYoY: AnnualYoY = {};
 
 // Year-over-Year
-const annualYoY = years.reduce((result, year, index) => {
+const annualYoY = financialYears.reduce((result, year, index) => {
   // check if have previous year to compare with, else skip
-  const previousYear = years[index - 1];
+  const previousYear = financialYears[index - 1];
 
   if (!previousYear) return result; // on initial loop, return initialAnnualYoY
 
@@ -80,10 +78,10 @@ export function AnnualOverview({ data }: { data: StatisticsData }) {
         />
       </div>
 
-      <div className="grid grid-cols-3 gap-2 md:gap-4 justify-center items-center w-full lg:w-[80%] xl:w-[75%] mx-auto">
+      <div className="grid grid-cols-3 gap-2 md:gap-4 justify-center items-center responsive-container">
         <div>{/* Empty label */}</div>
 
-        {years.map(
+        {financialYears.map(
           (year, index) =>
             financialData[year] && (
               <div className="text-center" key={index}>
@@ -111,7 +109,7 @@ export function AnnualOverview({ data }: { data: StatisticsData }) {
                     label={data.labels[labelType]}
                   />
 
-                  {years.map(year => (
+                  {financialYears.map(year => (
                     <MoneyCard
                       key={year}
                       index={index}

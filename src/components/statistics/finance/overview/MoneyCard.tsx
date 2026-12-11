@@ -57,7 +57,7 @@ export function MoneyCard({
               <span
                 aria-label={`Year-over-year change: ${yoyValue}`}
                 className={cn([
-                  'inline-flex w-fit items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold tabular-nums',
+                  'percentage inline-flex w-fit items-center gap-1.5 rounded-full px-2.5 py-1 text-xs',
                   trendTone,
                 ])}
               >
@@ -77,7 +77,7 @@ export function MoneyCard({
 
           <h2
             className={cn([
-              'font-mono font-bold leading-tight text-xl md:text-2xl lg:text-3xl text-gray-900 tabular-nums',
+              'money-text text-xl md:text-2xl lg:text-3xl text-gray-900',
             ])}
             title={formatMoney(value)}
           >

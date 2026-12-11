@@ -114,6 +114,20 @@
   --font-mono: var(--font-kapwa-mono);
 }
 
+@layer components {
+  .responsive-container {
+    @apply w-full lg:w-[80%] xl:w-[75%] mx-auto;
+  }
+
+  .money-text {
+    @apply font-bold font-mono tabular-nums leading-tight;
+  }
+
+  .percentage {
+    @apply font-semibold tabular-nums;
+  }
+}
+
 /* Checklist styling */
 .task-list-item {
   @apply text-base text-gray-700 leading-relaxed relative flex items-start gap-3 font-sans rounded-md mb-5 transition-all duration-200 border border-transparent cursor-pointer items-center;

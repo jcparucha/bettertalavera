@@ -1,19 +1,35 @@
 import { SectionHeader } from '@/components/statistics/SectionHeader';
 import Section from '@/components/ui/Section';
 import { useTranslation } from '@/hooks/useTranslation';
-import { FinanceSubsection, StatisticsSection } from '@/types/statistics';
+import {
+  FinanceSubsection,
+  IncomeLabelStructure,
+  OverviewLabelStructure,
+  StatisticsData,
+  StatisticsSection,
+} from '@/types/statistics';
 import { FinancialIncome } from './finance/income';
 import { OtherCashFlow } from './finance/others';
 import { AnnualOverview } from './finance/overview';
 import { QuarterlyOverview } from './finance/quarterly';
 import { FinancialExpenditure } from './finance/spending';
 
+type FinanceStatisticsSection = Omit<
+  StatisticsSection<FinanceSubsection>,
+  'subsections'
+> & {
+  subsections: Record<FinanceSubsection, StatisticsData> & {
+    overview: StatisticsData<OverviewLabelStructure>;
+    income: StatisticsData<IncomeLabelStructure>;
+  };
+};
+
 export default function FinanceSection() {
   const { t } = useTranslation('statistics');
 
   const finance = t('finance', {
     returnObjects: true,
-  }) as StatisticsSection<FinanceSubsection>;
+  }) as FinanceStatisticsSection;
 
   return (
     <Section>

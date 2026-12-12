@@ -1,5 +1,22 @@
 export type OverviewLabels = 'income' | 'expenditure' | 'netIncome';
 
+export type OverviewLabelStructure = Record<OverviewLabels, string>;
+
+export type IncomeLabels = [
+  'local',
+  'national',
+  'nta', // National Tax Allocation
+  'business_tax',
+  'rpt', // Real Property Tax
+  'service_charges',
+  'grants_aids',
+  'regulatory_fees',
+  'other_local_ext',
+  'econ_enterprises', // Economic Enterprises
+][number];
+
+export type IncomeLabelStructure = Record<IncomeLabels, string>;
+
 export type FinanceSubsection =
   'overview' | 'income' | 'spending' | 'otherCashFlow' | 'quarterly';
 
@@ -38,14 +55,14 @@ interface IncomeBreakdown {
   share_pct: number;
 }
 
-interface DependencyARI {
+export interface DependencyARI {
   annual_regular_income: number;
   nta_dependency_pct: number;
   local_revenue_dependency_pct: number;
   other_national_shares_pct: number;
 }
 
-interface IncomeSources {
+export interface IncomeSources {
   external_total: number;
   local_total: number;
   breakdown: IncomeBreakdown[];
@@ -97,7 +114,7 @@ interface CashReconciliation {
   ending_cash_balance: number;
 }
 
-interface YearlyFinancialData {
+export interface YearlyFinancialData {
   fiscal_year: FinancialYears;
   status: FinancialStatus;
   headline: FinancialHeadline;

@@ -3,6 +3,7 @@ import { convertToPercentage } from '@/lib/utils';
 import {
   FinancialYears,
   OverviewLabels,
+  OverviewLabelStructure,
   StatisticsData,
 } from '@/types/statistics';
 import React from 'react';
@@ -63,9 +64,11 @@ const annualYoY = financialYears.reduce((result, year, index) => {
   return result;
 }, initialAnnualYoY);
 
-console.log(annualYoY);
-
-export function AnnualOverview({ data }: { data: StatisticsData }) {
+export function AnnualOverview({
+  data,
+}: {
+  data: StatisticsData<OverviewLabelStructure>;
+}) {
   const overviewLabels = Object.keys(data.labels ?? {});
 
   return (

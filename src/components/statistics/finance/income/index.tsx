@@ -1,12 +1,21 @@
 import LucideIcon from '@/components/ui/LucideIcon';
 import { annualFinancialData, financialYears } from '@/lib/statistics';
 import { cn } from '@/lib/utils';
-import { StatisticsData } from '@/types/statistics';
+import {
+  DependencyARI,
+  IncomeLabelStructure,
+  StatisticsData,
+} from '@/types/statistics';
 import { useState } from 'react';
 import { SectionHeader } from '../../SectionHeader';
 import { NatLocComparison } from './NatLocComparison';
+import { SourcesBreakdown } from './SourcesBreakdown';
 
-export function FinancialIncome({ data }: { data: StatisticsData }) {
+export function FinancialIncome({
+  data,
+}: {
+  data: StatisticsData<IncomeLabelStructure>;
+}) {
   const [activeYear, setActiveYear] = useState(financialYears[0]);
 
   const yearData = annualFinancialData[activeYear];
@@ -30,7 +39,7 @@ export function FinancialIncome({ data }: { data: StatisticsData }) {
       </div>
 
       <div className="responsive-container">
-        <div className="space-y-4">
+        <div className="space-y-12">
           <div className="flex justify-center">
             {financialYears.map(year => (
               <button
@@ -51,31 +60,46 @@ export function FinancialIncome({ data }: { data: StatisticsData }) {
             ))}
           </div>
 
-          <NatLocComparison
-            activeYear={activeYear}
-            totalIncome={totalIncome}
-            totalExternal={totalExternal}
-            totalLocal={totalLocal}
-          />
+          <div className="space-y-4">
+            <NatLocComparison
+              activeYear={activeYear}
+              totalIncome={totalIncome}
+              totalExternal={totalExternal}
+              totalLocal={totalLocal}
+            />
 
-          <div className="flex items-center bg-gray-100 my-4 p-4 rounded-md text-gray-700">
-            <LucideIcon size="sm" icon="Info" className=" text-gray-800 mr-2" />
-            <div>
-              <span>BLFG ARI Dependency:</span>&nbsp;
-              <span className="percentage">
-                {dependencyARI?.nta_dependency_pct ?? 0}%
-              </span>
-              &nbsp;
-              <span>NTA reliance ●</span>&nbsp;
-              <span className="percentage">
-                {dependencyARI?.local_revenue_dependency_pct ?? 0}%
-              </span>
-              &nbsp;
-              <span>locally sourced</span>&nbsp;
-            </div>
+            {dependencyARI && <ARINote dependencyARI={dependencyARI} />}
           </div>
+
+          {data?.labels && yearData?.income_sources && (
+            <SourcesBreakdown
+              labels={data.labels}
+              incomeSources={yearData.income_sources}
+            />
+          )}
         </div>
       </div>
     </>
+  );
+}
+
+function ARINote({ dependencyARI }: { dependencyARI?: DependencyARI }) {
+  return (
+    <div className="flex items-center bg-gray-100 p-4 rounded-md text-gray-700">
+      <LucideIcon size="sm" icon="Info" className=" text-gray-800 mr-2" />
+      <div>
+        <span>BLFG ARI Dependency:</span>&nbsp;
+        <span className="percentage">
+          {dependencyARI?.nta_dependency_pct ?? 0}%
+        </span>
+        &nbsp;
+        <span>NTA reliance ●</span>&nbsp;
+        <span className="percentage">
+          {dependencyARI?.local_revenue_dependency_pct ?? 0}%
+        </span>
+        &nbsp;
+        <span>locally sourced</span>&nbsp;
+      </div>
+    </div>
   );
 }

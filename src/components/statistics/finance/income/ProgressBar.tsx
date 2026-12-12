@@ -1,8 +1,8 @@
 import { cn } from '@/lib/utils';
 
 const barStyle = {
-  primary: 'bg-primary-300 text-primary-900',
-  secondary: 'bg-success-300 text-success-900',
+  primary: 'bg-blue-600 text-blue-50',
+  secondary: 'bg-success-500 text-success-50',
 };
 
 export function ProgressBar({
@@ -11,17 +11,21 @@ export function ProgressBar({
   widthPct,
   className = '',
 }: {
-  barText: string;
+  barText?: string;
   style: 'primary' | 'secondary';
   widthPct: string;
   className?: string;
 }) {
   return (
     <div
-      className={cn(['p-1.5 text-center', barStyle[style], className])}
+      className={cn([
+        'h-full flex items-center justify-center',
+        barStyle[style],
+        className,
+      ])}
       style={{ width: widthPct }}
     >
-      <span className="percentage">{barText}</span>
+      {barText && <span className="percentage">{barText}</span>}
     </div>
   );
 }

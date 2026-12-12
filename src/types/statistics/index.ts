@@ -1,22 +1,24 @@
 import { IconName } from '../icons';
-import { OverviewLabels } from './finance';
 
 export * from './competitiveIndex';
 export * from './finance';
 export * from './population';
 
-export interface StatisticsData {
+export interface StatisticsData<
+  TLabels extends object = Record<string, string>,
+> {
   id: string;
   title: string;
   description: string;
   icon: IconName;
   iconLabel: string;
   source?: string;
-  labels?: Record<OverviewLabels, string>;
+  labels?: TLabels;
 }
 
 export interface StatisticsSection<
   TSubsection extends string = string,
-> extends StatisticsData {
+  TLabels extends object = Record<string, string>,
+> extends StatisticsData<TLabels> {
   subsections: Record<TSubsection, StatisticsData>;
 }

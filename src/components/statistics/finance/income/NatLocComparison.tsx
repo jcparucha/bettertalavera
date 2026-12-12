@@ -43,7 +43,7 @@ export function NatLocComparison({
       </div>
 
       <div className="w-full space-y-4">
-        <div className="w-full h-8 bg-gray-200 rounded-sm flex text-sm">
+        <div className="w-full h-8 bg-gray-200 flex">
           <ProgressBar
             barText={totalExternalPct}
             widthPct={totalExternalPct}

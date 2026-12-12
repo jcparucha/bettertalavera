@@ -2,7 +2,7 @@ import { formatMoney, formatShortMoney } from '@/lib/utils';
 import { IncomeLabelStructure, IncomeSources } from '@/types/statistics';
 import { ProgressBar } from './ProgressBar';
 
-export function SourcesBreakdown({
+export function IncomeBreakdown({
   labels,
   incomeSources,
 }: {
@@ -40,15 +40,16 @@ export function SourcesBreakdown({
                 &nbsp;
                 <span>{labels[source.id]}</span>
               </h3>
-              <div className="flex gap-4">
+              <div className="flex gap-2 items-center">
                 <div className="w-full h-8 bg-gray-200">
                   <ProgressBar widthPct={pct} style="primary" />
                 </div>
-                <div className="w-50">
-                  <span className="money-text">
+                <div className="flex justify-between text-right">
+                  <span className="w-22 money-text">
                     {formatShortMoney(formatMoney(source.amount))}
                   </span>
-                  &nbsp;<span className="percentage">({pct})</span>
+                  &nbsp;
+                  <span className="w-22 percentage">({pct})</span>
                 </div>
               </div>
             </li>

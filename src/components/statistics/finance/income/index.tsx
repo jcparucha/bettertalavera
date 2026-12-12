@@ -8,8 +8,8 @@ import {
 } from '@/types/statistics';
 import { useState } from 'react';
 import { SectionHeader } from '../../SectionHeader';
+import { IncomeBreakdown } from './IncomeBreakdown';
 import { NatLocComparison } from './NatLocComparison';
-import { SourcesBreakdown } from './SourcesBreakdown';
 
 export function FinancialIncome({
   data,
@@ -72,7 +72,7 @@ export function FinancialIncome({
           </div>
 
           {data?.labels && yearData?.income_sources && (
-            <SourcesBreakdown
+            <IncomeBreakdown
               labels={data.labels}
               incomeSources={yearData.income_sources}
             />
